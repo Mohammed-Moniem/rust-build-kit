@@ -1,0 +1,10 @@
+payload/rust/rust-std-1.86.0-x86_64-pc-windows-msvc.tar.xz|3d5354b7b9cb950b58bff3fce18a652aa374bb30c8f70caebd3bd0b43cb41a33|rust|2|rust-std-1.86.0-x86_64-pc-windows-msvc/rust-std-x86_64-pc-windows-msvc
+payload/rust/rust-std-1.86.0-aarch64-pc-windows-msvc.tar.xz|6f999b8e888874594e810ce5d8af29ce4cefce0a13b950505fa1a463f23bca37|rust|2|rust-std-1.86.0-aarch64-pc-windows-msvc/rust-std-aarch64-pc-windows-msvc
+payload/rust/rustc-1.86.0-i686-pc-windows-msvc.tar.xz|f50b554dc3103b9b269291b746e3401d1d44be952c4f82b9ca8348c34046bc37|rust|2|rustc-1.86.0-i686-pc-windows-msvc/rustc
+payload/rust/cargo-1.86.0-i686-pc-windows-msvc.tar.xz|ba94f5414ad22bd3a8048d3a08f8c18175a155baf940c32c4a8052207909e598|rust|2|cargo-1.86.0-i686-pc-windows-msvc/cargo
+payload/rust/rustfmt-1.86.0-i686-pc-windows-msvc.tar.xz|dce77922e65632f82be51ec2c48400c939dc1e26f495e2bb04e4720e592d2a66|rust|2|rustfmt-1.86.0-i686-pc-windows-msvc/rustfmt-preview
+payload/rust/clippy-1.86.0-i686-pc-windows-msvc.tar.xz|459181bb6caeaec7435e017270a2b86a35e85f31664bdcbd3c3c2f337dcfbe56|rust|2|clippy-1.86.0-i686-pc-windows-msvc/clippy-preview
+payload/rust/rust-analyzer-1.86.0-i686-pc-windows-msvc.tar.xz|c840fa02a04b869ed0a196418c7d69daea17998bafd3faaea8ca860dd7898ee5|rust|2|rust-analyzer-1.86.0-i686-pc-windows-msvc/rust-analyzer-preview
+payload/rust/rust-std-1.86.0-i686-pc-windows-msvc.tar.xz|76fd1a95eaea8cd3df06ec5e1bc75c724d45418bb634ad8ab8f46d233c7fe602|rust|2|rust-std-1.86.0-i686-pc-windows-msvc/rust-std-i686-pc-windows-msvc
+payload/rust/rust-src-1.86.0.tar.xz|f1896fa3cd8d55ff0f9fc6c9e6d99079b8a15ec5bbeecfaa8faed9a36de753de|rust|2|rust-src-1.86.0/rust-src
+payload/rust/rust-std-1.86.0-wasm32-unknown-unknown.tar.xz|983b8f9148ea8e5ca6013497b44705c31f8d551b5c2010f24adccf9c1ad53c74|rust|2|rust-std-1.86.0-wasm32-unknown-unknown/rust-std-wasm32-unknown-unknown

@@ -1,0 +1,54 @@
+[
+  {
+    "name": "egui",
+    "url": "https://github.com/storytold/egui.git",
+    "files": [
+      "registry/git/egui.bundle.part001",
+      "registry/git/egui.bundle.part002"
+    ],
+    "sha256": "ade79c65174cd27e963c628774b4f9c0d40abf761dca549bcdaec258b20f538b",
+    "bytes": 81040713,
+    "commits": [
+      "6d518fc799681571963842f95b55a6b68431b15a"
+    ]
+  },
+  {
+    "name": "winit",
+    "url": "https://github.com/storytold/winit.git",
+    "files": [
+      "registry/git/winit.bundle"
+    ],
+    "sha256": "82e51754ec78084ecb53d98269a0b5c947a64f8adcfcf52b5aebb6964c4b41d2",
+    "bytes": 10600143,
+    "commits": [
+      "a517b3846ee8457d84ee4975110bfda6797c44dc"
+    ]
+  },
+  {
+    "name": "craft-libs",
+    "url": "https://github.com/storytold/craft-libs.git",
+    "files": [
+      "registry/git/craft-libs.bundle"
+    ],
+    "sha256": "2aa2b3b1280bed4e5dfad1cff49d0ebb19d3130efa77a159193cefb6e73261d7",
+    "bytes": 13204365,
+    "commits": [
+      "e11f9d9aebea5f6b8e74643c1ea1ed172ba5f545",
+      "c5a1cbfb5f9049f9270955caffb5bee5997aebf7",
+      "2e2312ddaf21bc3d85cd3395d0955c7d239306f6"
+    ]
+  },
+  {
+    "name": "winprint.rs",
+    "url": "https://github.com/storytold/winprint.rs.git",
+    "files": [
+      "registry/git/winprint.rs.bundle"
+    ],
+    "sha256": "3f12775cc609f3d198a33bbee515f511ceebd8174af6aedd9518e838faa29802",
+    "bytes": 1031642,
+    "commits": [
+      "417ac3c4d14d3da5485a99c7d5ce8f05664ec312",
+      "5f80b9baf6b58937c401656634e42d33f00ddf49"
+    ]
+  }
+]

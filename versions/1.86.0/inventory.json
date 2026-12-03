@@ -1,0 +1,404 @@
+[
+  {
+    "kind": "rust",
+    "platforms": [
+      "mac-arm64"
+    ],
+    "archive": "rustc-1.86.0-aarch64-apple-darwin.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rustc-1.86.0-aarch64-apple-darwin.tar.xz",
+    "upstreamDigest": "sha256:23b8f52102249a47ab5bc859d54c9a3cb588a3259ba3f00f557d50edeca4fde9",
+    "sha256": "23b8f52102249a47ab5bc859d54c9a3cb588a3259ba3f00f557d50edeca4fde9",
+    "bytes": 60743244,
+    "files": [
+      "payload/rust/rustc-1.86.0-aarch64-apple-darwin.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "mac-arm64"
+    ],
+    "archive": "cargo-1.86.0-aarch64-apple-darwin.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/cargo-1.86.0-aarch64-apple-darwin.tar.xz",
+    "upstreamDigest": "sha256:3cb13873d48c3e1e4cc684d42c245226a11fba52af6b047c3346ed654e7a05c0",
+    "sha256": "3cb13873d48c3e1e4cc684d42c245226a11fba52af6b047c3346ed654e7a05c0",
+    "bytes": 6815656,
+    "files": [
+      "payload/rust/cargo-1.86.0-aarch64-apple-darwin.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "mac-arm64"
+    ],
+    "archive": "rustfmt-1.86.0-aarch64-apple-darwin.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rustfmt-1.86.0-aarch64-apple-darwin.tar.xz",
+    "upstreamDigest": "sha256:45e2d3543ea1abc2aa5dad894452c848bf2c75df83c8b175c418166baee09d37",
+    "sha256": "45e2d3543ea1abc2aa5dad894452c848bf2c75df83c8b175c418166baee09d37",
+    "bytes": 1593128,
+    "files": [
+      "payload/rust/rustfmt-1.86.0-aarch64-apple-darwin.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "mac-arm64"
+    ],
+    "archive": "clippy-1.86.0-aarch64-apple-darwin.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/clippy-1.86.0-aarch64-apple-darwin.tar.xz",
+    "upstreamDigest": "sha256:239fa3a604b124f0312f2af08537874a1227dba63385484b468cca62e7c4f2f2",
+    "sha256": "239fa3a604b124f0312f2af08537874a1227dba63385484b468cca62e7c4f2f2",
+    "bytes": 2578284,
+    "files": [
+      "payload/rust/clippy-1.86.0-aarch64-apple-darwin.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "mac-arm64"
+    ],
+    "archive": "rust-analyzer-1.86.0-aarch64-apple-darwin.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-analyzer-1.86.0-aarch64-apple-darwin.tar.xz",
+    "upstreamDigest": "sha256:fa7e950572be6ac549b0ef65ef666a37de077278ccc77e802ecf8db7b6501f64",
+    "sha256": "fa7e950572be6ac549b0ef65ef666a37de077278ccc77e802ecf8db7b6501f64",
+    "bytes": 6965568,
+    "files": [
+      "payload/rust/rust-analyzer-1.86.0-aarch64-apple-darwin.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "mac-arm64"
+    ],
+    "archive": "rust-std-1.86.0-aarch64-apple-darwin.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-std-1.86.0-aarch64-apple-darwin.tar.xz",
+    "upstreamDigest": "sha256:0fb121fb3b8fa9027d79ff598500a7e5cd086ddbc3557482ed3fdda00832c61b",
+    "sha256": "0fb121fb3b8fa9027d79ff598500a7e5cd086ddbc3557482ed3fdda00832c61b",
+    "bytes": 27873668,
+    "files": [
+      "payload/rust/rust-std-1.86.0-aarch64-apple-darwin.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x64"
+    ],
+    "archive": "rustc-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rustc-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:fdde839fea274529a31e51eb85c6df1782cc8479c9d1bc24e2914d66a0de41ab",
+    "sha256": "fdde839fea274529a31e51eb85c6df1782cc8479c9d1bc24e2914d66a0de41ab",
+    "bytes": 72801360,
+    "files": [
+      "payload/rust/rustc-1.86.0-x86_64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x64"
+    ],
+    "archive": "cargo-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/cargo-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:e57a9d89619b5604899bac443e68927bdd371e40f2e03e18950b6ceb3eb67966",
+    "sha256": "e57a9d89619b5604899bac443e68927bdd371e40f2e03e18950b6ceb3eb67966",
+    "bytes": 7311440,
+    "files": [
+      "payload/rust/cargo-1.86.0-x86_64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x64"
+    ],
+    "archive": "rustfmt-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rustfmt-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:462bd8e163763e7941067338046b3964b696b82d17ebcdfb28ed03a5ef4ad8d6",
+    "sha256": "462bd8e163763e7941067338046b3964b696b82d17ebcdfb28ed03a5ef4ad8d6",
+    "bytes": 1759944,
+    "files": [
+      "payload/rust/rustfmt-1.86.0-x86_64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x64"
+    ],
+    "archive": "clippy-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/clippy-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:d00498f47d49219f032e2c5eeebdfc3d32317c0dc3d3fd7125327445bc482cb4",
+    "sha256": "d00498f47d49219f032e2c5eeebdfc3d32317c0dc3d3fd7125327445bc482cb4",
+    "bytes": 2779856,
+    "files": [
+      "payload/rust/clippy-1.86.0-x86_64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x64"
+    ],
+    "archive": "rust-analyzer-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-analyzer-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:8e06c40a7cc96fe86b9e24cad846de0ca6f4b2c42e3bfae81bae22750fcf5983",
+    "sha256": "8e06c40a7cc96fe86b9e24cad846de0ca6f4b2c42e3bfae81bae22750fcf5983",
+    "bytes": 7870736,
+    "files": [
+      "payload/rust/rust-analyzer-1.86.0-x86_64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x64",
+      "win-arm64",
+      "win-x86"
+    ],
+    "archive": "rust-std-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-std-1.86.0-x86_64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:3d5354b7b9cb950b58bff3fce18a652aa374bb30c8f70caebd3bd0b43cb41a33",
+    "sha256": "3d5354b7b9cb950b58bff3fce18a652aa374bb30c8f70caebd3bd0b43cb41a33",
+    "bytes": 23674292,
+    "files": [
+      "payload/rust/rust-std-1.86.0-x86_64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-arm64"
+    ],
+    "archive": "rustc-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rustc-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:6174e7e5d5253033fcf6053830f05bff7b01b843104f34b33e1fded72e5170f7",
+    "sha256": "6174e7e5d5253033fcf6053830f05bff7b01b843104f34b33e1fded72e5170f7",
+    "bytes": 77930044,
+    "files": [
+      "payload/rust/rustc-1.86.0-aarch64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-arm64"
+    ],
+    "archive": "cargo-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/cargo-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:bd56b35bbf43a419f2f64ed051404b7363c40f7a6ff4da08e74193e08643e1cc",
+    "sha256": "bd56b35bbf43a419f2f64ed051404b7363c40f7a6ff4da08e74193e08643e1cc",
+    "bytes": 6551520,
+    "files": [
+      "payload/rust/cargo-1.86.0-aarch64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-arm64"
+    ],
+    "archive": "rustfmt-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rustfmt-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:2169df4ea0f9f5607ea4b04e2d727716e4db31ed3ead115f18bc5e81a971c92c",
+    "sha256": "2169df4ea0f9f5607ea4b04e2d727716e4db31ed3ead115f18bc5e81a971c92c",
+    "bytes": 1657568,
+    "files": [
+      "payload/rust/rustfmt-1.86.0-aarch64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-arm64"
+    ],
+    "archive": "clippy-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/clippy-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:1a738a52cd17c3a821edf7403d19b8f4ea0a1059f911c347de6167bbaf1d9244",
+    "sha256": "1a738a52cd17c3a821edf7403d19b8f4ea0a1059f911c347de6167bbaf1d9244",
+    "bytes": 2612040,
+    "files": [
+      "payload/rust/clippy-1.86.0-aarch64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-arm64"
+    ],
+    "archive": "rust-analyzer-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-analyzer-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:778930b5ede1bc3baf2136611fff96e26ab760fabc9a2352ec8a2e0c30677177",
+    "sha256": "778930b5ede1bc3baf2136611fff96e26ab760fabc9a2352ec8a2e0c30677177",
+    "bytes": 7110892,
+    "files": [
+      "payload/rust/rust-analyzer-1.86.0-aarch64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x64",
+      "win-arm64",
+      "win-x86"
+    ],
+    "archive": "rust-std-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-std-1.86.0-aarch64-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:6f999b8e888874594e810ce5d8af29ce4cefce0a13b950505fa1a463f23bca37",
+    "sha256": "6f999b8e888874594e810ce5d8af29ce4cefce0a13b950505fa1a463f23bca37",
+    "bytes": 19826732,
+    "files": [
+      "payload/rust/rust-std-1.86.0-aarch64-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x86"
+    ],
+    "archive": "rustc-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rustc-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:f50b554dc3103b9b269291b746e3401d1d44be952c4f82b9ca8348c34046bc37",
+    "sha256": "f50b554dc3103b9b269291b746e3401d1d44be952c4f82b9ca8348c34046bc37",
+    "bytes": 71636512,
+    "files": [
+      "payload/rust/rustc-1.86.0-i686-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x86"
+    ],
+    "archive": "cargo-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/cargo-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:ba94f5414ad22bd3a8048d3a08f8c18175a155baf940c32c4a8052207909e598",
+    "sha256": "ba94f5414ad22bd3a8048d3a08f8c18175a155baf940c32c4a8052207909e598",
+    "bytes": 7244096,
+    "files": [
+      "payload/rust/cargo-1.86.0-i686-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x86"
+    ],
+    "archive": "rustfmt-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rustfmt-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:dce77922e65632f82be51ec2c48400c939dc1e26f495e2bb04e4720e592d2a66",
+    "sha256": "dce77922e65632f82be51ec2c48400c939dc1e26f495e2bb04e4720e592d2a66",
+    "bytes": 1790176,
+    "files": [
+      "payload/rust/rustfmt-1.86.0-i686-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x86"
+    ],
+    "archive": "clippy-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/clippy-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:459181bb6caeaec7435e017270a2b86a35e85f31664bdcbd3c3c2f337dcfbe56",
+    "sha256": "459181bb6caeaec7435e017270a2b86a35e85f31664bdcbd3c3c2f337dcfbe56",
+    "bytes": 2877080,
+    "files": [
+      "payload/rust/clippy-1.86.0-i686-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x86"
+    ],
+    "archive": "rust-analyzer-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-analyzer-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:c840fa02a04b869ed0a196418c7d69daea17998bafd3faaea8ca860dd7898ee5",
+    "sha256": "c840fa02a04b869ed0a196418c7d69daea17998bafd3faaea8ca860dd7898ee5",
+    "bytes": 7377428,
+    "files": [
+      "payload/rust/rust-analyzer-1.86.0-i686-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "win-x64",
+      "win-arm64",
+      "win-x86"
+    ],
+    "archive": "rust-std-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-std-1.86.0-i686-pc-windows-msvc.tar.xz",
+    "upstreamDigest": "sha256:76fd1a95eaea8cd3df06ec5e1bc75c724d45418bb634ad8ab8f46d233c7fe602",
+    "sha256": "76fd1a95eaea8cd3df06ec5e1bc75c724d45418bb634ad8ab8f46d233c7fe602",
+    "bytes": 23467348,
+    "files": [
+      "payload/rust/rust-std-1.86.0-i686-pc-windows-msvc.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "mac-arm64",
+      "win-x64",
+      "win-arm64",
+      "win-x86"
+    ],
+    "archive": "rust-src-1.86.0.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-src-1.86.0.tar.xz",
+    "upstreamDigest": "sha256:f1896fa3cd8d55ff0f9fc6c9e6d99079b8a15ec5bbeecfaa8faed9a36de753de",
+    "sha256": "f1896fa3cd8d55ff0f9fc6c9e6d99079b8a15ec5bbeecfaa8faed9a36de753de",
+    "bytes": 3053544,
+    "files": [
+      "payload/rust/rust-src-1.86.0.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "mac-arm64"
+    ],
+    "archive": "rust-std-1.86.0-x86_64-apple-darwin.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-std-1.86.0-x86_64-apple-darwin.tar.xz",
+    "upstreamDigest": "sha256:3b1140d54870a080080e84700143f4a342fbd02a410a319b05d9c02e7dcf44cc",
+    "sha256": "3b1140d54870a080080e84700143f4a342fbd02a410a319b05d9c02e7dcf44cc",
+    "bytes": 27137472,
+    "files": [
+      "payload/rust/rust-std-1.86.0-x86_64-apple-darwin.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [
+      "mac-arm64",
+      "win-x64",
+      "win-arm64",
+      "win-x86"
+    ],
+    "archive": "rust-std-1.86.0-wasm32-unknown-unknown.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-std-1.86.0-wasm32-unknown-unknown.tar.xz",
+    "upstreamDigest": "sha256:983b8f9148ea8e5ca6013497b44705c31f8d551b5c2010f24adccf9c1ad53c74",
+    "sha256": "983b8f9148ea8e5ca6013497b44705c31f8d551b5c2010f24adccf9c1ad53c74",
+    "bytes": 20618420,
+    "files": [
+      "payload/rust/rust-std-1.86.0-wasm32-unknown-unknown.tar.xz"
+    ]
+  },
+  {
+    "kind": "rust",
+    "platforms": [],
+    "archive": "rust-docs-1.86.0-aarch64-apple-darwin.tar.xz",
+    "url": "https://static.rust-lang.org/dist/2025-04-03/rust-docs-1.86.0-aarch64-apple-darwin.tar.xz",
+    "upstreamDigest": "sha256:920384816bf20300801335fc532139a2178b40b703490c84f4dc3a991e24a4e9",
+    "sha256": "920384816bf20300801335fc532139a2178b40b703490c84f4dc3a991e24a4e9",
+    "bytes": 22332844,
+    "files": [
+      "payload/rust/rust-docs-1.86.0-aarch64-apple-darwin.tar.xz"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+payload/rust/rustc-1.86.0-aarch64-apple-darwin.tar.xz|23b8f52102249a47ab5bc859d54c9a3cb588a3259ba3f00f557d50edeca4fde9|rust|2|rustc-1.86.0-aarch64-apple-darwin/rustc
+payload/rust/cargo-1.86.0-aarch64-apple-darwin.tar.xz|3cb13873d48c3e1e4cc684d42c245226a11fba52af6b047c3346ed654e7a05c0|rust|2|cargo-1.86.0-aarch64-apple-darwin/cargo
+payload/rust/rustfmt-1.86.0-aarch64-apple-darwin.tar.xz|45e2d3543ea1abc2aa5dad894452c848bf2c75df83c8b175c418166baee09d37|rust|2|rustfmt-1.86.0-aarch64-apple-darwin/rustfmt-preview
+payload/rust/clippy-1.86.0-aarch64-apple-darwin.tar.xz|239fa3a604b124f0312f2af08537874a1227dba63385484b468cca62e7c4f2f2|rust|2|clippy-1.86.0-aarch64-apple-darwin/clippy-preview
+payload/rust/rust-analyzer-1.86.0-aarch64-apple-darwin.tar.xz|fa7e950572be6ac549b0ef65ef666a37de077278ccc77e802ecf8db7b6501f64|rust|2|rust-analyzer-1.86.0-aarch64-apple-darwin/rust-analyzer-preview
+payload/rust/rust-std-1.86.0-aarch64-apple-darwin.tar.xz|0fb121fb3b8fa9027d79ff598500a7e5cd086ddbc3557482ed3fdda00832c61b|rust|2|rust-std-1.86.0-aarch64-apple-darwin/rust-std-aarch64-apple-darwin
+payload/rust/rust-src-1.86.0.tar.xz|f1896fa3cd8d55ff0f9fc6c9e6d99079b8a15ec5bbeecfaa8faed9a36de753de|rust|2|rust-src-1.86.0/rust-src
+payload/rust/rust-std-1.86.0-x86_64-apple-darwin.tar.xz|3b1140d54870a080080e84700143f4a342fbd02a410a319b05d9c02e7dcf44cc|rust|2|rust-std-1.86.0-x86_64-apple-darwin/rust-std-x86_64-apple-darwin
+payload/rust/rust-std-1.86.0-wasm32-unknown-unknown.tar.xz|983b8f9148ea8e5ca6013497b44705c31f8d551b5c2010f24adccf9c1ad53c74|rust|2|rust-std-1.86.0-wasm32-unknown-unknown/rust-std-wasm32-unknown-unknown
