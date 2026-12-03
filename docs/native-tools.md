@@ -16,10 +16,15 @@ rustc -vV
 
 The photos specify MSVC **14.44** (the compiler reports **19.44**) and the Windows 11 SDK **10.0.26100**. Native SDK libraries and headers must match the target. Prepare x86 builds on a supported 64-bit development host if your 32-bit operating system cannot host Visual Studio 2022. For ARM64 targets, select the ARM64 components and an ARM64 developer prompt.
 
-IT can use the existing company tools or prepare a Microsoft layout on a connected Windows staging machine. Download Microsoft's Visual Studio **2022** Build Tools bootstrapper from its official page. From an elevated staging prompt, run the repository script with the path to that file and the intended short layout path. It requests the pinned v143 x64/x86 and ARM64 components and SDK, then invokes Microsoft's layout verification. Transfer the verified directory through your internal channel. [Microsoft bootstrapper and layout procedure](https://learn.microsoft.com/en-us/visualstudio/install/create-a-network-installation-of-visual-studio?view=vs-2022) · [Component identifiers](https://learn.microsoft.com/en-us/visualstudio/install/workload-component-id-vs-build-tools?view=vs-2022)
+IT can use the existing company tools or prepare a Microsoft layout on a connected Windows staging machine. On a connected preparation machine with Node, use the following command to retrieve the pinned Visual Studio **2022** bootstrapper and x64, ARM64 and x86 runtime installers into your internal staging directory. It checks the Microsoft content hashes. IT can also download the bootstrapper from Microsoft's official page.
 
 ```bat
-call scripts\prepare-msvc-layout.cmd C:\Downloads\vs_BuildTools.exe C:\VSLayout
+node scripts\fetch-microsoft.mjs C:\Downloads\MicrosoftIntake
+```
+ From an elevated staging prompt, run the repository script with the path to that file and the intended short layout path. It requests the pinned v143 x64/x86 and ARM64 components and SDK, then invokes Microsoft's layout verification. Transfer the verified directory through your internal channel. [Microsoft bootstrapper and layout procedure](https://learn.microsoft.com/en-us/visualstudio/install/create-a-network-installation-of-visual-studio?view=vs-2022) · [Component identifiers](https://learn.microsoft.com/en-us/visualstudio/install/workload-component-id-vs-build-tools?view=vs-2022)
+
+```bat
+call scripts\prepare-msvc-layout.cmd C:\Downloads\MicrosoftIntake\vs_BuildTools.exe C:\VSLayout
 ```
 
 On the offline machine IT can install those same components from the verified layout.

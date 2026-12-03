@@ -53,3 +53,7 @@ for (const c of await json(reviewBase,'inventory.json')) await verify(reviewBase
 const git = await json(root,'registry/git.json');
 for (const g of git) await verify(root,g.files,g.bytes,g.sha256);
 console.log('Verified '+crates.length+' registry archives and '+git.length+' offline Git bundles.');
+
+const lfs = await json(root,'registry/lfs.json');
+await verify(root,[lfs.archive],lfs.bytes,lfs.sha256);
+console.log('Verified the source asset archive for '+lfs.files.length+' upstream Git LFS paths.');

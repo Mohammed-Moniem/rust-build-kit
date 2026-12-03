@@ -1,0 +1,1827 @@
+{
+  "archive": "registry/egui-lfs-6d518fc7.tar",
+  "sha256": "04295b1a29467f12841db89e34837c2a300ea7e5234c6a4eaf294c3a27f51c51",
+  "bytes": 30177280,
+  "files": [
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_app/tests/snapshots/clock.png",
+      "sha256": "a43087d5d663daf226b1c3e5002666fa4f3d9cb8d009b4cf009e6efd95925f44",
+      "bytes": 320729
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_app/tests/snapshots/custom3d.png",
+      "sha256": "fed91e0eadb764fb91dc1b32596b2d0f6619a22ebf412328546998f31b789da8",
+      "bytes": 94238
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_app/tests/snapshots/easymarkeditor.png",
+      "sha256": "3afa58a317b3459c1c56acb593a34151567ce313933ab1f1bc5ebd027e854a94",
+      "bytes": 169431
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_app/tests/snapshots/imageviewer.png",
+      "sha256": "4ab6372c7e46c7096d2b2fd2fba79decd1e042763718dc89173180e0bd022f31",
+      "bytes": 103515
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/band_pinch.png",
+      "sha256": "8873103d53207a5369cdc9e5e118557b1a8ea15c10d71fbb3aa6261b58453f97",
+      "bytes": 6953
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/color_picker.png",
+      "sha256": "6930c7f09927aaf0252442ce98aa638b8037d9dbfb2d86381e1c1553a354e4ee",
+      "bytes": 143737
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Band.png",
+      "sha256": "9e2b23a7ef375009fb7cedc4202402c95a1b83caf2e867f6ba6d0333d2562a47",
+      "bytes": 50102
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/B\u00e9zier Curve.png",
+      "sha256": "e502464e3edea6186415a5b01257d936d54cdc51475e37db85bced83d8ae5692",
+      "bytes": 32790
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Clipboard Test.png",
+      "sha256": "1c659074489bf611f39514f0910308e8f3a6d935e3039c3dd6afa92e45b8d561",
+      "bytes": 28112
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Code Editor.png",
+      "sha256": "b9853d4dd9d4fc9140facb92d06ecea06ac624cdbc274fad8518bfa22f1d8755",
+      "bytes": 27415
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Code Example.png",
+      "sha256": "5cc45dfb3b55cedc7028f07717b10c415d4c65d2eb5acaed962db54d75f2646b",
+      "bytes": 75355
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Completion.png",
+      "sha256": "3fa78bb2b76e334c79662053b79b2144d973eb586bb4d4ea3eaad8ae3c865f61",
+      "bytes": 25022
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Context Menus.png",
+      "sha256": "eb2bc4a38f20ed0f5fced36e8e56936bee328b24a0a45127d5d3739d40331cb7",
+      "bytes": 15514
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Cursor Test.png",
+      "sha256": "d59a9469875e1ac093bb4d0b09c1c0cbd866341a1b2abf9244d4d35f052f7b29",
+      "bytes": 68112
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Dancing Strings.png",
+      "sha256": "1c7e1b75f5a823450c488688c2933d5ef4ec6e981a0201f82ae8cb2d14eaed70",
+      "bytes": 27441
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Drag and Drop.png",
+      "sha256": "2146219468fbdeccbe9af7f4f818ee9b8de29f87e18fa826154ae244edf807dc",
+      "bytes": 21006
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Extra Viewport.png",
+      "sha256": "b8a6ab24302cac6ec80ac9b30354df8db96322a6f5131224eca98ccf75404b95",
+      "bytes": 11104
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Font Book.png",
+      "sha256": "2068470a91f9fd3c722291d884ff93366ad9655a944ad83e960e2b5eca5b58c9",
+      "bytes": 55792
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Frame.png",
+      "sha256": "0bbb9e348c80739f68b19e7607ed67742ffba21cf170ffdd422f19a0a87de58f",
+      "bytes": 27157
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Grid Test.png",
+      "sha256": "ead05ae31a8c6257dcf4bed66db057333c06b2d6bff94004c25cfff082692a01",
+      "bytes": 101728
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Highlighting.png",
+      "sha256": "24dd35aa8734e30aa3a5e364b212ecf48d3e1374e74f2611a2c8b10cd64a43f4",
+      "bytes": 18589
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/ID Test.png",
+      "sha256": "aa51a5c91ca50bb3b5c302361b7b5db259b08015fab093b3d2ec3e6e68b0ffc8",
+      "bytes": 114651
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Input Event History.png",
+      "sha256": "828c9020b2c26c779c774cf89f94f9ecc040d553d3fb1575dda5f31704ab97b2",
+      "bytes": 24641
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Input Test.png",
+      "sha256": "0affc0f1c321991125dc02be9813df53e624e3aebe8a200646c8106471638dce",
+      "bytes": 51311
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Interactive Container.png",
+      "sha256": "48e08ec1fbcddd6cfb76851f7014f761c8408ac5952835d5002f02fab35bc1aa",
+      "bytes": 22152
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Layout Test.png",
+      "sha256": "82fc6bbc9868d640a07f9caf75e2da54312a9be06f12c182bec0289077c57697",
+      "bytes": 47783
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Manual Layout Test.png",
+      "sha256": "cf3524ebce4085f7c7aea66e237898faf82cfd9a0aaafcb0d9f30ed9338b7dc1",
+      "bytes": 24963
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Misc Demos.png",
+      "sha256": "03477d8fbd6171766db139c21e6089e889f4921a345f604459d761b7a178f102",
+      "bytes": 60022
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Modals.png",
+      "sha256": "0e1122b1653464c5da791c5782121abac1d5a5be5c74b988348e8366013bc9fc",
+      "bytes": 34201
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Multi Touch.png",
+      "sha256": "4dd932df9e74618eefa107dd880a205253e969225f7a13667bd790239bebebb1",
+      "bytes": 35457
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Painting.png",
+      "sha256": "9575ccd3b52cffab1ccf224b049253941df7649a9f68e77cc873333cf5c74215",
+      "bytes": 18219
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Pan Zoom.png",
+      "sha256": "dfa05d7f8c36b51c054253fbe8483c38637a12dde4a9d6051b226680820db319",
+      "bytes": 25097
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Panels.png",
+      "sha256": "88c51e33ef843b409d981bf162b24d5b6109b5146fd4dc139fbc81e99ef34538",
+      "bytes": 338833
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Popups.png",
+      "sha256": "ad34fd828e3250ab2fb3e57a32a741669cec73912e3e9127fa1cdcd8c697893b",
+      "bytes": 59075
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/SVG Test.png",
+      "sha256": "333405f18f33641583381f388cf5b0f649c96825e641e0432b984ed13442d5c0",
+      "bytes": 19426
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Scene.png",
+      "sha256": "0732a53091975f5e26fe668ec79d3301a7ff12620cf3fac924f1266d87b8d2d7",
+      "bytes": 33259
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Screenshot.png",
+      "sha256": "fccda10cefcb96d73ce06752df292e6ed18186bce66a4ef6888b28011871721b",
+      "bytes": 24186
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Scrolling.png",
+      "sha256": "1f5ec70332cb75cbc1986157c310fd5dd176bd5e6a87f8475f484e618355aab1",
+      "bytes": 149518
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Sliders.png",
+      "sha256": "6e650d3d79baa44e7b52d76c870d30d8b80700167c9f8862b9a5cf98d40ac2bd",
+      "bytes": 120251
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Strip.png",
+      "sha256": "d40c24bdbfa1c3ae1b6d9235f3fb0751dad1c2736b62f8640adf91f3c0fc69eb",
+      "bytes": 26077
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Table.png",
+      "sha256": "e86c4b03e3aea581d12ec055591a1640d0cb0fbaa31b4eea6cd52c46b27a93fe",
+      "bytes": 66181
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Tessellation Test.png",
+      "sha256": "fc3a9476cc844557e4fe4d451137615d09d48a5bc3c425fe646c01b02bd7c4c6",
+      "bytes": 63781
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Text Layout.png",
+      "sha256": "b28fcc6140cfb7f68e14e0ad3aaaeceaa8ceb8118ac5b597823bfa0f05b831c6",
+      "bytes": 79584
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/TextEdit.png",
+      "sha256": "9367a23a365643b7f1c811c1ad2e53f9e78e4ef429d7cd39467f6a620a88b1ce",
+      "bytes": 31222
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Tooltips.png",
+      "sha256": "6344a10fe89866b66a7cc7cde5ae54b93ae7e7c3735aa2cf91a205b6897ba540",
+      "bytes": 63385
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Undo Redo.png",
+      "sha256": "f2bb605b7cc6236ce8eb1f10d5785044e7180562e5b469507f43183aa5c8a100",
+      "bytes": 14342
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Window Options.png",
+      "sha256": "17e757ee5c31253a3fbbf6e97b4ae28bfce0ac43914c34db8a6b45f8f5673952",
+      "bytes": 43956
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/demos/Window Resize Test.png",
+      "sha256": "96dbe3cbe2c9c50b6c2fd93aff85a142d41df97fbfb541635ada0967ad4d6ecf",
+      "bytes": 449095
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/fixed_width_band_matches_path_stroke.png",
+      "sha256": "5ab654470bd5e58224f2744010b695304525e5a94d4c8805f7d9c9b94b0c5a3b",
+      "bytes": 10494
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/image_blending/image_x1.png",
+      "sha256": "614046db82ef103f65bec3c09cc6afd9ee2b3835e9d32e2adff98f6d56714b22",
+      "bytes": 807
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/image_blending/image_x2.png",
+      "sha256": "a6298072b162623cec47d268fed5f8aa6189a2cf69074924a6eba26994fc6330",
+      "bytes": 2027
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/image_kerning/image_dark_x1.png",
+      "sha256": "6d64cc7d014cf063689a4dd8a6cdd87eb944f9637890baf32f59a258342400bf",
+      "bytes": 15400
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/image_kerning/image_dark_x2.png",
+      "sha256": "9e9f800546cc98bbd92f31072aceef10b5b8b9bbef0db4c8f4dbae652aefec61",
+      "bytes": 35918
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/image_kerning/image_light_x1.png",
+      "sha256": "e3f6e1cc6a069ac96ff9e039ce85462453ee943b4cb46080550bc1c0749ad658",
+      "bytes": 16085
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/image_kerning/image_light_x2.png",
+      "sha256": "5901b5a8201b85b51118193eef300749a4569eedc62043cd4e03f76e73a12f51",
+      "bytes": 39222
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/italics/image_dark_x1.00.png",
+      "sha256": "19c9ae55906e0ad18a9507898884ec31ef785c498fb8d10267ee848bd3f17186",
+      "bytes": 6705
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/italics/image_dark_x1.41.png",
+      "sha256": "6f13116cb76e52620221b41c8dbd37b74a0da513402cbb2cb7e70c89027f5e31",
+      "bytes": 10313
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/italics/image_dark_x2.00.png",
+      "sha256": "6869b180f2d1dcfd9fcbb215ed3febfbe548f30035560272a4e11e465f20c592",
+      "bytes": 16567
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/italics/image_light_x1.00.png",
+      "sha256": "132f060b2e20b4cc0c55062367381f47856a5cc10310b903dbddc3790f475581",
+      "bytes": 6942
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/italics/image_light_x1.41.png",
+      "sha256": "e5ec63c5e2f5bb5c0048ee67df5b821a30f89ba35dbedf72e7bc91e04a5f8359",
+      "bytes": 11007
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/italics/image_light_x2.00.png",
+      "sha256": "491bb98b22cf56e50d3ed10a10649db15aaffb93d7e045dfecfa26e98f537c35",
+      "bytes": 18070
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/modals_1.png",
+      "sha256": "3debda0c00a710cb58c0d4c9e55f80102b042ad4165ad4c6b3f37b7e8e2466ac",
+      "bytes": 48428
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/modals_2.png",
+      "sha256": "272ee847fd0d627a3eaf33e87ccc91c097e135c62c828aa7735cfca1e744814b",
+      "bytes": 49364
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/modals_3.png",
+      "sha256": "5819f38713c6cbc570e391cc66328a39346299897f60431ac7965e45ad2f6913",
+      "bytes": 44752
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/modals_backdrop_should_prevent_focusing_lower_area.png",
+      "sha256": "98fba9c75585e9439effed40637d359af363090e9127192336ea61e03958dbc0",
+      "bytes": 44704
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/nearest_texture_filtering.png",
+      "sha256": "72e133c853ab933d37711665ce1278f8f23ce35b8a74a46559f269d0dfd0bf40",
+      "bytes": 353
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/rendering_test/dpi_1.00.png",
+      "sha256": "7b7fdbcfff8faa15540284f2445e2279e9c420b22608034c927a6f76086061d4",
+      "bytes": 567813
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/rendering_test/dpi_1.25.png",
+      "sha256": "c392cdae33a8e2e51163c41c93873619d3665db742d32644f2adcadc0b34dacc",
+      "bytes": 715341
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/rendering_test/dpi_1.50.png",
+      "sha256": "389f01a3f9a2723fa3c45b2962dacaa73a65de76b9a694140630ad04390cf86a",
+      "bytes": 933606
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/rendering_test/dpi_1.67.png",
+      "sha256": "263e7a61e43f31ac08f89b2e31629243cd90fa6b5c30ecdeb0aa9125ad8c02b4",
+      "bytes": 1036152
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/rendering_test/dpi_1.75.png",
+      "sha256": "4235aa47bce3a936407d12710e22895457791f2c246afecde474629a21564913",
+      "bytes": 1082991
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/rendering_test/dpi_2.00.png",
+      "sha256": "8a1eb82cf01e26abf1e76113aa42b9b57ea0297eb38a74ed8b79875b6215d4a3",
+      "bytes": 1306057
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/syntax_highlighting/sql_fallback_dark.png",
+      "sha256": "1dc1873409f1d3e303eb09b2f1ff05f9c31905a66bf56f9f0e3dc054086e2459",
+      "bytes": 21962
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/syntax_highlighting/sql_fallback_light.png",
+      "sha256": "9714fa875ecc760c071aabe4bef3c431055bb306272217e57dc71fe1cb255ce5",
+      "bytes": 20353
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/syntax_highlighting/sql_syntect_dark.png",
+      "sha256": "836fe297a0c9c1e245b441d5286c34249fc9cd69cd1c373ef8064eb314d43abc",
+      "bytes": 22682
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/syntax_highlighting/sql_syntect_light.png",
+      "sha256": "9320ded8da4dec65a35742ccd77949acc2305413c70259ed141012483f838862",
+      "bytes": 22934
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/tessellation_test/Additive rectangle.png",
+      "sha256": "ea0c513a5410fcba9e5bab5f82bb11ff88eb9319d39a2c33a9df60e697ae0834",
+      "bytes": 48304
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/tessellation_test/Blurred stroke.png",
+      "sha256": "2b5acee3b85b1ca7fc91ccc4da1b7f371ec7763f14d441cf2f0e9edc02dedcb4",
+      "bytes": 90111
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/tessellation_test/Blurred.png",
+      "sha256": "2b874aa52310eb2890d00896bad2845342a12284230cbe36865d7bc088982c18",
+      "bytes": 122044
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/tessellation_test/Minimal rounding.png",
+      "sha256": "b87e1f14e6d5796eafd55dd0785a963ca4548f53f976be670033e804c1ca8062",
+      "bytes": 54673
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/tessellation_test/Normal.png",
+      "sha256": "96f9c7d2156449c7d6dd1d29bc4bcc13aa391e246ce2714bc114da19d1e4c626",
+      "bytes": 57847
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/tessellation_test/Thick stroke, minimal rounding.png",
+      "sha256": "3acd3e5bd65076aa22a956f94f09911f8be159d71ed7dc8255736be6e78c564f",
+      "bytes": 58305
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/tessellation_test/Thin filled.png",
+      "sha256": "7acd17473cb464b72eeb402a2152d0a752330fd19f1fab3eaaf03c01647290c6",
+      "bytes": 39084
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/tessellation_test/Thin stroked.png",
+      "sha256": "a452f42b0fd2d630297c159bf1ff9732b0c30ef1f3fcc980d86d2e2737c4bc73",
+      "bytes": 39104
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/text_selection_0.png",
+      "sha256": "d7d8578b55ed8fdaf2062cb53d7320555e490289ff9efb30f39ebb697d2e252e",
+      "bytes": 6529
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/text_selection_1.png",
+      "sha256": "5e09ec77bd473ad6695557b78d4967ade09b12100f04bc66d0e29779dfb0d551",
+      "bytes": 6495
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/widget_gallery_dark_x1.png",
+      "sha256": "ae4f82da8f3f27dd170c8b3f952fc40a1e38988abe82f3a0449087c36a8190f1",
+      "bytes": 71839
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/widget_gallery_dark_x2.png",
+      "sha256": "a39ff3d9edb10ebda88806375742f03b322511d0a148840acca58d5ad71f785f",
+      "bytes": 168058
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/widget_gallery_light_x1.png",
+      "sha256": "107816d448ea22fd5a5fbd805ad5f3efdc983fc1c82e7d25685685a82c8ee84e",
+      "bytes": 66163
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_demo_lib/tests/snapshots/widget_gallery_light_x2.png",
+      "sha256": "41080ea41755f6efb344ce00399b4d895a64df32e10c4232529acd57c446fef7",
+      "bytes": 161349
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_extras/tests/snapshots/syntax_highlighting_dark.png",
+      "sha256": "d36b027c78abb05080d29e917b9f56f2bbacbaea663a5802871c0ee75ed757a4",
+      "bytes": 48840
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_extras/tests/snapshots/syntax_highlighting_light.png",
+      "sha256": "3c88c3e71c563f7a6ccc9a824d1ac8affc6447a21ae87b3d28719aaebcde5cef",
+      "bytes": 46710
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/combobox_closed.png",
+      "sha256": "a3caeee4b0929dce895210f88d647884bf37a68ea63a318473809edd492585b5",
+      "bytes": 4625
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/combobox_opened.png",
+      "sha256": "ec9302686c07334ee9c28dc597096ca08d100b39b519ea6bf4b228834448832a",
+      "bytes": 8335
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/image_snapshots.png",
+      "sha256": "cd2ff48cae729b3f957b1630bef23e94fb2176982c06ec3f123c1a0892fc536d",
+      "bytes": 1959
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/menu/closed_hovered.png",
+      "sha256": "371de129958a80a02a9536ed76ca593324ebe94c08daddaed5b0f2536f9bdee0",
+      "bytes": 11284
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/menu/opened.png",
+      "sha256": "23c94257030c34aac5944a1fc43254fe9dc8d34f1b0e216493035ba82fdda41d",
+      "bytes": 22026
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/menu/submenu.png",
+      "sha256": "388dc062820cfb0a3c540f258ca8d3c54e289971b95697b5092f7e0d5962de7f",
+      "bytes": 29360
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/menu/subsubmenu.png",
+      "sha256": "1cc46ceac475c9c81bc2df85cf2e045ac40a25e44b1d8f8d885ba8f0fb539e31",
+      "bytes": 34234
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/override_text_color_interactive.png",
+      "sha256": "c43e9c484346b6da08e4d17ca66fe5a2fa4dc1dca9e84326ef79c3b151127f7c",
+      "bytes": 20323
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/readme_example.png",
+      "sha256": "e48440179eb1eef710c492a77afe5d98b16df67a60d7efc092bcf0f7c2a2333a",
+      "bytes": 2259
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/should_wait_for_images.png",
+      "sha256": "4ae52d6761a4d0b95b38ca4ca34c10751eef1ab2a54a62786c55bee3a3522ba1",
+      "bytes": 2050
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/submenu_style.png",
+      "sha256": "1f4e9a99d16b83a19fff61a0ad6354b1c25d611a8ad1e28ab1262fe69db26461",
+      "bytes": 16380
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/test_ime_composition_visuals_cursor.png",
+      "sha256": "3e40632e1c9d4e1dec67141c401590a4e524b42875ffab2a94ee660921e5d6ae",
+      "bytes": 9508
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/test_ime_composition_visuals_segment.png",
+      "sha256": "41f2f6089afea73c8c99383768a1f52995705260529147a66e68e17650ffc529",
+      "bytes": 9477
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/test_masking.png",
+      "sha256": "7ddac0bff10e6699c0ab2d9ea3679d5047d6099b7ba3540d1ebc144361f07d86",
+      "bytes": 5517
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/test_scroll_initial.png",
+      "sha256": "8d6e2cc5e70b04ab41a52a3b080b40b05ccb7d9f4e51cadebc1210d364dcd5f1",
+      "bytes": 6942
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/test_scroll_scrolled.png",
+      "sha256": "b0d3a44da89d7205c63f72d1a75417859a112560bf5bd634587b39fa5f9df867",
+      "bytes": 7901
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/test_shrink.png",
+      "sha256": "db6f35e7dabe8f6d3766df022e5643f8461c3c2476959682622b793d59bf7c40",
+      "bytes": 2833
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/test_tooltip_hidden.png",
+      "sha256": "db6f35e7dabe8f6d3766df022e5643f8461c3c2476959682622b793d59bf7c40",
+      "bytes": 2833
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/test_tooltip_shown.png",
+      "sha256": "d785e2073627f33a2e7a23a47e0e0b8ca9570f45d4de3d8b545b473c1a9e75b5",
+      "bytes": 4940
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "crates/egui_kittest/tests/snapshots/window_outer_size.png",
+      "sha256": "577b73f652bc8116b5728fe404939bda5f3fd5a9cab22fc12e2b7e7416d40d3c",
+      "bytes": 23491
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/confirm_exit/screenshot.png",
+      "sha256": "79ee820be9374c44e684373acb62fe7bcfaa2347346d1aed8083a706f6cae8c9",
+      "bytes": 3798
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/custom_3d_glow/screenshot.png",
+      "sha256": "c02ea6a9b0f2d215255b5550237f3d9aa43b257849591cc8a1cd206f401c2747",
+      "bytes": 28455
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/custom_font/screenshot.png",
+      "sha256": "c13f5b5f70c194316bbb116700619fd1611f423ae86244d1668f21ba622aaa45",
+      "bytes": 7104
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/custom_font_style/screenshot.png",
+      "sha256": "3d705d757b1689f3730a673988ffd2b3f8c1729c8c84b4236cd72593420ff0bd",
+      "bytes": 109694
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/custom_keypad/screenshot.png",
+      "sha256": "47824260198948781b00c03b8fa213ed1d49c1dcf666e8a6765b704662535945",
+      "bytes": 39832
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/custom_style/screenshot.png",
+      "sha256": "8b921383358c9c89dbb9fb806ffb627f19b25c892d342a44496905e2953d0e6d",
+      "bytes": 127741
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/custom_window_frame/screenshot.png",
+      "sha256": "8d153d2468d7099f2da099c5ea65329196a83baf112b292de1c5a6ce758dfced",
+      "bytes": 17635
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/external_eventloop/screenshot.png",
+      "sha256": "52c47927d0c4caace5e5489cb3c6e4880f4f29b34378e072222ad8492225fef0",
+      "bytes": 9366
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/file_dialog/screenshot.png",
+      "sha256": "93689f54b621ab0e978a123492ba64615e67815c39df7e3869f233cdd16f6ded",
+      "bytes": 5558
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/hello_android/screenshot.png",
+      "sha256": "16bb465d73b7cf8133aee8cdb773a10d213ad23359a21c0bc2af3e4f9893057f",
+      "bytes": 507047
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/hello_world/screenshot.png",
+      "sha256": "ac6e85577844ba1e4cdaa6ee7db18a6538daa4fc75e5859c72d7da1a6cb8a934",
+      "bytes": 12799
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/hello_world_simple/screenshot.png",
+      "sha256": "7cde6a351fbcf5a5d3b5474353c627a9c93801563880b7ff41dfa025da3c6d37",
+      "bytes": 8587
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/images/screenshot.png",
+      "sha256": "aab48522ee4e3382982a0ee558a78e7b501ab4205c793a66078c6e74631bd7a5",
+      "bytes": 79718
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/images/src/ferris.gif",
+      "sha256": "6d345900812c80242e5fe25c58e7193a6bc99e34ee5b62466a1f697942ad02b6",
+      "bytes": 616440
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/keyboard_events/screenshot.png",
+      "sha256": "c4b314fc336e6cf027594b3ca123318bc4772fb611486170fd370cfa6a56edc5",
+      "bytes": 9599
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/popups/screenshot.png",
+      "sha256": "fb79ed9f98a4e5b452f52c9d5a857126481aad7c98e871895b8eea90d89c61c7",
+      "bytes": 20053
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/puffin_profiler/screenshot.png",
+      "sha256": "bfc5dcdf4e4a606cc5b656cfe61d9def9ce1a2eb515003a6a339fefc9335079e",
+      "bytes": 29711
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/screenshot/screenshot.png",
+      "sha256": "3f10d62379e4220b0d052c1e5db39056d9fdd44ba07f4afe375c8dc659815e69",
+      "bytes": 6645
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/serial_windows/screenshot.png",
+      "sha256": "d49b29f2204d2a103b3790302f1742fc88b4cb28783359917c2435b705b7c072",
+      "bytes": 4979
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/svg_glyph/screenshot.png",
+      "sha256": "41abb53ff9d8eacd6877c6178c0dd7ef123591c8a1eab380e2370b828bb67801",
+      "bytes": 62142
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "examples/user_attention/screenshot.png",
+      "sha256": "d3b56bdd917a8f789f5bad954bbd37fc27ddec404025dd0608894e5d50e9f37f",
+      "bytes": 7375
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/0.9.0-disabled.gif",
+      "sha256": "f2ceed80d228241a0c1aa21a1bf624dcad146d92a416a75274448da6ecc4ccc7",
+      "bytes": 1108622
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/demo-2020-08-21.png",
+      "sha256": "c21191f2d972d442fe80c0efdfc79a2dbde92bfaa7d2dc428ce073f450992437",
+      "bytes": 29152
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/demo-2020-10-24.png",
+      "sha256": "046602f4d2b23265c049e9b76bbeb576947082273cfed662c758e1c12381717f",
+      "bytes": 29867
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/demo-2021-01-02.png",
+      "sha256": "576f044905960c0838eff40d1d6a421d7eb8533312d5d51dbb85e2d33d8c0427",
+      "bytes": 28419
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/demo-2021-01-17.gif",
+      "sha256": "7ce457378115f18947cf54a71407c17b9581b51be82a2b7da78957576566ce27",
+      "bytes": 171446
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/demo.gif",
+      "sha256": "460494c9054a836f490da34e5111a1b2cf07d7e5eeb83b3972bb335ed60ae690",
+      "bytes": 93661
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/demo_light_mode.png",
+      "sha256": "1541a7df6a1dfa8e4e14b75b35c77e1f61c23e2a328badb3b919a0e3398b4e61",
+      "bytes": 76839
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/egui-0.10-plot.gif",
+      "sha256": "7624e77b72eb6b60110f4b1d3aea6613fb86f049915c873c0ff8a4401b7fc4a2",
+      "bytes": 4180567
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/egui-0.15-code-editor.gif",
+      "sha256": "91e86705b3dcbd3ffffbe80906858f0ec8eb68f0f022999a7bddd1b891b3a894",
+      "bytes": 235188
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/light_theme.png",
+      "sha256": "0c926fafe1e11c9e1c6eaf8035d0295f7f281a6dc9c66f19daf1972dba8df39a",
+      "bytes": 138057
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/pompodoro-skin.png",
+      "sha256": "a8c16f1331008761805c90d6bc0909c6130588ee50f304a2f1f3c845d1eda696",
+      "bytes": 79108
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/rerun_io_logo.png",
+      "sha256": "31d20d9fd77782f566c58eb247c724fb7d14578b6645be11ed1355f2fca15d5c",
+      "bytes": 4954
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/widget_gallery.gif",
+      "sha256": "8844a5de9c60009a0f5eedadf5a276eaab9b4de17479284d524aa7061fdbda92",
+      "bytes": 1320329
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/widget_gallery_0.23.gif",
+      "sha256": "30c5e5aae749789ba2fbec9ff7dfd2ac08a5588f8c0515f0340e0c5f328d8caa",
+      "bytes": 201283
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/widget_gallery_0.23_light.png",
+      "sha256": "d7a6b856b4f45594be322768f101c23f7a7be87fa7c49652dc1bfa51c976cc32",
+      "bytes": 231978
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "media/widget_gallery_0.8.0.gif",
+      "sha256": "c8c82f97cdf613e1cd4e6e960081909a928de813066b3dcf02649c41a24851c5",
+      "bytes": 1187985
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/aligned/all_nine_positions.png",
+      "sha256": "dd8f9358d6dd69904083eec9963fdd455ccaa04561345ae968ba528867c5f1f8",
+      "bytes": 12687
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/aligned/at_bottom_leaves_space_above.png",
+      "sha256": "2a2ba04783b634c8b391ad210ed94c47a5473251aa1c52e463f3d37293fd2007",
+      "bytes": 5821
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/aligned/at_right_leaves_space_to_the_left.png",
+      "sha256": "2cf0b7d08f49135edbad06181da91bc0a227e2d59d1f0372698b6cc73b3a81fd",
+      "bytes": 4188
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/aligned/oversized_contents_clamped.png",
+      "sha256": "3f74aeb75ffadbba1c3c624eedd53fa4bec4d14ee179b0fc9069f3b70a5f549a",
+      "bytes": 4065
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/aligned/resize_0_short.png",
+      "sha256": "4328395c17c942df6a4f3a52e9b247094e5bd23bb5dece28bcdfbdb208d04040",
+      "bytes": 1296
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/aligned/resize_1_long.png",
+      "sha256": "b101e6248a40395125c3b376065fc10631f29acc07df738e2e17fa0e35c80797",
+      "bytes": 4982
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/aligned/resize_2_short_again.png",
+      "sha256": "4328395c17c942df6a4f3a52e9b247094e5bd23bb5dece28bcdfbdb208d04040",
+      "bytes": 1296
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/aligned/several_in_same_ui.png",
+      "sha256": "9be532409a615a3c3d62a8e3c686f0fb3bacbd0ec21cbf09fdc6c6f439eb032e",
+      "bytes": 4616
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/atom_layout_nesting.png",
+      "sha256": "17dae58f43bc51568e60d805b2edeb5363c63a3219f34677a5f65171e489311f",
+      "bytes": 7748
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/atom_letter_spacing.png",
+      "sha256": "c6f57083d80681c6e9bf0a0d437d124934fd28b36a85cfcd9b3ab723b01622bf",
+      "bytes": 2202
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/button_shortcut.png",
+      "sha256": "4a9533d922e4f8ad1bbe5e030edfc68cf5de99fe09321220390835aa42b28565",
+      "bytes": 1725
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/child_tooltip_should_win_over_container_tooltip.png",
+      "sha256": "1f35297cad33257c24ae9febd50da5831cc2a8f79ac752413bdedf4ec6b35459",
+      "bytes": 3529
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/container_tooltip_should_show_when_hovering_child.png",
+      "sha256": "00b0211b18d3a01699103bcb8149c544127799739c635ab540214bca2015ebb0",
+      "bytes": 4355
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/drop_zone_styling_dragging.png",
+      "sha256": "3de40d92a38bd18fba4d0cd5982e94287f840c52132dd99825c5f736e27f556c",
+      "bytes": 5820
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/drop_zone_styling_idle.png",
+      "sha256": "86ef099b218f6f36fc508cb3e4e9a51646243b4fa5b10123664a6c20f0233fc8",
+      "bytes": 5174
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/grow_all.png",
+      "sha256": "06808124d9c068df4c1c05264f06f85b55166f596a6e849828c21431b4f1c06d",
+      "bytes": 14659
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/horizontal_wrapped_multiline_row_height.png",
+      "sha256": "ba4cc09b6561133904afa405f0ac1b65ef10602a680bc9844b576561fa5d87cc",
+      "bytes": 6617
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/horizontal_wrapped_multiline_row_height_reference.png",
+      "sha256": "d4734309e5fc37dadbdabcc97f36c6e5ca229053fdcd28bfa76bb388c47f94df",
+      "bytes": 6633
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/hovering_should_preserve_text_format.png",
+      "sha256": "78daa3415e3012c0834819de8338dc380e262c5199f0e477b8796b6d11fe606f",
+      "bytes": 12212
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/atoms_image.png",
+      "sha256": "9e1a5767c32e667d6217ae1d00e2687e549a57402fd75e86f4223f84e2976657",
+      "bytes": 369430
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/atoms_minimal.png",
+      "sha256": "0e1ce415b727d7594839a69e5dcf8a0127b63dfa2cabbd31186aea86f9de7a1a",
+      "bytes": 369315
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/atoms_multi_grow.png",
+      "sha256": "71c167e831d6fc1b9e0516b642056b9930d3484ff70633a48073f2c53a9460f7",
+      "bytes": 291030
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/button.png",
+      "sha256": "bfd71c0ab0970e7be80fd1430dcd7f836917e0d4e0ac8306a3ef07e6e4e95d28",
+      "bytes": 334257
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/button_image.png",
+      "sha256": "8c736b030e0db50d642ee5804a577b4b88a378894f73945cbbea4fdfa8f8fc96",
+      "bytes": 372615
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/button_image_shortcut.png",
+      "sha256": "856ba35f4179182004d5c7fd99aa9ad7e1b6411e89b061ecba4cd3803e9cef23",
+      "bytes": 456790
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/checkbox.png",
+      "sha256": "8cf169fb02464b9dfd9908d7c70f1d75c28382302251ef4cae2e3cb7fc105343",
+      "bytes": 401640
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/checkbox_checked.png",
+      "sha256": "e79199aadc0cbaf7c243dd7361d682cbb59ca7959f5846c044b91276e16fe180",
+      "bytes": 429795
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/drag_value.png",
+      "sha256": "f729794a406f31318fc5760f23e7cb65843518e024a42105799021daa877ad12",
+      "bytes": 283670
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/radio.png",
+      "sha256": "bd1fff816dcd8f84596c05e10278817a8ca7dc31e596b782e50590739022ca42",
+      "bytes": 329303
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/radio_checked.png",
+      "sha256": "88d20f67b2495b0b56b61092189d0505d00ef52e8d844f9076d50051df0102c9",
+      "bytes": 349728
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/range_slider.png",
+      "sha256": "f4e91e33157bf00ffb6cb7b9b1afc77e775aa621b696a267038dfbc54e2fb0ef",
+      "bytes": 494873
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/selectable_value.png",
+      "sha256": "ab6ad4285fd1c76d714df0c24628754f00271ff3e38eb7d4513065baf11cf109",
+      "bytes": 395693
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/selectable_value_selected.png",
+      "sha256": "fecbd41cf38596d5b709eb77e063777680e42671091ff2fc7225e23d8d25f80a",
+      "bytes": 425115
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/slider.png",
+      "sha256": "9b3d4509dd71dd3d407bf0403bffac1c2098ab70c87d783e7c0c240e405d12f0",
+      "bytes": 334436
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/text_edit.png",
+      "sha256": "98e4490fd8131b8c6897e5d31b64b0bcc13935951af6be0d3df686f166da1b98",
+      "bytes": 240900
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/text_edit_clip.png",
+      "sha256": "fc79b85b9671533735d39881b536b12b056663ea1a8d3c726daa81a820d7e776",
+      "bytes": 370789
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/text_edit_no_clip.png",
+      "sha256": "0fcfd958e2a925cf3cd259842426d441f950db7a15f2799ea2442ce8b6c8782e",
+      "bytes": 502149
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/text_edit_placeholder_clip.png",
+      "sha256": "2774ec1470f908b4f02881675d754df807414e1a913eadf11a8e2a30f7d95d2f",
+      "bytes": 324730
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/layout/text_edit_prefix_suffix.png",
+      "sha256": "8d7a7f4ecf26c37cafba601bb898ace6c865b421171083698923f352b4c31c11",
+      "bytes": 378105
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/max_width.png",
+      "sha256": "59ca22c7d3e4f70c5c90d7453f89925c48863a33a4534bcf5097620a01a6bc9f",
+      "bytes": 8756
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/max_width_and_grow.png",
+      "sha256": "ebadd4fdbe7423d28b7344a786124b1a1514686d5820b71178ddd8a4cbcfcf89",
+      "bytes": 8757
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_drag/between_collapsed.png",
+      "sha256": "9a21708315ae4514c1ff2c71075ccce2bef4627720808e4eebc9d7922388a17f",
+      "bytes": 5292
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_drag/between_initial_expanded.png",
+      "sha256": "a0c8d12d6f3741d33b993b5390fba5b845778a1f4dcf6d661513e65243978e18",
+      "bytes": 65797
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_drag/between_reopened.png",
+      "sha256": "a0c8d12d6f3741d33b993b5390fba5b845778a1f4dcf6d661513e65243978e18",
+      "bytes": 65797
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_drag/collapsed_handle_hovered.png",
+      "sha256": "d52fa9af78abcfb56276343f1854e2c7fe8472daec0817c9bc2a1039fbb491c9",
+      "bytes": 3499
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_drag/collapsed_handle_idle.png",
+      "sha256": "bc0393c0b85df389314d15161b14803fde138eb66ef2b055335aef275ac03d1c",
+      "bytes": 3538
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_drag/collapsed_handle_reopened.png",
+      "sha256": "2bbf9c826403a00937f9e37cccc76b16dc67db8aef3536bf076922fdd2d564d5",
+      "bytes": 4881
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_drag/inside_closed.png",
+      "sha256": "bcf9871c19199c94cfbc83818b4f70fe9fab5c396a3fb32cb79b713e9145bcae",
+      "bytes": 3001
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_drag/inside_initial.png",
+      "sha256": "054c9005865ff2d6c1ee6c76539453fbad6005d1c62693de5653c4bb00164322",
+      "bytes": 4881
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_separator_line/separator_off_hovered.png",
+      "sha256": "7c1839ad2a0d953080a1eb3159e444fe6c60f0d4201f58247a374c2cb117bc64",
+      "bytes": 9299
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_separator_line/separator_off_idle.png",
+      "sha256": "9d219b893b2c1606581ec50068e0874be68b431787e31098bc1d35571eab6320",
+      "bytes": 7476
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_separator_line/separator_on_hovered.png",
+      "sha256": "841cc93dbfc449fa48f46ff6feea1ae4c54716e2443793217702774b27b71eb1",
+      "bytes": 9302
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/panel_separator_line/separator_on_idle.png",
+      "sha256": "04d37fcc15f8cfa3813da37407a0a0fe4f91993e8a107eb189975f54a3b4d875",
+      "bytes": 7487
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/rotated_ellipse.png",
+      "sha256": "7591c9001a1b4b8cf1f19d7b3efa3bb1f43f7a695c1818b602e3c1f19b179a69",
+      "bytes": 17299
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/rotated_rect.png",
+      "sha256": "816105d33ea4233c62a577377a1bf447bf5022ce4df553480924aee97fc374c1",
+      "bytes": 14153
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/shrink_first_text.png",
+      "sha256": "2fa277c5b3a8ded6a367ff1a6ce04c7f2182c02e92b3357031476517bc42b9e3",
+      "bytes": 11980
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/shrink_last_text.png",
+      "sha256": "511f44130c9c6c818f578e6c0fa5f5713b6f10917627e8c6aa0a02f82f7ed310",
+      "bytes": 12565
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/default_long.png",
+      "sha256": "75b0898c1b9ad28001fd879d598a0d7fffcbf6c345f85e3c2eeb2c59bdfe0342",
+      "bytes": 8107
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/default_long_fit_contents.png",
+      "sha256": "e6a1269c71263ea70b21438f40a0c73d42e28915bb2e717a4ca2ba0b741c73c2",
+      "bytes": 8784
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/default_short.png",
+      "sha256": "8fa948b6168b3a9da031141fa98b96616fde54c7e9b4d999f34eea5ef47abc4d",
+      "bytes": 1635
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/default_short_fit_contents.png",
+      "sha256": "b0ba5b5cea65e8738d5cbf083fa6ba6b5fa981700ee430ecf3074d1265921867",
+      "bytes": 1273
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/shrink_left_long.png",
+      "sha256": "d920e2dc2965ebd9b6260d240d869d210f79cae9d8d1d3c6838cf1f8f59c9545",
+      "bytes": 7031
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/shrink_left_long_fit_contents.png",
+      "sha256": "e6a1269c71263ea70b21438f40a0c73d42e28915bb2e717a4ca2ba0b741c73c2",
+      "bytes": 8784
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/shrink_left_short.png",
+      "sha256": "8fa948b6168b3a9da031141fa98b96616fde54c7e9b4d999f34eea5ef47abc4d",
+      "bytes": 1635
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/shrink_left_short_fit_contents.png",
+      "sha256": "b0ba5b5cea65e8738d5cbf083fa6ba6b5fa981700ee430ecf3074d1265921867",
+      "bytes": 1273
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/shrink_right_long.png",
+      "sha256": "9a1a0c481c99a07fa283ddecf233482d7a3c1f9d96f2c12396a6099182527b6e",
+      "bytes": 6829
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/shrink_right_long_fit_contents.png",
+      "sha256": "e6a1269c71263ea70b21438f40a0c73d42e28915bb2e717a4ca2ba0b741c73c2",
+      "bytes": 8784
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/shrink_right_short.png",
+      "sha256": "8fa948b6168b3a9da031141fa98b96616fde54c7e9b4d999f34eea5ef47abc4d",
+      "bytes": 1635
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/shrink_right_short_fit_contents.png",
+      "sha256": "b0ba5b5cea65e8738d5cbf083fa6ba6b5fa981700ee430ecf3074d1265921867",
+      "bytes": 1273
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/wrap_left_long.png",
+      "sha256": "4927c87b9526acdcc59691b5cc66eff58800775ba206c0d5700773c87a9b4247",
+      "bytes": 9053
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/wrap_left_long_fit_contents.png",
+      "sha256": "e6a1269c71263ea70b21438f40a0c73d42e28915bb2e717a4ca2ba0b741c73c2",
+      "bytes": 8784
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/wrap_left_short.png",
+      "sha256": "8fa948b6168b3a9da031141fa98b96616fde54c7e9b4d999f34eea5ef47abc4d",
+      "bytes": 1635
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/wrap_left_short_fit_contents.png",
+      "sha256": "b0ba5b5cea65e8738d5cbf083fa6ba6b5fa981700ee430ecf3074d1265921867",
+      "bytes": 1273
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/wrap_right_long.png",
+      "sha256": "6ddce46269c4c7087769ebba243bf67fd41cf843ecd5b6a1358aa84583d5f36c",
+      "bytes": 9133
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/wrap_right_long_fit_contents.png",
+      "sha256": "e6a1269c71263ea70b21438f40a0c73d42e28915bb2e717a4ca2ba0b741c73c2",
+      "bytes": 8784
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/wrap_right_short.png",
+      "sha256": "8fa948b6168b3a9da031141fa98b96616fde54c7e9b4d999f34eea5ef47abc4d",
+      "bytes": 1635
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/sides/wrap_right_short_fit_contents.png",
+      "sha256": "b0ba5b5cea65e8738d5cbf083fa6ba6b5fa981700ee430ecf3074d1265921867",
+      "bytes": 1273
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/size_max_size.png",
+      "sha256": "8ff97e33fca429c7a3a69c1e248ba3dab823eb8eab62e067fdef3d6ea6d118a7",
+      "bytes": 8938
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/svg_glyph.png",
+      "sha256": "45c844f4fbc08f35d7e70621b0d46e9c81df4225f02f7e58a48d13f0448f045c",
+      "bytes": 22850
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/test_tooltip_hover_regression.png",
+      "sha256": "102c560f442d40dac3c7211cf042b0dc3ced1b1f78688d58746157f400ec0770",
+      "bytes": 6662
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_colors.png",
+      "sha256": "6547f03db08113015b2757dc780a689a08482644a11d63dcad5140c46fb59f52",
+      "bytes": 6958
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_delay_0_empty.png",
+      "sha256": "cca7ac761e9017ec6b5dcb130949e9a8a8fe7a54d84426e3d6ce8b97cd7e06dd",
+      "bytes": 2561
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_delay_1_h_invisible.png",
+      "sha256": "cca7ac761e9017ec6b5dcb130949e9a8a8fe7a54d84426e3d6ce8b97cd7e06dd",
+      "bytes": 2561
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_delay_2_h_visible.png",
+      "sha256": "5027565082b52d9fed4eb819acf150e8b30e79fe280338c38e6ffc143bf45619",
+      "bytes": 984
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_delay_3_i_visible.png",
+      "sha256": "864ae56913c5a1ea3634c42d4765f28326bc00b060c0e3a128cec0dfbed1202c",
+      "bytes": 1029
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_delay_4_i_visible.png",
+      "sha256": "864ae56913c5a1ea3634c42d4765f28326bc00b060c0e3a128cec0dfbed1202c",
+      "bytes": 1029
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_halign.png",
+      "sha256": "c970f89b2e191eef179da994b3c0dd0e123f35be1353c6fb0a09a08659b6d3c4",
+      "bytes": 14345
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_rtl_0.png",
+      "sha256": "a9c48c0a6db931124d3f06c1da73f9bed404b039ef4e7f569662d9eacaa388c6",
+      "bytes": 2722
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_rtl_1.png",
+      "sha256": "44b8339aff4e3a467a454ece90f2fd6f5d445fb1afb36b428b73d0ed2a482543",
+      "bytes": 3423
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_rtl_2.png",
+      "sha256": "44b8339aff4e3a467a454ece90f2fd6f5d445fb1afb36b428b73d0ed2a482543",
+      "bytes": 3423
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_scroll_0_focus.png",
+      "sha256": "296fad033b03f129c36ef25c88542dddaf950947ad018f99c6d5145822a6b012",
+      "bytes": 1863
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/text_edit_scroll_1_5.png",
+      "sha256": "faa3cb138069f14a28310a4f7166fdf9090caa9551108442b52a0036be575f31",
+      "bytes": 1770
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/tooltip_covering_button_should_not_cause_feedback_loop.png",
+      "sha256": "1184ad2c35f6eb1b58d0db33ba737b665d1def9dab61a121021c44c3231629a6",
+      "bytes": 3939
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/button.png",
+      "sha256": "3d62b14b223ced10e837495e0e2417ca6f062559b0bd524c5d6c6856df51c579",
+      "bytes": 12006
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/button_image.png",
+      "sha256": "5ceb58b8c47037c65ba824d4596c6abaf6a567ce37cec051f78f9c9c5e75fec4",
+      "bytes": 12980
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/button_image_shortcut.png",
+      "sha256": "b469aabf5295308d6dd3cee30fc8cae3d6280522bc9c89fe4d9b7df03a15abc9",
+      "bytes": 16036
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/button_image_shortcut_selected.png",
+      "sha256": "32eb3067742577806f45cb3327f1baee06c5cfb8147235e7356c3589c937f4fb",
+      "bytes": 15545
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/checkbox.png",
+      "sha256": "6b6a35c60996f6b105a506d156e415005a57c25d62a698c0f41d466122d804e5",
+      "bytes": 13544
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/checkbox_checked.png",
+      "sha256": "60fd8b34b8224440f5727759cbf5b6763d268a7211e2f08e28147a7ac54aadc0",
+      "bytes": 14586
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/drag_value.png",
+      "sha256": "b22973bc98e5c47bc0de0913e9b9cb9840eea38dd6ce9c4c45f4f0b1cd411c95",
+      "bytes": 9809
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/radio.png",
+      "sha256": "7b69b743a4fe29df32688bf4f5c7db135fa41015306f364c6c948f8c95280688",
+      "bytes": 11723
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/radio_checked.png",
+      "sha256": "d4e73f2f9543b5fdf8b6810e1aa56dfb2a2ce90abbd3841bc251250678807e60",
+      "bytes": 12421
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/range_slider.png",
+      "sha256": "83f519f8a84f7f22ce08913f545f113019dad09a217dd87f1210da8cbd657ff6",
+      "bytes": 16937
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/selectable_value.png",
+      "sha256": "64c3cfd7030ce3094f897ac3286b07e6431162cea7549be59c5331fe17a01f87",
+      "bytes": 14296
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/selectable_value_selected.png",
+      "sha256": "bc9494638b03ed8edd66fd87ebf86dd20588862b217162cecec22616fb23203d",
+      "bytes": 14623
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/slider.png",
+      "sha256": "aa993457c17f959bd63072f9cbbdc37fad987d7055fb3912e3a9e1c8e6f20616",
+      "bytes": 11851
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/text_edit.png",
+      "sha256": "f4a5bcebec3e0e73aae37899624db70931f7af73328817a0a2cbd38eae5ee279",
+      "bytes": 8901
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/text_edit_clip.png",
+      "sha256": "26d45b775babb556be5610cd21557e03ac6ff0387d5ebfafeac4f3e22677cc82",
+      "bytes": 10338
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/text_edit_no_clip.png",
+      "sha256": "e3095be658cb446bdbba426c2f4bd6df605288bb32edb4f0b2a1c3f8bb6f6133",
+      "bytes": 22916
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/text_edit_placeholder_clip.png",
+      "sha256": "8097b170079dcdfd5d0870586684afad03a9e3631ae3f816291d1c88347c32b8",
+      "bytes": 8915
+    },
+    {
+      "repository": "egui",
+      "commit": "6d518fc799681571963842f95b55a6b68431b15a",
+      "path": "tests/egui_tests/tests/snapshots/visuals/text_edit_prefix_suffix.png",
+      "sha256": "9c56a5b4124ab991baeb4de2cea24f3be97c848a34aef089cc8be29fcaee0db5",
+      "bytes": 10540
+    }
+  ]
+}

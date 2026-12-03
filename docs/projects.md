@@ -19,7 +19,13 @@ A match covers the external package records in that lockfile. Local SDKs, extern
 
 The winit repository at this revision has no upstream root Cargo.lock. The kit includes a separately labeled prepared lockfile with 236 package records, including crossfont 0.8.1. The four other public locks are preserved byte-for-byte.
 
-The [snapshot directory](../payload/source) contains separate archives for the first five revisions. The [Git bundle inventory](../registry/git.json) records complete commit IDs. Where an application already uses path overrides, extract the appropriate source archive and point its project-specific override at that checkout. Different craft-libs revisions can implement different APIs. Preserve the revision named by each dependency. Where a project uses ordinary pinned Git dependencies, the workspace helper can use the bundles directly.
+The [snapshot directory](../payload/source) contains separate archives for the first five revisions. The [Git bundle inventory](../registry/git.json) records complete commit IDs. For a complete source checkout with its binary assets, run the command below. The restore helper verifies the snapshot and materializes all 260 upstream Git LFS paths for the pinned egui revision from files in this repository. Point project-specific path overrides at the restored source.
+
+```sh
+node scripts/restore-source.mjs egui 6d518fc7 "/path/to/new/egui"
+```
+
+ Different craft-libs revisions can implement different APIs. Preserve the revision named by each dependency. Where a project uses ordinary pinned Git dependencies, the workspace helper can use the bundles directly.
 
 ## Add dependencies found only in your private app
 
