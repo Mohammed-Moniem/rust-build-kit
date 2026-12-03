@@ -1,0 +1,57 @@
+name: Build supplemental Windows web tools
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  rust:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { tool: wasm-bindgen-cli, version: 0.2.129, arch: i686 }
+          - { tool: wasm-bindgen-cli, version: 0.2.129, arch: aarch64 }
+          - { tool: trunk, version: 0.22.2, arch: i686 }
+    runs-on: windows-2022
+    timeout-minutes: 40
+    steps:
+      - name: Install Rust 1.99.1 and build locked upstream package
+        shell: pwsh
+        run: |
+          $target = '${{ matrix.arch }}-pc-windows-msvc'
+          rustup toolchain install 1.99.1 --profile minimal --target $target
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          cargo +1.99.1 install '${{ matrix.tool }}' --version '=${{ matrix.version }}' --locked --target $target --root out
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Compress-Archive -Path out/bin/* -DestinationPath '${{ matrix.tool }}-${{ matrix.version }}-${{ matrix.arch }}.zip'
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ${{ matrix.tool }}-${{ matrix.arch }}
+          path: '*.zip'
+          retention-days: 3
+  binaryen:
+    runs-on: windows-2022
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          repository: WebAssembly/binaryen
+          ref: fba5005a132d85d578be5bd010e0487ed8e2ce3e
+          submodules: recursive
+          persist-credentials: false
+      - name: Build 32-bit wasm-opt from Binaryen 133
+        shell: pwsh
+        run: |
+          cmake -S . -B build -A Win32 -DBUILD_TESTS=OFF -DBUILD_STATIC_LIB=ON
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          cmake --build build --target wasm-opt --config Release --parallel 2
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $tool = Get-ChildItem build -Filter wasm-opt.exe -Recurse | Select-Object -First 1
+          if (!$tool) { throw 'Missing wasm-opt.exe' }
+          & $tool.FullName --version
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Compress-Archive -Path $tool.FullName -DestinationPath binaryen-133-i686.zip
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: binaryen-i686
+          path: binaryen-133-i686.zip
+          retention-days: 3
