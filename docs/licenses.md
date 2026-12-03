@@ -6,6 +6,7 @@ The inventory records the upstream URL, SHA-256, component version and platform 
 | --- | --- |
 | Rust, Cargo, standard library, formatter and Clippy | [Rust distribution and licensing](https://www.rust-lang.org/policies/licenses) |
 | Rust Analyzer | [Rust Analyzer](https://github.com/rust-lang/rust-analyzer) |
+| XZ Utils | [Publisher and licensing](https://tukaani.org/xz/), [corresponding source archive](../payload/xz/xz-5.8.4.tar.gz) |
 | MinGit for Windows | [Distributor and package sources](https://gitforwindows.org/), [pinned source release](https://github.com/git-for-windows/git/tree/v2.56.1.windows.2) |
 | Node.js | [Node.js licenses](https://github.com/nodejs/node/blob/v24.21.0/LICENSE) |
 | CMake | [Kitware CMake licensing](https://cmake.org/licensing/) |

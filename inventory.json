@@ -949,5 +949,29 @@
     "files": [
       "payload/git/MinGit-2.56.1.2-32-bit.zip"
     ]
+  },
+  {
+    "kind": "xz",
+    "platforms": [],
+    "archive": "xz-5.8.4-windows.zip",
+    "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4-windows.zip",
+    "upstreamDigest": "sha256:f31af7638391ecf286d48bc8555ce6e131691a1c52a9e44303bce57069e9de56",
+    "sha256": "f31af7638391ecf286d48bc8555ce6e131691a1c52a9e44303bce57069e9de56",
+    "bytes": 1099395,
+    "files": [
+      "payload/xz/xz-5.8.4-windows.zip"
+    ]
+  },
+  {
+    "kind": "xz",
+    "platforms": [],
+    "archive": "xz-5.8.4.tar.gz",
+    "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz",
+    "upstreamDigest": "sha256:0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9",
+    "sha256": "0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9",
+    "bytes": 2799797,
+    "files": [
+      "payload/xz/xz-5.8.4.tar.gz"
+    ]
   }
 ]

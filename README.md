@@ -67,6 +67,7 @@ The helper extracts the matching crates, restores pinned Git revisions locally a
 | CMake | 3.31.10 for Apple Silicon, Windows x64, ARM64 and x86 |
 | Node.js | 24.21.0 on Apple Silicon, Windows x64 and ARM64, plus 22.23.5 for 32-bit Windows. Official archives retain their license files |
 | Web tooling | Native wasm-bindgen CLI 0.2.129, Trunk 0.22.2 and Binaryen 133 wasm-opt on Apple Silicon, Windows x64, ARM64 and x86. The included Windows binaries cover each architecture |
+| Windows archive extraction | XZ Utils 5.8.4 with its publisher checksum and source archive for x64 and x86 setup. Windows ARM64 uses its native tar decoder |
 | Offline Git dependencies | MinGit 2.56.1.2 for Windows x86, x64 and ARM64 with matching upstream hashes. Apple developer tools provide Git on macOS |
 | Tests | cargo-nextest 0.9.150 on all four platforms, vendored offline C/Rust/WebAssembly sample, and CMake and MSI checks |
 | Installer building | WiX 5.0.2 and portable .NET Runtime 10.0.15 for Windows x64, ARM64 and x86. The kit's wix.cmd starts the included CLI |
