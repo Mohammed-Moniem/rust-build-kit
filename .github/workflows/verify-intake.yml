@@ -1,0 +1,58 @@
+name: Offline Rust dependency intake
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - name: Verify every blob in the exact GitHub source ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/zipball/$GITHUB_SHA" > "$RUNNER_TEMP/rust-kit.zip"
+          python3 scripts/verify-speech-zip.py "$RUNNER_TEMP/rust-kit.zip"
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { runner: macos-15, platform: mac-arm64 }
+          - { runner: windows-2022, platform: win-x64, arch: x64 }
+          - { runner: windows-2022, platform: win-x86, arch: x86 }
+          - { runner: windows-11-arm, platform: win-arm64, arch: arm64 }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            payload
+            scripts
+            helpers
+            security
+            registry
+            speech/sample
+      - name: Test all profiles and native helpers without networking on Apple Silicon
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          bash install-mac.sh
+          source activate-mac.sh
+          /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)' node scripts/intake-check.mjs
+      - name: Test all profiles and native helpers with offline Cargo on Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: |
+          for /f "usebackq delims=" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -property installationPath`) do set "VSROOT=%%i"
+          call "%VSROOT%\Common7\Tools\VsDevCmd.bat" -no_logo -arch=${{ matrix.arch }} -vcvars_ver=14.44 -winsdk=10.0.26100.0 || exit /b 1
+          call install-windows.cmd ${{ matrix.platform }} || exit /b 1
+          call activate-windows.cmd ${{ matrix.platform }} || exit /b 1
+          node scripts\intake-check.mjs

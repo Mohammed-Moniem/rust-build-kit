@@ -13,3 +13,9 @@ speech/runtime/** -text
 speech/sample/*.wav -text
 speech/models/**/*.part* binary
 speech/models/**/*.onnx binary
+helpers/**/*.tgz binary
+helpers/**/*.tar.xz binary
+helpers/ffmpeg/*/ffmpeg binary
+helpers/ffmpeg/*/ffmpeg.exe binary
+registry/locks/*.tar.gz binary
+helpers/licenses/** -whitespace

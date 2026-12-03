@@ -1,4 +1,4 @@
-"""Check every GitHub source ZIP blob against HEAD, then extract the offline speech kit."""
+"""Check every GitHub source ZIP blob against HEAD and optionally extract the speech kit."""
 import hashlib
 import os
 import shutil
@@ -7,7 +7,10 @@ import sys
 import zipfile
 from pathlib import Path
 
-archive, destination = map(Path, sys.argv[1:])
+if len(sys.argv) not in (2, 3):
+    raise SystemExit("Usage: verify-speech-zip.py source.zip [speech-output-directory]")
+archive = Path(sys.argv[1])
+destination = Path(sys.argv[2]) if len(sys.argv) == 3 else None
 listing = subprocess.check_output(["git", "ls-tree", "-rz", "HEAD"])
 expected = {}
 for record in listing.split(b"\0"):
@@ -40,7 +43,7 @@ with zipfile.ZipFile(archive) as bundle:
                     digest.update(block)
         if digest.hexdigest() != oid:
             raise ValueError("Git blob mismatch for " + name)
-        if name.startswith(("speech/", "payload/node/")):
+        if destination is not None and name.startswith(("speech/", "payload/node/")):
             target = destination / name
             target.parent.mkdir(parents=True, exist_ok=True)
             with bundle.open(info) as src, target.open("xb") as out:

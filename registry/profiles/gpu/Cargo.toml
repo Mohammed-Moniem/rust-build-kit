@@ -1,0 +1,12 @@
+[package]
+name = "offline-profiles-gpu"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+wgpu = "=30.0.2"
+vello = "=0.11.0"
+vello_encoding = "=0.11.0"
+vello_shaders = "=0.11.0"
+futures-intrusive = "=0.5.0"

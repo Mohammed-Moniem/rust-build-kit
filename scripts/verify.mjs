@@ -72,3 +72,25 @@ console.log('Verified '+manifests+' archived manifests in the '+catalog.length+'
 
 const { verifySpeech } = await import('../speech/assets.mjs');
 await verifySpeech();
+
+const inventoryKeys = new Set(crates.map(p => p.name + '@' + p.version));
+for (const [name, versions] of Object.entries(await json(root,'registry/profiles/versions.json'))) {
+  for (const version of versions) {
+    if (!inventoryKeys.has(name + '@' + version)) throw new Error('Missing intake version: ' + name + '@' + version);
+  }
+}
+const audioGraph = await json(root,'registry/locks/filmcraft-audio-intake.json');
+const receipts = new Map(crates.map(p => [p.name + '@' + p.version, p.sha256]));
+for (const p of audioGraph.packages) {
+  if (receipts.get(p.name + '@' + p.version) !== p.sha256) throw new Error('Missing upstream audio crate ' + p.name);
+}
+const helpers = await json(root,'helpers/inventory.json');
+for (const asset of helpers.files) await verify(root,[asset.file],asset.bytes,asset.sha256);
+for (const pkg of await json(root,'helpers/node-pty/npm.json')) {
+  await verify(root,['helpers/node-pty/' + pkg.file],pkg.bytes,pkg.sha256);
+}
+const security = await json(root,'security/crate-advisories.json');
+if (security.versionsChecked !== inventoryKeys.size || !/^\d{4}-\d{2}-\d{2}$/.test(security.checkedOn)) {
+  throw new Error('Refresh the advisory snapshot after changing the registry inventory.');
+}
+console.log('Verified intake versions, the upstream audio dependency graph and native helper assets.');

@@ -6,7 +6,7 @@ Download the main branch, transfer it through your company's software intake pro
 
 ## Get the kit
 
-Sign in to the private repository and select **Code → Download ZIP**, then extract the entire ZIP. Or clone the branch on your connected preparation machine.
+Open the repository and select **Code → Download ZIP**, then extract the entire ZIP. Or clone the branch on your connected preparation machine.
 
 ```
 git clone --depth 1 --branch main https://github.com/Mohammed-Moniem/rust-build-kit.git
@@ -17,6 +17,10 @@ Keep the extracted directory structure. On Windows, a short path such as `C:\Rus
 ## Offline speech recognition
 
 The kit includes **Qwen3-ASR 1.7B and 0.6B** for CPU transcription. You can run the speech self-test directly after extraction. [Mac and Windows instructions, models and checksums](speech/README.md)
+
+## Offline Cargo dependencies
+
+The [dependency intake guide](docs/dependency-intake.md) covers the new document, graphics, font/PDF, cryptography and local AI libraries, their exact crate archives, and the optional FFmpeg and terminal helpers. Use your existing Cargo.lock to check a private app. The [security report](security/README.md) lists verification scope, known advisories and held versions.
 
 ## First build on Windows
 
@@ -76,6 +80,6 @@ The helper extracts the matching crates, restores pinned Git revisions locally a
 | Tests | cargo-nextest 0.9.150 on all four platforms, vendored offline C/Rust/WebAssembly sample, and CMake and MSI checks |
 | Installer building | WiX 5.0.2 and portable .NET Runtime 10.0.15 for Windows x64, ARM64 and x86. The kit's wix.cmd starts the included CLI |
 | Public projects | Exact egui, winit, craft-libs snapshots and offline Git bundles. The public dependency inventory also includes winprint.rs |
-| Intake archives | Registry packages collected from four upstream lockfiles, a standalone winit lockfile resolved for this kit, the bundled-SQLite sample lockfile a 165-package wgpu/Vello graph, and the reported review versions, with SHA-256 digests |
+| Intake archives | Registry packages collected from four upstream lockfiles, a prepared winit lockfile, the bundled-SQLite sample, a pinned wgpu/Vello graph and the additional dependency profiles, with SHA-256 digests |
 
 [Platform and project requirement coverage](docs/coverage.md) · [Versions and offline manuals](docs/versions.md) · [Upstream licenses](docs/licenses.md) · [Native verification runs](https://github.com/Mohammed-Moniem/rust-build-kit/actions/workflows/verify.yml)

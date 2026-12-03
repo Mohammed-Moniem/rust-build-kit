@@ -1,0 +1,14 @@
+[package]
+name = "offline-profiles-cryptography"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+aes-gcm = "=0.11.1"
+chacha20poly1305 = "=0.11.0"
+crypto-bigint = "=0.7.11"
+rustls-webpki = "=0.103.17"
+webpki-root-certs = "=1.0.12"
+p256 = "=0.14.0"
+p384 = "=0.14.0"

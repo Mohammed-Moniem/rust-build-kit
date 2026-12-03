@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "engine": "ClamAV 1.5.4",
+  "databases": {
+    "main": 63,
+    "daily": 28200,
+    "bytecode": 339
+  },
+  "knownSignatures": 3628218,
+  "scans": [
+    {
+      "targets": [
+        "registry/crates",
+        "review/crates",
+        "helpers/node-pty/*.tgz",
+        "helpers/source/ffmpeg-9.1.tar.xz"
+      ],
+      "filesCounted": 1180,
+      "detections": 0,
+      "dataScanned": "3.56 GiB",
+      "startedDubai": "2026:12:03 21:04:45",
+      "completedDubai": "  2026:12:03 21:10:24"
+    },
+    {
+      "targets": [
+        "All 219 archives listed in security/new-crates.json"
+      ],
+      "filesCounted": 219,
+      "detections": 0,
+      "dataScanned": "318.98 MiB",
+      "startedDubai": "2026:12:03 21:08:04",
+      "completedDubai": "  2026:12:03 21:08:44"
+    },
+    {
+      "targets": [
+        "Four binaries under helpers/ffmpeg/<platform>"
+      ],
+      "filesCounted": 4,
+      "detections": 0,
+      "dataScanned": "89.54 MiB",
+      "startedDubai": "2026:12:03 21:06:24",
+      "completedDubai": "  2026:12:03 21:06:38"
+    }
+  ],
+  "secretScan": {
+    "engine": "Gitleaks 8.30.1",
+    "kitHistoryMatchesReviewed": 21,
+    "kitFindingClasses": [
+      "Public Cargo checksum metadata",
+      "Vendored SQLite C macros and constants"
+    ],
+    "unresolvedKitHistoryMatches": 0,
+    "upstreamGitBundlesChecked": [
+      "egui",
+      "winit",
+      "craft-libs",
+      "winprint.rs"
+    ],
+    "upstreamBundleFindings": 0,
+    "newStagedTextFindings": 0
+  }
+}

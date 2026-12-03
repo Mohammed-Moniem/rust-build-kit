@@ -1,0 +1,20 @@
+[
+  {
+    "name": "node-pty",
+    "version": "1.1.0",
+    "file": "node-pty-1.1.0.tgz",
+    "source": "https://registry.npmjs.org/node-pty/-/node-pty-1.1.0.tgz",
+    "integrity": "sha512-20JqtutY6JPXTUnL0ij1uad7Qe1baT46lyolh2sSENDd4sTzKZ4nmAFkeAARDKwmlLjPx6XKRlwRUxwjOy+lUg==",
+    "sha256": "c7517f19083ddcb05f276904680eb2b11a6b5ecab778b8e4e5685a6d645b3f60",
+    "bytes": 15468777
+  },
+  {
+    "name": "node-addon-api",
+    "version": "7.1.1",
+    "file": "node-addon-api-7.1.1.tgz",
+    "source": "https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.1.1.tgz",
+    "integrity": "sha512-5m3bsyrjFWE1xf7nz7YXdN4udnVtXK6/Yfgn5qnahL6bCkf2yKt4k3nuTKAtT4r3IG8JNR2ncsIMdZuAzJjHQQ==",
+    "sha256": "b10455d15a977c0cd17a1cb0eb679e03d939f8ef8d4302eb33e1f78dacc71f82",
+    "bytes": 60031
+  }
+]

@@ -46,6 +46,20 @@ if (gaps.length) {
   console.error(gaps.join('\n'));
   process.exit(1);
 }
+const policy = JSON.parse(await readFile(path.join(root, 'security/crate-advisories.json'), 'utf8'));
+const flagged = policy.matches.filter(entry => needed.has(entry.name + '@' + entry.version));
+const holds = [];
+for (const entry of flagged) {
+  const advisories = entry.advisories.filter(a => !['unmaintained', 'notice', 'yanked'].includes(a.kind));
+  if (advisories.length) {
+    holds.push(entry.name + '@' + entry.version + ' — ' + advisories.map(a => a.id).join(', '));
+  }
+}
+if (holds.length) {
+  console.error('Known security advisories in this lockfile (' + policy.checkedOn + '):\n' + holds.join('\n'));
+  console.error('See security/crate-advisories.json and docs/dependency-intake.md for upgrade paths.');
+  if (mode !== 'check') process.exit(3);
+}
 if (mode === 'check') process.exit(0);
 
 function run(command, args, cwd, env = process.env) {

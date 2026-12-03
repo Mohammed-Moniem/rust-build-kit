@@ -1,0 +1,11 @@
+[package]
+name = "offline-profiles-fonts-pdf"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+read-fonts = "=0.44.0"
+skrifa = "=0.47.0"
+write-fonts = "=0.48.1"
+hayro-jbig2 = "=0.4.0"

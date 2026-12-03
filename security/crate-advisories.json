@@ -1,0 +1,386 @@
+{
+  "checkedOn": "2026-12-03",
+  "source": "https://api.osv.dev/v1/querybatch",
+  "ecosystem": "crates.io",
+  "versionsChecked": 1177,
+  "matches": [
+    {
+      "name": "bincode",
+      "version": "1.3.3",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2025-0141",
+          "kind": "unmaintained",
+          "summary": "Bincode is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2025-0141"
+        }
+      ]
+    },
+    {
+      "name": "chrono",
+      "version": "0.4.45",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0543",
+          "kind": "unmaintained",
+          "summary": "chrono is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0543"
+        }
+      ]
+    },
+    {
+      "name": "crypto-bigint",
+      "version": "0.5.5",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0387",
+          "kind": "vulnerability",
+          "summary": "Multiple timing variability issues in operations intended to be constant-time",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0387"
+        }
+      ]
+    },
+    {
+      "name": "curve25519-dalek",
+      "version": "4.1.3",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0620",
+          "kind": "vulnerability",
+          "summary": "Scalar Multiplication Arithmetic Bug in AVX-512 Backend",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0620"
+        }
+      ]
+    },
+    {
+      "name": "paste",
+      "version": "1.0.15",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2024-0436",
+          "kind": "unmaintained",
+          "summary": "paste - no longer maintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2024-0436"
+        }
+      ]
+    },
+    {
+      "name": "proc-macro-error",
+      "version": "1.0.4",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2024-0370",
+          "kind": "unmaintained",
+          "summary": "proc-macro-error is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2024-0370"
+        }
+      ]
+    },
+    {
+      "name": "rsa",
+      "version": "0.9.10",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2023-0071",
+          "kind": "vulnerability",
+          "summary": "Marvin Attack: potential key recovery through timing sidechannels",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2023-0071"
+        }
+      ]
+    },
+    {
+      "name": "rustix",
+      "version": "1.1.4",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0486",
+          "kind": "unsound",
+          "summary": "xattr functions mark unwritten bytes as initialized when given a zero-length buffer",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0486"
+        }
+      ]
+    },
+    {
+      "name": "rustix",
+      "version": "1.1.5",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0486",
+          "kind": "unsound",
+          "summary": "xattr functions mark unwritten bytes as initialized when given a zero-length buffer",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0486"
+        }
+      ]
+    },
+    {
+      "name": "rustls-webpki",
+      "version": "0.102.8",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0049",
+          "kind": "vulnerability",
+          "summary": "CRLs not considered authoritative by Distribution Point due to faulty matching logic",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0049"
+        },
+        {
+          "id": "RUSTSEC-2026-0098",
+          "kind": "vulnerability",
+          "summary": "Name constraints for URI names were incorrectly accepted",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0098"
+        },
+        {
+          "id": "RUSTSEC-2026-0099",
+          "kind": "vulnerability",
+          "summary": "Name constraints were accepted for certificates asserting a wildcard name",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0099"
+        },
+        {
+          "id": "RUSTSEC-2026-0104",
+          "kind": "vulnerability",
+          "summary": "Reachable panic in certificate revocation list parsing",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0104"
+        },
+        {
+          "id": "RUSTSEC-2026-0382",
+          "kind": "vulnerability",
+          "summary": "Certificate verification may accept distrusted intermediates",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0382"
+        }
+      ]
+    },
+    {
+      "name": "rustls-webpki",
+      "version": "0.103.15",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0382",
+          "kind": "vulnerability",
+          "summary": "Certificate verification may accept distrusted intermediates",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0382"
+        }
+      ]
+    },
+    {
+      "name": "rustybuzz",
+      "version": "0.20.1",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0206",
+          "kind": "unmaintained",
+          "summary": "`rustybuzz` is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0206"
+        }
+      ]
+    },
+    {
+      "name": "tokio",
+      "version": "1.53.1",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0386",
+          "kind": "unsound",
+          "summary": "`AsyncFd::new` and related constructors violate I/O safety",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0386"
+        }
+      ]
+    },
+    {
+      "name": "tokio",
+      "version": "1.53.2",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0386",
+          "kind": "unsound",
+          "summary": "`AsyncFd::new` and related constructors violate I/O safety",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0386"
+        }
+      ]
+    },
+    {
+      "name": "ttf-parser",
+      "version": "0.25.1",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0192",
+          "kind": "unmaintained",
+          "summary": "`ttf-parser` is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0192"
+        }
+      ]
+    },
+    {
+      "name": "url",
+      "version": "2.5.8",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0592",
+          "kind": "vulnerability",
+          "summary": "Stack overflow in `Url::origin()` on nested `blob:` URLs",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0592"
+        }
+      ]
+    },
+    {
+      "name": "webpki-root-certs",
+      "version": "1.0.9",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0383",
+          "kind": "vulnerability",
+          "summary": "Bundled root certificates allow trust in distrusted emSign intermediates",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0383"
+        }
+      ]
+    },
+    {
+      "name": "webpki-roots",
+      "version": "1.0.9",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0381",
+          "kind": "vulnerability",
+          "summary": "Bundled root certificates allow trust in distrusted emSign intermediates",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0381"
+        }
+      ]
+    },
+    {
+      "name": "yaml-rust",
+      "version": "0.4.5",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2024-0320",
+          "kind": "unmaintained",
+          "summary": "yaml-rust is unmaintained.",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2024-0320"
+        }
+      ]
+    },
+    {
+      "name": "zbus_names",
+      "version": "4.3.4",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0371",
+          "kind": "unmaintained",
+          "summary": "`zbus_names` is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0371"
+        }
+      ]
+    },
+    {
+      "name": "zbus_names",
+      "version": "4.3.5",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0371",
+          "kind": "unmaintained",
+          "summary": "`zbus_names` is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0371"
+        }
+      ]
+    },
+    {
+      "name": "zip",
+      "version": "7.2.0",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0367",
+          "kind": "vulnerability",
+          "summary": " Insecure Preservation of SUID/SGID Bits during ZIP Extraction Leading to Potential Privilege Escalation",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0367"
+        },
+        {
+          "id": "RUSTSEC-2026-0368",
+          "kind": "vulnerability",
+          "summary": "zip: `ZipArchive::extract` creates symbolic links whose attacker-controlled targets are outside the destination directory",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0368"
+        },
+        {
+          "id": "RUSTSEC-2026-0369",
+          "kind": "vulnerability",
+          "summary": "ZipStreamReader::extract() and ZipArchive::extract() apply Unix permissions through symlinks without confining the target",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0369"
+        },
+        {
+          "id": "RUSTSEC-2026-0429",
+          "kind": "vulnerability",
+          "summary": "zip: `ZipArchive::extract` aborts the process on a symlink entry with a large declared size",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0429"
+        },
+        {
+          "id": "RUSTSEC-2026-0545",
+          "kind": "vulnerability",
+          "summary": "AES entries returned without checking their authentication code when the data ends early or is empty",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0545"
+        },
+        {
+          "id": "RUSTSEC-2026-0546",
+          "kind": "vulnerability",
+          "summary": "`ZipArchive::extract` can write outside the destination through absolute or chained symlink targets",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0546"
+        },
+        {
+          "id": "RUSTSEC-2026-0547",
+          "kind": "vulnerability",
+          "summary": "Legacy Shrink, Reduce and Implode decoders preallocate the declared uncompressed size",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0547"
+        },
+        {
+          "id": "RUSTSEC-2026-0548",
+          "kind": "vulnerability",
+          "summary": "`ZipStreamReader` extracts entries under local-header names that can differ from the central directory",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0548"
+        }
+      ]
+    },
+    {
+      "name": "zvariant",
+      "version": "5.15.0",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0370",
+          "kind": "unmaintained",
+          "summary": "`zvariant` is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0370"
+        }
+      ]
+    },
+    {
+      "name": "zvariant",
+      "version": "5.15.1",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0370",
+          "kind": "unmaintained",
+          "summary": "`zvariant` is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0370"
+        }
+      ]
+    },
+    {
+      "name": "zvariant_derive",
+      "version": "5.15.0",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0372",
+          "kind": "unmaintained",
+          "summary": "`zvariant_derive` is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0372"
+        }
+      ]
+    },
+    {
+      "name": "zvariant_derive",
+      "version": "5.15.1",
+      "advisories": [
+        {
+          "id": "RUSTSEC-2026-0372",
+          "kind": "unmaintained",
+          "summary": "`zvariant_derive` is unmaintained",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0372"
+        }
+      ]
+    }
+  ]
+}

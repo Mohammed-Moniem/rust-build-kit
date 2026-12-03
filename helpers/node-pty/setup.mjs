@@ -1,0 +1,58 @@
+import { createHash } from 'node:crypto';
+import { createRequire } from 'node:module';
+import { spawnSync } from 'node:child_process';
+import { chmod, mkdir, mkdtemp, readFile, rename, rm, stat } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = fileURLToPath(new URL('.', import.meta.url));
+const packages = JSON.parse(await readFile(path.join(here, 'npm.json'), 'utf8'));
+const directory = path.resolve(here, '../../.kit/helpers/node-pty-1.1.0');
+const modules = path.join(directory, 'node_modules');
+
+if (!['darwin', 'win32'].includes(process.platform) || !['arm64','x64'].includes(process.arch)) {
+  throw new Error('Use the bundled x64 or ARM64 Node runtime for the published node-pty prebuilds.');
+}
+await mkdir(directory, { recursive: true });
+const stage = await mkdtemp(path.join(directory, 'install-'));
+try {
+  for (const pkg of packages) {
+    const archive = path.join(here, pkg.file);
+    const contents = await readFile(archive);
+    if ('sha512-' + createHash('sha512').update(contents).digest('base64') !== pkg.integrity ||
+        createHash('sha256').update(contents).digest('hex') !== pkg.sha256) {
+      throw new Error('Damaged npm package ' + pkg.name);
+    }
+    const target = path.join(stage, pkg.name);
+    await mkdir(target);
+    const result = spawnSync('tar', ['-xf', archive, '--strip-components=1', '-C', target], {stdio:'inherit'});
+    if (result.error) throw result.error;
+    if (result.status !== 0) throw new Error('Unable to extract ' + pkg.file);
+  }
+  try { await stat(modules); }
+  catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+    try { await rename(stage, modules); }
+    catch (e) { if (!['ENOTEMPTY','EEXIST','EPERM'].includes(e.code)) throw e; await stat(modules); }
+  }
+} finally { await rm(stage, {recursive:true,force:true}); }
+
+if (process.platform === 'darwin') {
+  // npm stores this upstream executable as 0644. Restore its execute bit after extraction.
+  await chmod(path.join(modules, 'node-pty/prebuilds', 'darwin-' + process.arch, 'spawn-helper'), 0o755);
+}
+const pty = createRequire(path.join(directory, 'check.cjs'))('node-pty');
+const win = process.platform === 'win32';
+const child = pty.spawn(win ? process.env.ComSpec || 'cmd.exe' : '/bin/sh',
+  win ? ['/d','/c','echo KIT_PTY_READY'] : ['-c','printf "KIT_PTY_READY\\n"'], {cols:80, rows:24});
+let output = '';
+child.onData(text => { output += text; });
+await new Promise((resolve, reject) => {
+  const timer = setTimeout(() => { child.kill(); reject(new Error('PTY self-test timed out')); }, 15000);
+  child.onExit(({ exitCode }) => {
+    clearTimeout(timer);
+    if (exitCode === 0 && output.includes('KIT_PTY_READY')) resolve();
+    else reject(new Error('PTY self-test failed for ' + process.platform + '-' + process.arch));
+  });
+});
+console.log('Offline PTY passed on ' + process.platform + '-' + process.arch + '. Modules: ' + modules);

@@ -1,0 +1,73 @@
+{
+  "version": "9.1",
+  "source": "https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz",
+  "signature": "https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz.asc",
+  "signerFingerprint": "FCF986EA15E6E293A5644F10B4322F04D67658D8",
+  "windowsCompiler": {
+    "version": "20261202",
+    "source": "https://github.com/mstorsjo/llvm-mingw/releases/tag/20261202",
+    "sha256": "cbf33e0d169989c45f250c01e22f6db85471def1c53474a9b408419de2f2e4fa"
+  },
+  "files": [
+    {
+      "file": "helpers/ffmpeg/mac-arm64/ffmpeg",
+      "bytes": 21251848,
+      "sha256": "39d8812d762c816d1e4a3693b3025ce39e8e02c8fc0f3318cfcc28396fa030c5"
+    },
+    {
+      "file": "helpers/ffmpeg/win-arm64/ffmpeg.exe",
+      "bytes": 20097024,
+      "sha256": "78e2374c2905f9da441b816c6e3ad6ea4add9a4a94cbd764391635b9eaf5d40d"
+    },
+    {
+      "file": "helpers/ffmpeg/win-x64/ffmpeg.exe",
+      "bytes": 23982080,
+      "sha256": "195a91fa22712204cf009abae91685cbe50f3547e76a5db58877ba095e4909e5"
+    },
+    {
+      "file": "helpers/ffmpeg/win-x86/ffmpeg.exe",
+      "bytes": 22847488,
+      "sha256": "5efeadc2300514888f8f3d2713c99845dbe60ac155253766cfb6de7a56b21ae6"
+    },
+    {
+      "file": "helpers/licenses/FFmpeg-LGPL-2.1.txt",
+      "bytes": 26517,
+      "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+    },
+    {
+      "file": "helpers/licenses/FFmpeg-LICENSE.md",
+      "bytes": 4352,
+      "sha256": "e6dc72d5665a1ebd6dcc841de59278dad4ca77ecc47b03f1064a55c3e9ea8bb8"
+    },
+    {
+      "file": "helpers/licenses/LLVM-MinGW-LICENSE.txt",
+      "bytes": 15141,
+      "sha256": "8d85c1057d742e597985c7d4e6320b015a9139385cff4cbae06ffc0ebe89afee"
+    },
+    {
+      "file": "helpers/licenses/MinGW-w64-runtime.txt",
+      "bytes": 12155,
+      "sha256": "1db8da07b436c68833c0673ffee3d9fcb2526047f3820b81661865dfedc79a1f"
+    },
+    {
+      "file": "helpers/source/ffmpeg-9.1.tar.xz",
+      "bytes": 12557532,
+      "sha256": "1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433"
+    },
+    {
+      "file": "helpers/source/ffmpeg-9.1.tar.xz.asc",
+      "bytes": 520,
+      "sha256": "8c0bf6017492434e11766c6cc841b30e4a6b31e896eaf813de0acd05757fd50e"
+    },
+    {
+      "file": "helpers/source/ffmpeg-devel.asc",
+      "bytes": 1709,
+      "sha256": "397b3becedcd5a98769967ff1ff8501ddc89f8368b8f766e4701377d7dbaabe5"
+    },
+    {
+      "file": "registry/locks/intake-versions.tar.gz",
+      "bytes": 106676,
+      "sha256": "9d884e202ad7d3ded2123f196d63119ecf21d845bf0ef95e454facb19d57b75e"
+    }
+  ]
+}
