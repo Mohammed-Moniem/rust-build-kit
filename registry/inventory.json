@@ -152,6 +152,14 @@
     "url": "https://static.crates.io/crates/allocator-api2/allocator-api2-0.2.21.crate"
   },
   {
+    "name": "allocator-api2",
+    "version": "0.2.22",
+    "sha256": "57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014",
+    "bytes": 64324,
+    "file": "registry/crates/a/allocator-api2-0.2.22.crate",
+    "url": "https://static.crates.io/crates/allocator-api2/allocator-api2-0.2.22.crate"
+  },
+  {
     "name": "android-activity",
     "version": "0.6.1",
     "sha256": "0f2a1bb052857d5dd49572219344a7332b31b76405648eabac5bc68978251bcd",
@@ -190,6 +198,14 @@
     "bytes": 5625,
     "file": "registry/crates/a/android_system_properties-0.1.6.crate",
     "url": "https://static.crates.io/crates/android_system_properties/android_system_properties-0.1.6.crate"
+  },
+  {
+    "name": "android_system_properties",
+    "version": "0.1.7",
+    "sha256": "204ddd8b860c1ff4b89d3cef1d23180caa4d0c34d34c9c2b009bc441ffb94d0f",
+    "bytes": 6537,
+    "file": "registry/crates/a/android_system_properties-0.1.7.crate",
+    "url": "https://static.crates.io/crates/android_system_properties/android_system_properties-0.1.7.crate"
   },
   {
     "name": "anes",
@@ -1680,6 +1696,14 @@
     "url": "https://static.crates.io/crates/filetime/filetime-0.2.29.crate"
   },
   {
+    "name": "filetime",
+    "version": "0.2.30",
+    "sha256": "e1255e7a9f1902190d4c10a75f2f7f495d3d3ce13e9ba26e6c48683a0f4dbed7",
+    "bytes": 17688,
+    "file": "registry/crates/f/filetime-0.2.30.crate",
+    "url": "https://static.crates.io/crates/filetime/filetime-0.2.30.crate"
+  },
+  {
     "name": "find-msvc-tools",
     "version": "0.1.12",
     "sha256": "3e0f1c7c3a72c66fd80abe965175f7523475c0489a87d3ff9d6e8c87d87a9d2d",
@@ -1918,6 +1942,14 @@
     "bytes": 14692,
     "file": "registry/crates/f/futures-core-0.3.34.crate",
     "url": "https://static.crates.io/crates/futures-core/futures-core-0.3.34.crate"
+  },
+  {
+    "name": "futures-intrusive",
+    "version": "0.5.0",
+    "sha256": "1d930c203dd0b6ff06e0201a4a2fe9149b43c684fd4420555b26d21b1a02956f",
+    "bytes": 85563,
+    "file": "registry/crates/f/futures-intrusive-0.5.0.crate",
+    "url": "https://static.crates.io/crates/futures-intrusive/futures-intrusive-0.5.0.crate"
   },
   {
     "name": "futures-io",
@@ -2872,6 +2904,14 @@
     "url": "https://static.crates.io/crates/litrs/litrs-1.0.0.crate"
   },
   {
+    "name": "litrs",
+    "version": "1.1.0",
+    "sha256": "02b614978e47ce529faee66579f2b2fe19c94aa96d910a6a9a8043b2b02d8175",
+    "bytes": 49251,
+    "file": "registry/crates/l/litrs-1.1.0.crate",
+    "url": "https://static.crates.io/crates/litrs/litrs-1.1.0.crate"
+  },
+  {
     "name": "lock_api",
     "version": "0.4.14",
     "sha256": "224399e74b87b5f3557511d98dff8b14089b3dadafcab6bb93eab67d3aace965",
@@ -3086,6 +3126,14 @@
     "bytes": 12127,
     "file": "registry/crates/n/naga-types-30.0.1.crate",
     "url": "https://static.crates.io/crates/naga-types/naga-types-30.0.1.crate"
+  },
+  {
+    "name": "naga-types",
+    "version": "30.0.2",
+    "sha256": "14474170feb673cfb18b3565111a9869797cc1d290fb9ec969c53f5e1e231c6d",
+    "bytes": 12025,
+    "file": "registry/crates/n/naga-types-30.0.2.crate",
+    "url": "https://static.crates.io/crates/naga-types/naga-types-30.0.2.crate"
   },
   {
     "name": "ndk",
@@ -3502,6 +3550,14 @@
     "bytes": 34706,
     "file": "registry/crates/o/ordered-float-5.5.0.crate",
     "url": "https://static.crates.io/crates/ordered-float/ordered-float-5.5.0.crate"
+  },
+  {
+    "name": "ordered-float",
+    "version": "5.5.1",
+    "sha256": "7f59006ce1e204c30956638535b74d317bca99477b9356dfaec54c37f6f600ab",
+    "bytes": 34709,
+    "file": "registry/crates/o/ordered-float-5.5.1.crate",
+    "url": "https://static.crates.io/crates/ordered-float/ordered-float-5.5.1.crate"
   },
   {
     "name": "ordered-stream",
@@ -4264,6 +4320,14 @@
     "url": "https://static.crates.io/crates/read-fonts/read-fonts-0.45.1.crate"
   },
   {
+    "name": "read-fonts",
+    "version": "0.46.0",
+    "sha256": "bdaa4fffe9ff3ca2c353fa9729792805b9b3e324695ff5a081f860612e81b330",
+    "bytes": 920708,
+    "file": "registry/crates/r/read-fonts-0.46.0.crate",
+    "url": "https://static.crates.io/crates/read-fonts/read-fonts-0.46.0.crate"
+  },
+  {
     "name": "redox_syscall",
     "version": "0.4.1",
     "sha256": "4722d768eff46b75989dd134e5c353f0d6296e5aaa3132e776cbdb56be7731aa",
@@ -5016,6 +5080,14 @@
     "url": "https://static.crates.io/crates/skrifa/skrifa-0.48.0.crate"
   },
   {
+    "name": "skrifa",
+    "version": "0.49.0",
+    "sha256": "a7459fb60888ad9a5f367dd293fa2fb9df142cb451aa6bfd6cd66a7d6a9b739d",
+    "bytes": 349449,
+    "file": "registry/crates/s/skrifa-0.49.0.crate",
+    "url": "https://static.crates.io/crates/skrifa/skrifa-0.49.0.crate"
+  },
+  {
     "name": "slab",
     "version": "0.4.12",
     "sha256": "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5",
@@ -5182,6 +5254,14 @@
     "bytes": 14562,
     "file": "registry/crates/s/subtle-2.6.1.crate",
     "url": "https://static.crates.io/crates/subtle/subtle-2.6.1.crate"
+  },
+  {
+    "name": "svg_fmt",
+    "version": "0.4.5",
+    "sha256": "0193cc4331cfd2f3d2011ef287590868599a2f33c3e69bc22c1a3d3acf9e02fb",
+    "bytes": 4534,
+    "file": "registry/crates/s/svg_fmt-0.4.5.crate",
+    "url": "https://static.crates.io/crates/svg_fmt/svg_fmt-0.4.5.crate"
   },
   {
     "name": "svgtypes",
@@ -6024,6 +6104,14 @@
     "url": "https://static.crates.io/crates/unicode-width/unicode-width-0.2.2.crate"
   },
   {
+    "name": "unicode-width",
+    "version": "0.2.3",
+    "sha256": "ca718471876992059f251e33aafc334346ada08042b7661dd1fe313a9bced557",
+    "bytes": 209503,
+    "file": "registry/crates/u/unicode-width-0.2.3.crate",
+    "url": "https://static.crates.io/crates/unicode-width/unicode-width-0.2.3.crate"
+  },
+  {
     "name": "unicode_names2",
     "version": "3.1.0",
     "sha256": "82c3e18d850bb6ebd57735e5654f0af65e572b05c2397e7b2b1a7c6a792cc29c",
@@ -6168,6 +6256,22 @@
     "url": "https://static.crates.io/crates/vcpkg/vcpkg-0.2.15.crate"
   },
   {
+    "name": "vello",
+    "version": "0.11.0",
+    "sha256": "913abde56cab6131b62c0cc69b1a93b671d3c34b3097beb3714fd1dc93be8115",
+    "bytes": 67259,
+    "file": "registry/crates/v/vello-0.11.0.crate",
+    "url": "https://static.crates.io/crates/vello/vello-0.11.0.crate"
+  },
+  {
+    "name": "vello",
+    "version": "0.12.0",
+    "sha256": "156df70b9435784d93a32b29a0c0a825c28a8b1de69e73f868e0414981974b6d",
+    "bytes": 68032,
+    "file": "registry/crates/v/vello-0.12.0.crate",
+    "url": "https://static.crates.io/crates/vello/vello-0.12.0.crate"
+  },
+  {
     "name": "vello_common",
     "version": "0.0.8",
     "sha256": "3361bff7f7d82c0c496b92048db83846691f0e844cc28dee92b1c824291b55ee",
@@ -6206,6 +6310,38 @@
     "bytes": 126331,
     "file": "registry/crates/v/vello_cpu-0.2.0.crate",
     "url": "https://static.crates.io/crates/vello_cpu/vello_cpu-0.2.0.crate"
+  },
+  {
+    "name": "vello_encoding",
+    "version": "0.11.0",
+    "sha256": "b1fb9548d2b46b0f79137b5b1d208ecbd76d432f74e7a2ba838615d117f11532",
+    "bytes": 47328,
+    "file": "registry/crates/v/vello_encoding-0.11.0.crate",
+    "url": "https://static.crates.io/crates/vello_encoding/vello_encoding-0.11.0.crate"
+  },
+  {
+    "name": "vello_encoding",
+    "version": "0.12.0",
+    "sha256": "eca1013292b6e92b218ccf93b90b940dda36c87d1aba6b8f6e7d5f7839c45268",
+    "bytes": 48250,
+    "file": "registry/crates/v/vello_encoding-0.12.0.crate",
+    "url": "https://static.crates.io/crates/vello_encoding/vello_encoding-0.12.0.crate"
+  },
+  {
+    "name": "vello_shaders",
+    "version": "0.11.0",
+    "sha256": "2e653222cee49f2571729c3e4b0fa99bc4f826c6bb9487dbb88b825d552b3a27",
+    "bytes": 94620,
+    "file": "registry/crates/v/vello_shaders-0.11.0.crate",
+    "url": "https://static.crates.io/crates/vello_shaders/vello_shaders-0.11.0.crate"
+  },
+  {
+    "name": "vello_shaders",
+    "version": "0.12.0",
+    "sha256": "8af58dc04b4e7b87a9688fa12443a49d5916814fe78fa64d93f5b2d3f3e5bcac",
+    "bytes": 95430,
+    "file": "registry/crates/v/vello_shaders-0.12.0.crate",
+    "url": "https://static.crates.io/crates/vello_shaders/vello_shaders-0.12.0.crate"
   },
   {
     "name": "verifysign",
@@ -6640,12 +6776,28 @@
     "url": "https://static.crates.io/crates/wgpu-core-deps-apple/wgpu-core-deps-apple-30.0.1.crate"
   },
   {
+    "name": "wgpu-core-deps-apple",
+    "version": "30.0.2",
+    "sha256": "7d3f2f24aee039ffe9ef527300daf6b7428c58edeefdaa1700f4fa0fd754df16",
+    "bytes": 12403,
+    "file": "registry/crates/w/wgpu-core-deps-apple-30.0.2.crate",
+    "url": "https://static.crates.io/crates/wgpu-core-deps-apple/wgpu-core-deps-apple-30.0.2.crate"
+  },
+  {
     "name": "wgpu-core-deps-emscripten",
     "version": "30.0.1",
     "sha256": "d98b86cf4abf524a902dd35f18ca6a3f08fc2ae9847c8f10b48e30491b1f0b86",
     "bytes": 11296,
     "file": "registry/crates/w/wgpu-core-deps-emscripten-30.0.1.crate",
     "url": "https://static.crates.io/crates/wgpu-core-deps-emscripten/wgpu-core-deps-emscripten-30.0.1.crate"
+  },
+  {
+    "name": "wgpu-core-deps-emscripten",
+    "version": "30.0.2",
+    "sha256": "55ccf093bd215ae9dc4f96df293e675513ac1f2569f8293a2911cc34ca3505d1",
+    "bytes": 11170,
+    "file": "registry/crates/w/wgpu-core-deps-emscripten-30.0.2.crate",
+    "url": "https://static.crates.io/crates/wgpu-core-deps-emscripten/wgpu-core-deps-emscripten-30.0.2.crate"
   },
   {
     "name": "wgpu-core-deps-wasm",
@@ -6662,6 +6814,14 @@
     "bytes": 13070,
     "file": "registry/crates/w/wgpu-core-deps-windows-linux-android-30.0.1.crate",
     "url": "https://static.crates.io/crates/wgpu-core-deps-windows-linux-android/wgpu-core-deps-windows-linux-android-30.0.1.crate"
+  },
+  {
+    "name": "wgpu-core-deps-windows-linux-android",
+    "version": "30.0.2",
+    "sha256": "1331b08fa2362c5d454eccc4448e6e4f01eccfea569a00e310adbfc4415f2bdc",
+    "bytes": 12947,
+    "file": "registry/crates/w/wgpu-core-deps-windows-linux-android-30.0.2.crate",
+    "url": "https://static.crates.io/crates/wgpu-core-deps-windows-linux-android/wgpu-core-deps-windows-linux-android-30.0.2.crate"
   },
   {
     "name": "wgpu-hal",
@@ -6694,6 +6854,14 @@
     "bytes": 9624,
     "file": "registry/crates/w/wgpu-naga-bridge-30.0.1.crate",
     "url": "https://static.crates.io/crates/wgpu-naga-bridge/wgpu-naga-bridge-30.0.1.crate"
+  },
+  {
+    "name": "wgpu-naga-bridge",
+    "version": "30.0.2",
+    "sha256": "44a62ead68aad7cd40ac9e2cd2b8ec64f32dfbad2765f429b9fb74b8b735869f",
+    "bytes": 9510,
+    "file": "registry/crates/w/wgpu-naga-bridge-30.0.2.crate",
+    "url": "https://static.crates.io/crates/wgpu-naga-bridge/wgpu-naga-bridge-30.0.2.crate"
   },
   {
     "name": "wgpu-types",
@@ -7080,6 +7248,14 @@
     "url": "https://static.crates.io/crates/xattr/xattr-1.6.1.crate"
   },
   {
+    "name": "xattr",
+    "version": "1.7.0",
+    "sha256": "963d6fab92d5504b971dc8bd90ca743c2575e590bc8071ea5bc571598667ae08",
+    "bytes": 14250,
+    "file": "registry/crates/x/xattr-1.7.0.crate",
+    "url": "https://static.crates.io/crates/xattr/xattr-1.7.0.crate"
+  },
+  {
     "name": "xcursor",
     "version": "0.3.11",
     "sha256": "163b33ed8786455e2fa5d72f554057ce3f3182425434f756cd39c99839d88e23",
@@ -7166,6 +7342,14 @@
     "bytes": 33132,
     "file": "registry/crates/y/yoke-0.8.3.crate",
     "url": "https://static.crates.io/crates/yoke/yoke-0.8.3.crate"
+  },
+  {
+    "name": "yoke",
+    "version": "0.8.4",
+    "sha256": "417ef3fcf6c300b7dbd25c85531a746931c02ad536f3cf4786ed1e88223340b3",
+    "bytes": 33270,
+    "file": "registry/crates/y/yoke-0.8.4.crate",
+    "url": "https://static.crates.io/crates/yoke/yoke-0.8.4.crate"
   },
   {
     "name": "yoke-derive",
