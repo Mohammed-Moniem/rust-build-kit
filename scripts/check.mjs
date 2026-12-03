@@ -15,7 +15,8 @@ const host = {'mac-arm64':'aarch64-apple-darwin','win-x64':'x86_64-pc-windows-ms
   'win-arm64':'aarch64-pc-windows-msvc','win-x86':'i686-pc-windows-msvc'}[platform];
 const version = path.basename(path.dirname(kit));
 function run(exe, args, cwd = root, expect) {
-  const r = spawnSync(exe, args, {cwd, encoding:'utf8', env});
+  console.log('Running',path.basename(exe),...args);
+  const r = spawnSync(exe, args, {cwd, encoding:'utf8', env, timeout:300_000});
   if (r.stdout) process.stdout.write(r.stdout);
   if (r.stderr) process.stderr.write(r.stderr);
   if (r.error || r.status !== 0 || (expect && !expect.test(r.stdout))) {
@@ -35,7 +36,10 @@ run(rustc,['--version'],root,new RegExp('^rustc '+version.replaceAll('.','\\.')+
 for (const name of ['rustfmt','rust-analyzer','cargo-clippy']) run(path.join(bin,name+suffix),['--version']);
 if (!existsSync(path.join(kit,'rust/lib/rustlib/src/rust/library/core/src/lib.rs'))) throw new Error('Missing Rust library sources');
 if (version !== '1.99.1') {
-  console.log('Compatibility compiler, tooling and library sources verified.');
+  const test = path.join(work,'version-test'+suffix);
+  run(rustc,['--test',path.join(root,'checks/version.rs'),'-o',test]);
+  run(test,[],root,/1 passed/);
+  console.log('Rust '+version+' compiler, executable, tooling and library sources verified.');
   process.exit(0);
 }
 if (!process.version.startsWith(x86?'v22.23.5':'v24.21.0')) throw new Error('Run this check with the kit Node runtime.');
@@ -47,14 +51,12 @@ run(cargo,['nextest','run','--frozen'],sample);
 run(cargo,['build','--frozen','--target','wasm32-unknown-unknown'],sample);
 const wasm = path.join(work,'target/wasm32-unknown-unknown/debug/toolchain_check.wasm');
 if (!readFileSync(wasm).subarray(0,4).equals(Buffer.from([0,97,115,109]))) throw new Error('Missing WebAssembly header');
-if (!x86) {
-  run(path.join(kit,'tools','wasm-bindgen'+suffix),['--version'],root,/0\.2\.129/);
-  const js = path.join(work,'bindings');
-  run(path.join(kit,'tools','wasm-bindgen'+suffix),['--target','nodejs','--out-dir',js,wasm]);
-  run(process.execPath,['-e','if(require(process.argv[1]).answer() !== 42) process.exit(1)',path.join(js,'toolchain_check.js')]);
-  run(path.join(kit,'tools','trunk'+suffix),['--version']);
-  run(path.join(kit,'binaryen','bin','wasm-opt'+suffix),['--all-features','-Os',wasm,'-o',path.join(work,'optimized.wasm')]);
-}
+run(path.join(kit,'tools','wasm-bindgen'+suffix),['--version'],root,/0\.2\.129/);
+const js = path.join(work,'bindings');
+run(path.join(kit,'tools','wasm-bindgen'+suffix),['--target','nodejs','--out-dir',js,wasm]);
+run(process.execPath,['-e','if(require(process.argv[1]).answer() !== 42) process.exit(1)',path.join(js,'toolchain_check.js')]);
+run(path.join(kit,'tools','trunk'+suffix),['--version']);
+run(path.join(kit,'binaryen','bin','wasm-opt'+suffix),['--all-features','-Os',wasm,'-o',path.join(work,'optimized.wasm')]);
 if (!win) {
   run(cargo,['build','--frozen','--target','x86_64-apple-darwin'],sample);
   run(cargo,['build','--frozen','--target',host],sample);
@@ -70,6 +72,14 @@ run(cmake,['-S',path.join(root,'checks/cmake'),'-B',cbuild,'-G',win?'NMake Makef
 run(cmake,['--build',cbuild]);
 run(path.join(cmakeBin,'ctest'+suffix),['--test-dir',cbuild,'--output-on-failure']);
 if (win) {
+  const git = path.join(kit,'git','cmd','git.exe');
+  run(git,['--version'],root,/2\.56\.1/);
+  const mirror = path.join(work,'test-git');
+  const bundle = path.join(work,'test.bundle');
+  run(git,['init','-b','main',mirror]);
+  run(git,['-c','user.name=Kit Test','-c','user.email=test@localhost','-c','commit.gpgsign=false','commit','--allow-empty','-m','Test offline Git'],mirror);
+  run(git,['bundle','create',bundle,'--all'],mirror);
+  run(git,['clone',bundle,path.join(work,'restored-git')]);
   const dotnet = path.join(kit,'dotnet','dotnet.exe');
   const wix = path.join(kit,'wix','wix.dll');
   run(dotnet,[wix,'--version'],root,/5\.0\.2/);

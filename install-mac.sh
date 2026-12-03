@@ -11,7 +11,11 @@ plan="$pack/scripts/plans/mac-arm64.txt"
 base="$ROOT/.kit/$version"
 dest="$base/mac-arm64"
 mkdir -p "$base"
-if [ -d "$dest" ]; then echo "Already installed at $dest"; exit 0; fi
+if [ -d "$dest" ]; then
+  if cmp -s "$plan" "$dest/install-plan.txt"; then echo "Already installed at $dest"; exit 0; fi
+  echo "Install plan changed. Move $dest to a backup folder and rerun the installer." >&2
+  exit 1
+fi
 stage="$base/.mac-arm64-installing"
 mkdir "$stage" || { echo "An installation is in progress or was interrupted at $stage." >&2; exit 1; }
 trap 'rm -rf "$stage"' EXIT
@@ -32,6 +36,7 @@ while IFS='|' read -r parts expected folder strip member; do
   /usr/bin/tar "${args[@]}"
 done < "$plan"
 rm -f "$stage/archive.tmp"
+cp "$plan" "$stage/install-plan.txt"
 actual="$("$stage/rust/bin/rustc" --version)"
 case "$actual" in "rustc $version "*) ;; *) echo "Unexpected installed compiler: $actual" >&2; exit 1;; esac
 [ ! -e "$dest" ] || { echo "Already installed at $dest"; exit 0; }

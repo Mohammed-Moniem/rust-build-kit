@@ -21,7 +21,7 @@ IT can use the existing company tools or prepare a Microsoft layout on a connect
 ```bat
 node scripts\fetch-microsoft.mjs C:\Downloads\MicrosoftIntake
 ```
- From an elevated staging prompt, run the repository script with the path to that file and the intended short layout path. It requests the pinned v143 x64/x86 and ARM64 components and SDK, then invokes Microsoft's layout verification. Transfer the verified directory through your internal channel. [Microsoft bootstrapper and layout procedure](https://learn.microsoft.com/en-us/visualstudio/install/create-a-network-installation-of-visual-studio?view=vs-2022) · [Component identifiers](https://learn.microsoft.com/en-us/visualstudio/install/workload-component-id-vs-build-tools?view=vs-2022)
+From an elevated staging prompt, run the repository script with the path to that file and the intended short layout path. It requests the pinned v143 x64/x86 and ARM64 components and SDK, then invokes Microsoft's layout verification. Transfer the verified directory through your internal channel. [Microsoft bootstrapper and layout procedure](https://learn.microsoft.com/en-us/visualstudio/install/create-a-network-installation-of-visual-studio?view=vs-2022) · [Component identifiers](https://learn.microsoft.com/en-us/visualstudio/install/workload-component-id-vs-build-tools?view=vs-2022)
 
 ```bat
 call scripts\prepare-msvc-layout.cmd C:\Downloads\MicrosoftIntake\vs_BuildTools.exe C:\VSLayout

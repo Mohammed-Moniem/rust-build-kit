@@ -34,6 +34,9 @@ jobs:
           bash install-mac.sh 1.86.0
           source activate-mac.sh 1.86.0
           node scripts/check.mjs
+          bash install-mac.sh 1.100.1
+          source activate-mac.sh 1.100.1
+          node scripts/check.mjs
       - name: Install and build on Windows
         if: runner.os == 'Windows'
         shell: cmd
@@ -49,3 +52,13 @@ jobs:
           call install-windows.cmd ${{ matrix.platform }} 1.86.0 || exit /b 1
           call activate-windows.cmd ${{ matrix.platform }} 1.86.0 || exit /b 1
           node scripts/check.mjs || exit /b 1
+          set "LATEST_PLATFORM=${{ matrix.platform }}"
+          if "%LATEST_PLATFORM%"=="win-x86" set "LATEST_PLATFORM=win-x64"
+          call install-windows.cmd %LATEST_PLATFORM% 1.100.1 || exit /b 1
+          call activate-windows.cmd %LATEST_PLATFORM% 1.100.1 || exit /b 1
+          if "${{ matrix.platform }}"=="win-x86" (
+            rustc --test --target i686-pc-windows-msvc checks/version.rs -o .verify/target32.exe || exit /b 1
+            .verify\target32.exe || exit /b 1
+          ) else (
+            node scripts/check.mjs || exit /b 1
+          )

@@ -6,6 +6,7 @@ The inventory records the upstream URL, SHA-256, component version and platform 
 | --- | --- |
 | Rust, Cargo, standard library, formatter and Clippy | [Rust distribution and licensing](https://www.rust-lang.org/policies/licenses) |
 | Rust Analyzer | [Rust Analyzer](https://github.com/rust-lang/rust-analyzer) |
+| MinGit for Windows | [Distributor and package sources](https://gitforwindows.org/), [pinned source release](https://github.com/git-for-windows/git/tree/v2.56.1.windows.2) |
 | Node.js | [Node.js licenses](https://github.com/nodejs/node/blob/v24.21.0/LICENSE) |
 | CMake | [Kitware CMake licensing](https://cmake.org/licensing/) |
 | WebAssembly tools | [wasm-bindgen](https://github.com/wasm-bindgen/wasm-bindgen), [Trunk](https://github.com/trunk-rs/trunk), [Binaryen](https://github.com/WebAssembly/binaryen) |
@@ -14,3 +15,5 @@ The inventory records the upstream URL, SHA-256, component version and platform 
 | Native SDKs and VC++ CRT | [Microsoft redistribution terms](https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files?view=msvc-170), [Apple Xcode agreement](https://www.apple.com/legal/sla/docs/xcode.pdf) |
 
 The repository contains upstream Node archives with the associated LICENSE. If your internal package omits licensing files, keep the original notice with redistributed binaries and have your package owner review that package.
+
+The native wasm-bindgen Windows x86 and ARM64 binaries, x86 Trunk and x86 wasm-opt were built from locked upstream inputs. The repository contains the ZIPs, checksums and their [build recipe](../.github/workflows/windows-web-tools.yml). The [GitHub build](https://github.com/Mohammed-Moniem/rust-build-kit/actions/runs/47061974149) records the compilation.

@@ -16,10 +16,14 @@ def install_location(item):
         elif name.startswith("rust-src-"):
             component = "rust-src"
         else:
-            component = stem.split("-1.", 1)[0]
+            component = next(name for name in ("cargo", "clippy", "rust-analyzer", "rustc", "rustfmt", "rust-docs") if stem.startswith(name + "-"))
             if component in ("rust-analyzer", "rustfmt", "clippy"):
                 component += "-preview"
         return "rust", 2, stem + "/" + component
+    if kind == "mingit":
+        return "git", 0, "*"
+    if kind == "windows-web":
+        return ("binaryen/bin" if name.startswith("binaryen-") else "tools"), 0, "*"
     if kind == "node":
         return "node", 1, "*"
     if kind == "cmake":
@@ -42,6 +46,9 @@ def generate(root):
     plans = root / "scripts/plans"
     plans.mkdir(parents=True, exist_ok=True)
     for platform in PLATFORMS:
+        if not any(item["archive"].startswith("rustc-") and platform in item["platforms"] for item in inventory):
+            (plans / (platform + ".txt")).unlink(missing_ok=True)
+            continue
         rows = []
         for item in inventory:
             if platform in item["platforms"]:

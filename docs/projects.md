@@ -4,7 +4,7 @@
 
 `node scripts/workspace.mjs check <workspace>` reads the project's Cargo.lock, compares each crates.io package by name, version and SHA-256, and compares Git dependencies by repository URL and full commit. Local path dependencies come from the application checkout. The command reports missing or different entries without contacting any registry. Alternate registry identities need the company's existing Cargo configuration.
 
-Use `fetch` to prepare matching dependencies without compiling the application. Use `build` or `test` to compile with the prepared crates and a frozen lockfile. Git bundles are restored locally and Git is restricted to file transport while populating a separate Cargo home. You can pass build options after the workspace path, for example `--release --target wasm32-unknown-unknown`.
+Use `fetch` to prepare matching dependencies without compiling the application. Use `build` or `test` to compile with the prepared crates and a frozen lockfile. Git bundles are restored locally and Git is restricted to file transport while populating a separate Cargo home. The helper materializes the verified Git LFS files for any matching egui checkout before the build. You can pass build options after the workspace path, for example `--release --target wasm32-unknown-unknown`.
 
 A match covers the external package records in that lockfile. Local SDKs, external C/C++ libraries, build-script downloads, npm packages, model files, private path dependencies, signing and end-to-end application behavior require their own verification. Use the approved root lockfile for projects whose nested workspaces select a different dependency graph.
 

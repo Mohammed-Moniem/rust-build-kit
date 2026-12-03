@@ -4,6 +4,7 @@ import { createReadStream, createWriteStream } from 'node:fs';
 import { mkdtemp, mkdir, readFile, readdir, rename, rm, stat, writeFile } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
+import { materializeAssets } from './git-assets.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const [mode, arg, ...flags] = process.argv.slice(2);
@@ -85,7 +86,7 @@ for (const p of needed.values()) {
     await rename(tmp, dest);
   } finally { await rm(tmp, {recursive:true, force:true}); }
 }
-const env = {...process.env, GIT_ALLOW_PROTOCOL:'file', GIT_TERMINAL_PROMPT:'0',
+const env = {...process.env, GIT_ALLOW_PROTOCOL:'file', GIT_TERMINAL_PROMPT:'0', GIT_LFS_SKIP_SMUDGE:'1',
   CARGO_HOME:path.join(data,'cargo-home'), CARGO_NET_GIT_FETCH_WITH_CLI:'true'};
 let i = Number(env.GIT_CONFIG_COUNT || 0);
 for (const [original, m] of git) {
@@ -123,4 +124,20 @@ const config = ['--config','source.crates-io.replace-with="kit-vendor"',
 // Cargo treats the original Git URL as remote. Git rewrites it to a local
 // bundle mirror and allows only file transport during this initial fetch.
 run('cargo', [...config,'--config','net.offline='+String(git.size===0),'fetch','--locked'], project, env);
+if (git.size) {
+  const lfs = JSON.parse(await readFile(path.join(root,'registry/lfs.json'),'utf8'));
+  const commits = new Map(lfs.files.map(a => [a.commit,a.repository]));
+  const checkouts = path.join(env.CARGO_HOME,'git','checkouts');
+  for (const folder of await readdir(checkouts)) {
+    const base = path.join(checkouts,folder);
+    for (const entry of await readdir(base,{withFileTypes:true})) {
+      if (!entry.isDirectory() || ![...commits.keys()].some(sha => sha.startsWith(entry.name))) continue;
+      const location = path.join(base,entry.name);
+      const rev = spawnSync('git',['-C',location,'rev-parse','HEAD'],{encoding:'utf8',env});
+      if (rev.error || rev.status !== 0) throw new Error('Cannot read Cargo checkout revision: '+location);
+      const commit = rev.stdout.trim();
+      if (commits.has(commit)) await materializeAssets(root,location,commits.get(commit),commit);
+    }
+  }
+}
 if (mode !== 'fetch') run('cargo', [...config, mode, '--frozen', ...flags], project, env);

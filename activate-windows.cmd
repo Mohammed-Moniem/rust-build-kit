@@ -14,7 +14,7 @@ if not exist "%RUST_KIT%\rust\bin\rustc.exe" (
   echo Run install-windows.cmd %_kit_platform% %_kit_version% first.
   exit /b 1
 )
-set "PATH=%RUST_KIT%\rust\bin;%RUST_KIT%\tools;%RUST_KIT%\binaryen\bin;%RUST_KIT%\cmake\bin;%RUST_KIT%\node;%RUST_KIT%\dotnet;%~dp0scripts;%PATH%"
+set "PATH=%RUST_KIT%\rust\bin;%RUST_KIT%\tools;%RUST_KIT%\git\cmd;%RUST_KIT%\binaryen\bin;%RUST_KIT%\cmake\bin;%RUST_KIT%\node;%RUST_KIT%\dotnet;%~dp0scripts;%PATH%"
 set "RUST_SRC_PATH=%RUST_KIT%\rust\lib\rustlib\src\rust\library"
 set "_kit_platform="
 set "_kit_version="

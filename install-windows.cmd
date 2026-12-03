@@ -20,6 +20,7 @@ set "base=%root%.kit\%version%"
 set "dest=%base%\%platform%"
 set "stage=%dest%.installing"
 if exist "%dest%\rust\bin\rustc.exe" (
+  "%SystemRoot%\System32\fc.exe" /b "%pack%scripts\plans\%platform%.txt" "%dest%\install-plan.txt" >nul 2>nul || (echo Install plan changed. Move "%dest%" to a backup folder and rerun the installer. & exit /b 1)
   echo Already installed at "%dest%".
   exit /b 0
 )
@@ -32,6 +33,7 @@ for /f "usebackq tokens=1-5 delims=|" %%A in ("scripts\plans\%platform%.txt") do
 )
 "%stage%\rust\bin\rustc.exe" --version | "%SystemRoot%\System32\findstr.exe" /b /l /c:"rustc %version% " >nul || goto failure
 if exist "%stage%\archive.tmp" del "%stage%\archive.tmp"
+copy /y "%pack%scripts\plans\%platform%.txt" "%stage%\install-plan.txt" >nul || goto failure
 popd
 move "%stage%" "%dest%" >nul || exit /b 1
 echo Installed at "%dest%".

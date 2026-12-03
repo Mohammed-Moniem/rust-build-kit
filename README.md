@@ -1,6 +1,6 @@
 # Offline Rust build kit
 
-Download the main branch, transfer it through your company's software intake process, and extract it to a writable folder. The repository contains real compilers, libraries, tools, crate archives and Git bundles. The installers read the local files directly. Start with Rust **1.99.1**. Rust **1.86.0** is available in a separate compatibility directory.
+Download the main branch, transfer it through your company's software intake process, and extract it to a writable folder. The repository contains real compilers, libraries, tools, crate archives and Git bundles. The installers read the local files directly. Start with Rust **1.99.1**. Rust **1.86.0** and **1.100.1** are separate profiles for compatibility and current-stable builds.
 
 **Rust** is the language and compiler. **Cargo** builds a project described by its Cargo.toml. **Cargo.lock** identifies the exact external package versions the project uses. A native build also needs the operating system's linker and SDK.
 
@@ -55,21 +55,22 @@ node scripts/workspace.mjs build "/path/to/your/workspace" --release
 node scripts/workspace.mjs test "/path/to/your/workspace"
 ```
 
-The helper extracts the matching crates, restores pinned Git revisions locally and runs Cargo with a frozen lockfile. Git is needed for workspaces with Git dependencies. Package build scripts can have their own system or network requirements. The complete set for a private app depends on its lockfile, platform, native libraries, feature selection, and build scripts. [Project integration and missing dependencies](docs/projects.md)
+The helper extracts the matching crates, restores pinned Git revisions locally and runs Cargo with a frozen lockfile. Git is provided by the included MinGit on Windows and Apple’s developer tools on macOS. The helper restores the binary assets used by the pinned egui checkout. Package build scripts can have their own system or network requirements. The complete set for a private app depends on its lockfile, platform, native libraries, feature selection, and build scripts. [Project integration and missing dependencies](docs/projects.md)
 
 ## What's in main
 
 | Component | Versions and coverage |
 | --- | --- |
-| Rust, Cargo, rustfmt, Clippy, rust-analyzer | 1.99.1 release toolchain plus separate 1.86.0 release toolchain for Apple Silicon and Windows x64, ARM64, x86 |
+| Rust, Cargo, rustfmt, Clippy, rust-analyzer | 1.99.1 and 1.86.0 host toolchains for Apple Silicon and Windows x64, ARM64 and x86. 1.100.1 hosts on Apple Silicon and 64-bit Windows and includes the Windows x86 cross-target |
 | Rust library source and targets | Matching rust-src, native standard libraries, wasm32-unknown-unknown, Intel macOS cross-target and Windows MSVC target libraries |
 | Offline learning | The official Rust Book, Cargo Book, standard-library reference and compiler manuals in the rust-docs archives |
 | CMake | 3.31.10 for Apple Silicon, Windows x64, ARM64 and x86 |
 | Node.js | 24.21.0 on Apple Silicon, Windows x64 and ARM64, plus 22.23.5 for 32-bit Windows. Official archives retain their license files |
-| Web tooling | wasm-bindgen CLI 0.2.129, Trunk 0.22.2 and Binaryen 133 including wasm-opt on Apple Silicon, Windows x64 and ARM64. The ARM64 Windows wasm-bindgen executable uses x64 emulation. The x86 kit builds a raw wasm module |
+| Web tooling | Native wasm-bindgen CLI 0.2.129, Trunk 0.22.2 and Binaryen 133 wasm-opt on Apple Silicon, Windows x64, ARM64 and x86. The included Windows binaries cover each architecture |
+| Offline Git dependencies | MinGit 2.56.1.2 for Windows x86, x64 and ARM64 with matching upstream hashes. Apple developer tools provide Git on macOS |
 | Tests | cargo-nextest 0.9.150 on all four platforms, vendored offline C/Rust/WebAssembly sample, and CMake and MSI checks |
 | Installer building | WiX 5.0.2 and portable .NET Runtime 10.0.15 for Windows x64, ARM64 and x86. The kit's wix.cmd starts the included CLI |
 | Public projects | Exact egui, winit, craft-libs snapshots and offline Git bundles. The public dependency inventory also includes winprint.rs |
-| Intake archives | Registry packages collected from four upstream lockfiles, a standalone winit lockfile resolved for this kit, the bundled-SQLite sample lockfile and the reported review versions, with SHA-256 digests |
+| Intake archives | Registry packages collected from four upstream lockfiles, a standalone winit lockfile resolved for this kit, the bundled-SQLite sample lockfile a 165-package wgpu/Vello graph, and the reported review versions, with SHA-256 digests |
 
 [Platform and project requirement coverage](docs/coverage.md) · [Versions and offline manuals](docs/versions.md) · [Upstream licenses](docs/licenses.md) · [Native verification runs](https://github.com/Mohammed-Moniem/rust-build-kit/actions/workflows/verify.yml)

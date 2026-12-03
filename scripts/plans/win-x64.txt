@@ -16,3 +16,4 @@ payload/binaryen/binaryen-version_133-x86_64-windows.tar.gz.part001+payload/bina
 payload/nextest/cargo-nextest-0.9.150-x86_64-pc-windows-msvc.zip|6fd8f9ba48c946a79a5bcdd35bf4f922447b149f7ca6c3ff7f39e12f32ef78db|tools|0|*
 payload/dotnet/dotnet-runtime-10.0.15-win-x64.zip|c9f219ad2ec570478f4b1950ae56f88a48e76cabba75e7f54764a1d8a9009e87|dotnet|0|*
 payload/wix/wix.5.0.2.nupkg|f30ef0c74e2a986126539c5780be93ac24e8136eaf723b1937b26272703ae173|wix|3|tools/net6.0/any/
+payload/git/MinGit-2.56.1.2-64-bit.zip|e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28|git|0|*

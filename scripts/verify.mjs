@@ -3,6 +3,7 @@ import { createReadStream } from 'node:fs';
 import { readFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { gunzipSync } from 'node:zlib';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const json = async (base, file) => JSON.parse(await readFile(path.join(base,file),'utf8'));
@@ -57,3 +58,14 @@ console.log('Verified '+crates.length+' registry archives and '+git.length+' off
 const lfs = await json(root,'registry/lfs.json');
 await verify(root,[lfs.archive],lfs.bytes,lfs.sha256);
 console.log('Verified the source asset archive for '+lfs.files.length+' upstream Git LFS paths.');
+
+const catalog = await json(root,'catalog/index.json');
+let manifests = 0;
+for (const release of catalog) {
+  if (release.format === 'legacy') continue;
+  if (release.format !== 'v2' || release.file !== release.version+'.toml.gz') throw new Error('Invalid catalog entry');
+  const manifest = gunzipSync(await readFile(path.join(root,'catalog',release.file)));
+  if (createHash('sha256').update(manifest).digest('hex') !== release.sha256) throw new Error('Damaged release manifest for '+release.version);
+  manifests++;
+}
+console.log('Verified '+manifests+' archived manifests in the '+catalog.length+'-release stable catalog.');

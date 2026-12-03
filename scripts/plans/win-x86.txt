@@ -13,3 +13,7 @@ payload/nextest/cargo-nextest-0.9.150-i686-pc-windows-msvc.zip|365df6f321c4035a6
 payload/dotnet/dotnet-runtime-10.0.15-win-x86.zip|a4d5ad27047508300e2d4d7687e2f0da229b2b38de3e733b0623d5cdf646ff42|dotnet|0|*
 payload/wix/wix.5.0.2.nupkg|f30ef0c74e2a986126539c5780be93ac24e8136eaf723b1937b26272703ae173|wix|3|tools/net6.0/any/
 payload/node/node-v22.23.5-win-x86.zip|9c01245683c87e3f81eedfbad82c1665611749627cd1b0b5a42921db9361b4a6|node|1|*
+payload/windows-web/binaryen-133-i686.zip|3240978eed3b1c80f6c57779d0e74dd659e5747966a928698ee3a24e34c103c5|binaryen/bin|0|*
+payload/windows-web/trunk-0.22.2-i686.zip|0aebfe24826a0d1507c133aec3c38a21eb2d3bf95d1c4e1c29add1dcc7855190|tools|0|*
+payload/windows-web/wasm-bindgen-cli-0.2.129-i686.zip|5f3273139a5787fbb180501825cb3d5dfded71d0b4077d068bca36fa790c451f|tools|0|*
+payload/git/MinGit-2.56.1.2-32-bit.zip|b6bd0d1622437f11bb9183b9eea50ef0b1d5f172bc2f4b645f774473b51b0036|git|0|*

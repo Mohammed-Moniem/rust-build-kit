@@ -1,5 +1,4 @@
-import { createHash } from 'node:crypto';
-import { createReadStream } from 'node:fs';
+import { digest, materializeAssets } from './git-assets.mjs';
 import { mkdir, mkdtemp, readFile, rename, rm, stat } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -19,11 +18,6 @@ try { await stat(output); throw new Error('Choose a new destination: '+output); 
 catch (e) { if (e.code !== 'ENOENT') throw e; }
 await mkdir(path.dirname(output),{recursive:true});
 const tmp = await mkdtemp(path.join(path.dirname(output),'.restore-'));
-async function digest(file) {
-  const hash = createHash('sha256');
-  for await (const data of createReadStream(file)) hash.update(data);
-  return hash.digest('hex');
-}
 async function unpack(relative, sha, strip) {
   const file = path.join(root, relative);
   if (await digest(file) !== sha) throw new Error('Snapshot checksum mismatch: '+relative);
@@ -32,14 +26,7 @@ async function unpack(relative, sha, strip) {
 }
 try {
   await unpack(selected.files[0],selected.sha256,1);
-  const lfs = JSON.parse(await readFile(path.join(root,'registry/lfs.json'),'utf8'));
-  const assets = lfs.files.filter(f => f.repository===repo && f.commit===selected.revision);
-  if (assets.length) {
-    await unpack(lfs.archive,lfs.sha256,0);
-    for (const asset of assets) {
-      if (await digest(path.join(tmp,asset.path)) !== asset.sha256) throw new Error('LFS checksum mismatch: '+asset.path);
-    }
-  }
+  const count = await materializeAssets(root,tmp,repo,selected.revision);
   await rename(tmp,output);
-  console.log('Restored '+repo+' '+selected.revision+' with '+assets.length+' LFS assets to '+output);
+  console.log('Restored '+repo+' '+selected.revision+' with '+count+' LFS assets to '+output);
 } finally { await rm(tmp,{recursive:true,force:true}); }
