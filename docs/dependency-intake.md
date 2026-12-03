@@ -25,6 +25,8 @@ The [exact-version list](../registry/profiles/versions.json) identifies 91 direc
 
 Versions described as allowed, missing or quarantined in a corporate registry are organization-specific. Public checksums and advisory results support software intake. They cannot establish the destination organization's approval. Features and exact dependency versions in a private lockfile can differ from these public resolutions.
 
+For workspaces containing gemm-f16 0.19.0, the kit builds that crate at optimization level 2 in development and test builds. This lets the Windows ARM64 compiler inline the half-precision assembly into kernels with the correct target features. The crate still detects the processor's features at runtime. The CPU inference profile checks an actual half-precision matrix multiplication.
+
 ## Native build and distribution components
 
 | Requirement | Where to find it |

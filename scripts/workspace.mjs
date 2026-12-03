@@ -135,6 +135,13 @@ for (const [original, m] of git) {
 env.GIT_CONFIG_COUNT = String(i);
 const config = ['--config','source.crates-io.replace-with="kit-vendor"',
   '--config','source.kit-vendor.directory='+JSON.stringify(vendor)];
+if (needed.has('gemm-f16@0.19.0')) {
+  // In this upstream version the ARM half-precision assembly helpers must inline
+  // into the feature-gated kernels. Keep runtime CPU detection and the crate bytes intact.
+  for (const profile of ['dev', 'test']) {
+    config.push('--config', 'profile.' + profile + '.package."gemm-f16@0.19.0".opt-level=2');
+  }
+}
 // Cargo treats the original Git URL as remote. Git rewrites it to a local
 // bundle mirror and allows only file transport during this initial fetch.
 run('cargo', [...config,'--config','net.offline='+String(git.size===0),'fetch','--locked'], project, env);
