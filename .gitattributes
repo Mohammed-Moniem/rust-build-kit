@@ -8,3 +8,6 @@ registry/git/** -text
 review/crates/** -text
 versions/**/payload/** -text
 catalog/*.gz -text
+speech/models/** -text
+speech/runtime/** -text
+speech/sample/*.wav -text

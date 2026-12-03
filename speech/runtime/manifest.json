@@ -1,0 +1,129 @@
+{
+  "sherpaVersion": "2.0.3",
+  "onnxRuntimeVersion": "1.28.2",
+  "platforms": {
+    "mac-arm64": {
+      "program": "bin/sherpa-onnx-offline",
+      "source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.3/sherpa-onnx-v2.0.3-osx-arm64-shared-no-tts.tar.bz2",
+      "sourceSha256": "611aee84500fbc8a1295c05c15afeefa74380602ddc1a212e8a703cfe76981fd",
+      "files": [
+        {
+          "path": "bin/sherpa-onnx-offline",
+          "bytes": 2161424,
+          "sha256": "d0d6d64ef67733584c8d162fee092fc4a9085f53a2cbfc608279c2020551ca2c"
+        },
+        {
+          "path": "lib/libonnxruntime.dylib",
+          "bytes": 28775120,
+          "sha256": "3567d114f7299d559993e536d605a6f46d7bc9d2542004accc80ee9bf5457f0b"
+        },
+        {
+          "path": "lib/libsherpa-onnx-c-api.dylib",
+          "bytes": 4283664,
+          "sha256": "84d44a412dcbdbb9868f1253b6ef7f0e954e3e444d04d8be67c5e5ddc04e7636"
+        }
+      ]
+    },
+    "win-x64": {
+      "program": "bin/sherpa-onnx-offline.exe",
+      "source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.3/sherpa-onnx-v2.0.3-win-x64-shared-MT-MinSizeRel-no-tts.tar.bz2",
+      "sourceSha256": "5cfc8a51ccf76f4a812cb39c1a08b2c8a9e4aad08f6d482a7ff5f562674e04e7",
+      "files": [
+        {
+          "path": "bin/onnxruntime.dll",
+          "bytes": 14782464,
+          "sha256": "6d1f09122e4337740564c01dcb342491e768c27c9bd19d32bc56f41d0d9671c8"
+        },
+        {
+          "path": "bin/onnxruntime_providers_shared.dll",
+          "bytes": 104960,
+          "sha256": "cbdd3a5bf8df5f4f3a832d2d24ac0013629393d80046a242cb122be3b559b81f"
+        },
+        {
+          "path": "bin/sherpa-onnx-c-api.dll",
+          "bytes": 4280320,
+          "sha256": "4f56a664894d71f225ec9605eb02dea65cc9d6475004bb88da053e8787831e1e"
+        },
+        {
+          "path": "bin/sherpa-onnx-offline.exe",
+          "bytes": 3249152,
+          "sha256": "6d5b1383ca083e6852481105af60cd7eb46f48107df94edaaac3a5271b3a8991"
+        },
+        {
+          "path": "lib/sherpa-onnx-c-api.lib",
+          "bytes": 61560,
+          "sha256": "f644d306d7f58e8887db667aba34875b8ccc6a155344595fcb987b525e8eefe9"
+        }
+      ]
+    },
+    "win-arm64": {
+      "program": "bin/sherpa-onnx-offline.exe",
+      "source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.3/sherpa-onnx-v2.0.3-win-arm64-shared-MT-MinSizeRel-no-tts.tar.bz2",
+      "sourceSha256": "dd1029a76acd5ed07a127fc0942b50a61a77b97104a9a79867c9c8ddc9d80c86",
+      "files": [
+        {
+          "path": "bin/onnxruntime.dll",
+          "bytes": 15652352,
+          "sha256": "a3e894d8c57cde1e5c1cb7a1152669b744bb10fc93a101c2aa2d6f6a9485db06"
+        },
+        {
+          "path": "bin/onnxruntime_providers_shared.dll",
+          "bytes": 104448,
+          "sha256": "893f63021d78e84efe2c3114144285e7e3c4a426905c5827cb3e9a3439f96e42"
+        },
+        {
+          "path": "bin/sherpa-onnx-c-api.dll",
+          "bytes": 4454912,
+          "sha256": "0980abf7380d555474457b6760b5ddacd4b044df6926f4d6930fdb9b8358176e"
+        },
+        {
+          "path": "bin/sherpa-onnx-offline.exe",
+          "bytes": 3405312,
+          "sha256": "862f81fc9425702ac4166664c09c4ba4ab5d7e1cd8ffb2b24b7ab9a09a713111"
+        },
+        {
+          "path": "lib/sherpa-onnx-c-api.lib",
+          "bytes": 61560,
+          "sha256": "dbfa392f4ad172f41867bdb1542291d2feb6159eaae5ce8e49d259d5ffc9e286"
+        }
+      ]
+    },
+    "win-x86": {
+      "program": "bin/sherpa-onnx-offline.exe",
+      "source": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.3/sherpa-onnx-v2.0.3-win-x86-shared-MT-MinSizeRel-no-tts.tar.bz2",
+      "sourceSha256": "39ade37401d5e6da180a36dc3a18bbf95bc5117c84123d5c63b9a6ba1c6b478c",
+      "files": [
+        {
+          "path": "bin/onnxruntime.dll",
+          "bytes": 11947008,
+          "sha256": "65a4c61e29f1aa62f66dea93983a067db23ac2c09807ef2a94a1645004f79337"
+        },
+        {
+          "path": "bin/onnxruntime_providers_shared.dll",
+          "bytes": 86016,
+          "sha256": "4545e0db8b22dcb6fcc744a2ac93d1b95f66f8c2bcb4f31935cc1131f2423a92"
+        },
+        {
+          "path": "bin/sherpa-onnx-c-api.dll",
+          "bytes": 2775040,
+          "sha256": "b54ae0a4be0b9feef817543d2d556e806ca60a3e23a3d1015bba13aa94fa4d54"
+        },
+        {
+          "path": "bin/sherpa-onnx-offline.exe",
+          "bytes": 2158592,
+          "sha256": "59e2054ee27d7840e0c07377b0afca64edbdf41bc4a5ec46adb5d7462d384592"
+        },
+        {
+          "path": "lib/sherpa-onnx-c-api.lib",
+          "bytes": 62492,
+          "sha256": "5d6ab12f7536cdbd4f936757dab0be4e293d57f73304ce6a8f627f9a41bbc62e"
+        }
+      ]
+    }
+  },
+  "sample": {
+    "path": "sample/jfk.wav",
+    "bytes": 352078,
+    "sha256": "59dfb9a4acb36fe2a2affc14bacbee2920ff435cb13cc314a08c13f66ba7860e"
+  }
+}
