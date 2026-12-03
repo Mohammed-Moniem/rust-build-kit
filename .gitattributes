@@ -1,0 +1,9 @@
+payload/** -text
+*.cmd text eol=crlf
+*.sh text eol=lf
+scripts/plans/*.txt text eol=lf
+checks/rust/vendor/** -text
+registry/crates/** -text
+registry/git/** -text
+review/crates/** -text
+versions/**/payload/** -text
