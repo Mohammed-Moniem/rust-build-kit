@@ -55,4 +55,10 @@ await new Promise((resolve, reject) => {
     else reject(new Error('PTY self-test failed for ' + process.platform + '-' + process.arch));
   });
 });
-console.log('Offline PTY passed on ' + process.platform + '-' + process.arch + '. Modules: ' + modules);
+const message = 'Offline PTY passed on ' + process.platform + '-' + process.arch + '. Modules: ' + modules + '\n';
+await new Promise((resolve, reject) => {
+  process.stdout.write(message, error => error ? reject(error) : resolve());
+});
+// node-pty 1.1.0 leaves its ConPTY pipe worker listening after a normal shell exit.
+// This standalone setup process owns that worker. The exit event and output were verified above.
+if (win) process.exit(0);
