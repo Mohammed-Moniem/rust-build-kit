@@ -11,3 +11,5 @@ catalog/*.gz -text
 speech/models/** -text
 speech/runtime/** -text
 speech/sample/*.wav -text
+speech/models/**/*.part* binary
+speech/models/**/*.onnx binary
