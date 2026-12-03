@@ -1,0 +1,27 @@
+[
+  {
+    "unavailable": true,
+    "component": "rustc",
+    "target": "i686-pc-windows-msvc"
+  },
+  {
+    "unavailable": true,
+    "component": "cargo",
+    "target": "i686-pc-windows-msvc"
+  },
+  {
+    "unavailable": true,
+    "component": "rustfmt-preview",
+    "target": "i686-pc-windows-msvc"
+  },
+  {
+    "unavailable": true,
+    "component": "clippy-preview",
+    "target": "i686-pc-windows-msvc"
+  },
+  {
+    "unavailable": true,
+    "component": "rust-analyzer-preview",
+    "target": "i686-pc-windows-msvc"
+  }
+]

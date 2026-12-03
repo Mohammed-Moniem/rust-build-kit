@@ -1,0 +1,10 @@
+payload/rust/rustc-1.100.1-x86_64-pc-windows-msvc.tar.xz|89d7f3846c892f5c025dfbb8b9a0291895cf51c80441b9e9e4a1139b7218ea6c|rust|2|rustc-1.100.1-x86_64-pc-windows-msvc/rustc
+payload/rust/cargo-1.100.1-x86_64-pc-windows-msvc.tar.xz|2b11b1e1838b7a4725d3a1c9a8ada9224725a288a7aefaa2f63a172f2428fc1c|rust|2|cargo-1.100.1-x86_64-pc-windows-msvc/cargo
+payload/rust/rustfmt-1.100.1-x86_64-pc-windows-msvc.tar.xz|da68c5a10f0dab0bdedde5f7772b146b3baf5fdfa2418a61624157a3995eba5f|rust|2|rustfmt-1.100.1-x86_64-pc-windows-msvc/rustfmt-preview
+payload/rust/clippy-1.100.1-x86_64-pc-windows-msvc.tar.xz|78502889fbea917ea9facd92a7a6dda57126740da06b3ebab67fb1ad6e4bfb57|rust|2|clippy-1.100.1-x86_64-pc-windows-msvc/clippy-preview
+payload/rust/rust-analyzer-1.100.1-x86_64-pc-windows-msvc.tar.xz|517b4a71e84a327233c07c7b91eb0c6d143a37ad4facba03e8e3d23d7d28d083|rust|2|rust-analyzer-1.100.1-x86_64-pc-windows-msvc/rust-analyzer-preview
+payload/rust/rust-std-1.100.1-x86_64-pc-windows-msvc.tar.xz|d0c5ef973943cc926f5d57716ffbaec82f94f30557da4607a668ba9b09b922a6|rust|2|rust-std-1.100.1-x86_64-pc-windows-msvc/rust-std-x86_64-pc-windows-msvc
+payload/rust/rust-std-1.100.1-aarch64-pc-windows-msvc.tar.xz|4990d34020bda10de25057b13af118df48139af599d10e62621e0b865af4793b|rust|2|rust-std-1.100.1-aarch64-pc-windows-msvc/rust-std-aarch64-pc-windows-msvc
+payload/rust/rust-std-1.100.1-i686-pc-windows-msvc.tar.xz|b43ddc5c2b65e467f3c57f5c5bacb699581d87f9410105f3ffc6cf6f99b96c8c|rust|2|rust-std-1.100.1-i686-pc-windows-msvc/rust-std-i686-pc-windows-msvc
+payload/rust/rust-src-1.100.1.tar.xz|7fa2b6310c255785f6567c5745b38a7c75070703f777d0c8c53a867019b31128|rust|2|rust-src-1.100.1/rust-src
+payload/rust/rust-std-1.100.1-wasm32-unknown-unknown.tar.xz|8021de8ffd8f11cd1f745fc9ea3cb3f48f6f4de453684aea7fd6e6d75c37a1f1|rust|2|rust-std-1.100.1-wasm32-unknown-unknown/rust-std-wasm32-unknown-unknown
