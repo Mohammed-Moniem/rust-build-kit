@@ -1,0 +1,15 @@
+payload/rust/rustc-1.99.1-aarch64-apple-darwin.tar.xz|23948a0a9c162fd2952defb3fb0462c44e8fcfd1a4ab8a274a1e1bdb2cf810a3|rust|2|rustc-1.99.1-aarch64-apple-darwin/rustc
+payload/rust/cargo-1.99.1-aarch64-apple-darwin.tar.xz|685e563d94db1f003ffa5f5831439eec02569b9950b69867953c8213269c1eaf|rust|2|cargo-1.99.1-aarch64-apple-darwin/cargo
+payload/rust/rustfmt-1.99.1-aarch64-apple-darwin.tar.xz|8b80dda570f140ee9ced8799294e812bba847a025f185bae4cba85a2ba235570|rust|2|rustfmt-1.99.1-aarch64-apple-darwin/rustfmt-preview
+payload/rust/clippy-1.99.1-aarch64-apple-darwin.tar.xz|c463f31831196702fc544900a0dc4c1837905327507fbec751fe46e59ca098bf|rust|2|clippy-1.99.1-aarch64-apple-darwin/clippy-preview
+payload/rust/rust-analyzer-1.99.1-aarch64-apple-darwin.tar.xz|c1ee8a54e685e13414e53fc46029d46db12613bc45c081f1a49020f1674ad6b4|rust|2|rust-analyzer-1.99.1-aarch64-apple-darwin/rust-analyzer-preview
+payload/rust/rust-std-1.99.1-aarch64-apple-darwin.tar.xz|fe79d6ab5a0321de26463999d8c112b8ad3eafbcbcf822d66a2300b45dde1031|rust|2|rust-std-1.99.1-aarch64-apple-darwin/rust-std-aarch64-apple-darwin
+payload/rust/rust-std-1.99.1-x86_64-apple-darwin.tar.xz|484d5b88b424ddd29df196e1eb9420c8335bb5fac90a3c37140253345a8c65c4|rust|2|rust-std-1.99.1-x86_64-apple-darwin/rust-std-x86_64-apple-darwin
+payload/rust/rust-std-1.99.1-wasm32-unknown-unknown.tar.xz|5f628f857dd00a8aa3fcac2e275665d2782066a5795274ed124c5b560f46423c|rust|2|rust-std-1.99.1-wasm32-unknown-unknown/rust-std-wasm32-unknown-unknown
+payload/rust/rust-src-1.99.1.tar.xz|e485a88c45db546b73571df7bebfcb4454ba4fb552c492e25fc5b00eeb5bf22d|rust|2|rust-src-1.99.1/rust-src
+payload/node/node-v24.21.0-darwin-arm64.tar.xz|6239d4cf92d864487ec8cd3615038f7b67e7f58b77b21cd2f09ea9fbd68065fe|node|1|*
+payload/cmake/cmake-3.31.10-macos-universal.tar.gz|be9f3faeeaf7921cc2d77cea711dd5e6f72c63af2810cacd9205b3ce8d1593c9|cmake|1|*
+payload/wasm-bindgen/wasm-bindgen-0.2.129-aarch64-apple-darwin.tar.gz|81d4a23d56b3c3eb8187658329116d50e0b228a93b343825fb71f70179051cd1|tools|1|*
+payload/trunk/trunk-aarch64-apple-darwin.tar.gz|84238ecc7def5ece23c257a392789ead196121adf4e1e7c25302a3d9c475275a|tools|0|*
+payload/binaryen/binaryen-version_133-arm64-macos.tar.gz|ad66da82ac13f163e424b1643f16c6dfcccc98b5966296b43e52d3cab04f84a8|binaryen|1|*
+payload/nextest/cargo-nextest-0.9.150-universal-apple-darwin.tar.gz|82a759b4d218d38359424196ab244c470e8f7c7d149c814fbbeef4d67c3c301a|tools|0|*

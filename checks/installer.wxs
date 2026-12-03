@@ -1,0 +1,14 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Toolchain Check" Manufacturer="Toolchain Check" Version="1.0.0"
+           UpgradeCode="0D0688F4-7393-4FB5-91CB-1EAB26C13687" Scope="perUser">
+    <MediaTemplate EmbedCab="yes" />
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="INSTALLFOLDER" Name="ToolchainCheck">
+        <Component Id="Sample" Guid="*">
+          <File Source="checks/cmake/main.c" KeyPath="yes" />
+        </Component>
+      </Directory>
+    </StandardDirectory>
+    <Feature Id="Main"><ComponentRef Id="Sample" /></Feature>
+  </Package>
+</Wix>

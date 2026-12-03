@@ -1,0 +1,15 @@
+payload/rust/rust-std-1.99.1-x86_64-pc-windows-msvc.tar.xz|4fe09430ded40b8b3092b49f0a651178eb1f8154ef4d1f1a73f2a3595b2d956f|rust|2|rust-std-1.99.1-x86_64-pc-windows-msvc/rust-std-x86_64-pc-windows-msvc
+payload/rust/rust-std-1.99.1-aarch64-pc-windows-msvc.tar.xz|044748841f47007a222dd5b3f5e9dacec1dae7386d7d308c5172d07ea7112fa0|rust|2|rust-std-1.99.1-aarch64-pc-windows-msvc/rust-std-aarch64-pc-windows-msvc
+payload/rust/rustc-1.99.1-i686-pc-windows-msvc.tar.xz|aca41f7a209617a45ae0cc5679e4e94d49d63038ae1986f1ea5fceb2cfe4ddb1|rust|2|rustc-1.99.1-i686-pc-windows-msvc/rustc
+payload/rust/cargo-1.99.1-i686-pc-windows-msvc.tar.xz|d2db94eab7d2a622c002889e19d394573af51cde003cc7c75ce8e741dd66fb58|rust|2|cargo-1.99.1-i686-pc-windows-msvc/cargo
+payload/rust/rustfmt-1.99.1-i686-pc-windows-msvc.tar.xz|88897c5841948c9142a4b343a7aaddfa1296c4e5dbc02dfb7d9f1be7a93ae60e|rust|2|rustfmt-1.99.1-i686-pc-windows-msvc/rustfmt-preview
+payload/rust/clippy-1.99.1-i686-pc-windows-msvc.tar.xz|e9bb580b6c1da82bf8e9d7b4dbbf22e389a47af262a39062be0abe70c2fbebe1|rust|2|clippy-1.99.1-i686-pc-windows-msvc/clippy-preview
+payload/rust/rust-analyzer-1.99.1-i686-pc-windows-msvc.tar.xz|7ee782ada039ee0a0c0c8ef2d15020b3116a36297c1a705b845d4a74c659425d|rust|2|rust-analyzer-1.99.1-i686-pc-windows-msvc/rust-analyzer-preview
+payload/rust/rust-std-1.99.1-i686-pc-windows-msvc.tar.xz|3a086606ba2581d43e905f65466d122c257ef0329ae3fbc3ceb067286d0668b0|rust|2|rust-std-1.99.1-i686-pc-windows-msvc/rust-std-i686-pc-windows-msvc
+payload/rust/rust-std-1.99.1-wasm32-unknown-unknown.tar.xz|5f628f857dd00a8aa3fcac2e275665d2782066a5795274ed124c5b560f46423c|rust|2|rust-std-1.99.1-wasm32-unknown-unknown/rust-std-wasm32-unknown-unknown
+payload/rust/rust-src-1.99.1.tar.xz|e485a88c45db546b73571df7bebfcb4454ba4fb552c492e25fc5b00eeb5bf22d|rust|2|rust-src-1.99.1/rust-src
+payload/cmake/cmake-3.31.10-windows-i386.zip|50fb5cc4b47cc82636b9de51bf10f1d422698f96e6e190017f6f0603a3b0e2fd|cmake|1|*
+payload/nextest/cargo-nextest-0.9.150-i686-pc-windows-msvc.zip|365df6f321c4035a670e9e9b6ca3905ed99ed29a4444093b3f85c1656d58e78c|tools|0|*
+payload/dotnet/dotnet-runtime-10.0.15-win-x86.zip|a4d5ad27047508300e2d4d7687e2f0da229b2b38de3e733b0623d5cdf646ff42|dotnet|0|*
+payload/wix/wix.5.0.2.nupkg|f30ef0c74e2a986126539c5780be93ac24e8136eaf723b1937b26272703ae173|wix|3|tools/net6.0/any/
+payload/node/node-v22.23.5-win-x86.zip|9c01245683c87e3f81eedfbad82c1665611749627cd1b0b5a42921db9361b4a6|node|1|*

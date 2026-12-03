@@ -1,0 +1,5 @@
+.kit/
+.verify/
+.DS_Store
+/it-layout/
+/checks/rust/target/
