@@ -62,7 +62,8 @@ async function transcribe(id, audio) {
   }
   const data = JSON.parse(result.stdout.trim());
   if (typeof data.text !== 'string') throw new Error('Unexpected speech engine output.');
-  return data.text.trim();
+  // Some Qwen exports prefix the transcription with a language field.
+  return data.text.trim().replace(/^language\s+[^<>\r\n]{1,64}<asr_text>\s*/i, '');
 }
 
 async function main(args) {

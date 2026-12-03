@@ -14,6 +14,10 @@ git clone --depth 1 --branch main https://github.com/Mohammed-Moniem/rust-build-
 
 Keep the extracted directory structure. On Windows, a short path such as `C:\RustKit` helps avoid path-length limits. Allow space for the transfer, extraction, installed compiler, and application build outputs. The [tool inventory](inventory.json), [crate inventory](registry/inventory.json), [Git inventory](registry/git.json), and [flagged versions](review/inventory.json) list files and hashes for scanning.
 
+## Offline speech recognition
+
+The kit includes **Qwen3-ASR 1.7B and 0.6B** for CPU transcription. You can run the speech self-test directly after extraction. [Mac and Windows instructions, models and checksums](speech/README.md)
+
 ## First build on Windows
 
 1. Have IT provide the Windows C++ development environment. The requested versions are **MSVC 14.44** and **Windows SDK 10.0.26100**. Open the Visual Studio Developer Command Prompt for the target architecture, or the equivalent command prompt initialized by your company's kit. [Windows prerequisites](docs/native-tools.md)

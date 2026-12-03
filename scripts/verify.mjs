@@ -69,3 +69,6 @@ for (const release of catalog) {
   manifests++;
 }
 console.log('Verified '+manifests+' archived manifests in the '+catalog.length+'-release stable catalog.');
+
+const { verifySpeech } = await import('../speech/assets.mjs');
+await verifySpeech();
