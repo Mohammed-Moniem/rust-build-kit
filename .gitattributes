@@ -7,3 +7,4 @@ registry/crates/** -text
 registry/git/** -text
 review/crates/** -text
 versions/**/payload/** -text
+catalog/*.gz -text

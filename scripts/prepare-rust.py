@@ -1,6 +1,7 @@
 """On a connected preparation machine, create an offline pack from a Rust release manifest."""
 import argparse
 import concurrent.futures
+import gzip
 import hashlib
 import json
 from pathlib import Path
@@ -36,8 +37,17 @@ def build_pack(version, output):
     with tempfile.TemporaryDirectory() as staging:
         work = Path(staging)
         manifest = output / "upstream.toml"
-        download(base, manifest)
-        download(base + ".sha256", output / "upstream.toml.sha256")
+        catalog = Path(__file__).resolve().parent.parent / "catalog"
+        index = json.loads((catalog / "index.json").read_text()) if (catalog / "index.json").exists() else []
+        entry = next((row for row in index if row["version"] == version), None)
+        if entry and entry["format"] == "legacy":
+            raise ValueError("This release predates the archived component manifest. See " + entry["source"])
+        if entry:
+            manifest.write_bytes(gzip.decompress((catalog / entry["file"]).read_bytes()))
+            (output / "upstream.toml.sha256").write_text(entry["sha256"] + "  upstream.toml\n")
+        else:
+            download(base, manifest)
+            download(base + ".sha256", output / "upstream.toml.sha256")
         expected = (output / "upstream.toml.sha256").read_text().split()[0]
         if hashlib.sha256(manifest.read_bytes()).hexdigest() != expected:
             raise ValueError("Rust manifest digest mismatch")
