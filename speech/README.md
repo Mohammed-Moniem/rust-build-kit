@@ -22,7 +22,15 @@ speech\transcribe.cmd 1.7b "C:\Recordings\recording.wav"
 
 Substitute `0.6b` for `1.7b` to use the smaller model. Run from a writable copy of the kit. On first use the launcher assembles the chosen model in `.kit/speech/models` and verifies SHA-256. Subsequent invocations validate and reuse the assembled weights. The 1.7b decoder alone is about 2.04 GB. Reserve 4 GB of extra disk space to use both models, in addition to the extracted repository. The launcher prints the transcript to standard output. Your recording stays local.
 
-**Audio format.** Supply one mono, 16 kHz, signed 16-bit PCM WAV of up to 30 seconds. For a long recording, export shorter utterances in this format. With no filename, the launcher uses the included 11-second JFK sample. The self-test checks two phrases in the actual transcript from each model. Run `--platform` to see the selected CPU architecture. Run `--verify` to check all published model parts, tokenizers, runtime binaries and the sample without transcribing.
+**Audio format.** Supply one mono, 16 kHz, signed 16-bit PCM WAV of up to 30 seconds. For a long recording, export shorter utterances in this format. With no filename, the launcher uses the included 11-second JFK sample. The self-test checks two phrases in each supported model’s actual transcript. Run `--platform` to see the selected CPU architecture. Run `--verify` to check all published model parts, tokenizers, runtime binaries and the sample without transcribing.
+
+## Platform support
+
+| Laptop or app | Models |
+| --- | --- |
+| Apple Silicon Mac, Windows x64 or Windows ARM64 | 0.6b and 1.7b use the native CPU engine. |
+| 32-bit Rust app on 64-bit Windows | Both models are available. Launch `speech\transcribe.cmd` with automatic architecture selection. Even from a 32-bit Command Prompt it selects the operating system’s native engine. |
+| 32-bit Windows operating system | Use 0.6b. The bundled x86 engine stopped while loading 1.7b in testing. The 0.6b x86 process was tested on a 64-bit Windows host. |
 
 ## Included files and provenance
 

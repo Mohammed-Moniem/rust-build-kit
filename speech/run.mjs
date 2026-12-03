@@ -42,7 +42,10 @@ async function checkWave(file) {
   } finally { await fd.close(); }
 }
 
+const largeModelOnWindows = '1.7b needs a 64-bit Windows engine. On x64 or ARM64 Windows, run speech\\transcribe.cmd with automatic architecture selection. On 32-bit Windows use 0.6b.';
+
 async function transcribe(id, audio) {
+  if (platform === 'win-x86' && id === '1.7b') throw new Error(largeModelOnWindows);
   await checkWave(audio);
   const program = await runtimeFiles(platform);
   const weights = await modelFiles(id);
@@ -72,7 +75,9 @@ async function main(args) {
   if (action === '--platform' && args.length === 1) { console.log(platform); return; }
   if (action === '--verify' && args.length === 1) { await verifySpeech(); return; }
   if (action === '--self-test' && args.length <= 2 && (!value || modelIds.includes(value))) {
-    for (const id of value ? [value] : modelIds) {
+    const supported = platform === 'win-x86' ? ['0.6b'] : modelIds;
+    if (!value && platform === 'win-x86') console.error(largeModelOnWindows);
+    for (const id of value ? [value] : supported) {
       const text = await transcribe(id,sample);
       console.log(platform + ' ' + id + ' — ' + text);
       const words = text.toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ');

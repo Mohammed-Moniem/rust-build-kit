@@ -78,6 +78,23 @@ jobs:
           if ($env:MODEL -eq 'both') {
             .\speech\transcribe.cmd --verify
             if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-            .\speech\transcribe.cmd --self-test
-          } else { .\speech\transcribe.cmd --self-test $env:MODEL }
+          }
+          if ($env:EXPECTED -ne 'win-x86') {
+            if ($env:MODEL -eq 'both') { .\speech\transcribe.cmd --self-test }
+            else { .\speech\transcribe.cmd --self-test $env:MODEL }
+            exit $LASTEXITCODE
+          }
+          if ($env:MODEL -ne '1.7b') {
+            .\speech\transcribe.cmd --self-test 0.6b
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+          if ($env:MODEL -eq '0.6b') { exit 0 }
+          # A 32-bit client launches the native 64-bit host engine for the larger model.
+          Remove-Item Env:RUST_KIT_SPEECH_ARCH
+          $wow = Join-Path $env:WINDIR 'SysWOW64\cmd.exe'
+          foreach ($exe in @('speech\runtime\win-x64\bin\sherpa-onnx-offline.exe', '.kit\speech\node-v24.21.0-win-x64\node.exe')) {
+            New-NetFirewallRule -DisplayName "Offline x86 client $exe" -Program (Join-Path $PWD $exe) -Direction Outbound -Action Block -Profile Any -ErrorAction Stop | Out-Null
+          }
+          if ((& $wow /d /c 'speech\transcribe.cmd --platform') -ne 'win-x64') { throw "32-bit client did not select native x64 engine" }
+          & $wow /d /c 'speech\transcribe.cmd --self-test 1.7b'
           exit $LASTEXITCODE
