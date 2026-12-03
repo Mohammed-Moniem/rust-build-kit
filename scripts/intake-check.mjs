@@ -46,7 +46,7 @@ const ffmpeg = path.join(root,'helpers','ffmpeg',platform, windows ? 'ffmpeg.exe
 const output = run(ffmpeg,['-v','error','-i',sample,'-f','s16le','-c:a','pcm_s16le','pipe:1'],'pipe');
 if (!samples?.length || !output.equals(samples)) throw new Error('The bundled FFmpeg changed the PCM samples.');
 console.log('Verified FFmpeg decoding on ' + platform);
-if (process.arch !== 'ia32') run(process.execPath, ['helpers/node-pty/setup.mjs']);
+run(process.execPath, ['helpers/node-pty/setup.mjs']);
 const profiles = path.join(root,'registry/profiles');
 for (const entry of readdirSync(profiles, {withFileTypes:true})) {
   if (!entry.isDirectory()) continue;

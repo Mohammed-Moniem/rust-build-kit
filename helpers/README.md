@@ -24,4 +24,14 @@ Activate the matching kit Node runtime and run:
 node helpers/node-pty/setup.mjs
 ```
 
-The installer validates the two official npm archives, extracts them into `.kit/helpers/node-pty-1.1.0/node_modules` and starts a short-lived local shell to test the native pseudoterminal. It runs without npm, a package registry, or a global installation. Microsoft's package includes prebuilt modules for Apple Silicon and 64-bit Windows x64/ARM64. On 32-bit Windows, the upstream package contains source but no x86 prebuild. Keep the package's native binaries and notices together. Organization-specific code signing remains a deployment step. [npm inventory](node-pty/npm.json) · [Upstream node-pty](https://github.com/microsoft/node-pty)
+The installer verifies the two official npm archives and starts a short-lived local shell to test the native pseudoterminal. On Windows it tests both ConPTY and WinPTY. The offline modules are installed into `.kit/helpers/node-pty-1.1.0/node_modules` on Apple Silicon and 64-bit Windows. The 32-bit Windows copy uses `.kit/helpers/node-pty-1.1.0-x86/node_modules`. No npm installation is needed. [npm inventory](node-pty/npm.json) · [Upstream node-pty](https://github.com/microsoft/node-pty)
+
+Microsoft supplies the Apple Silicon, Windows x64 and Windows ARM64 binaries. The kit supplies the five Windows x86 binaries built from the same published node-pty and WinPTY sources with Node 22.23.5 and LLVM-MinGW 20261202. Two builds produced identical SHA-256 values. The archive, its individual file hashes, the Node header archive and x86 import library are recorded in the [helper inventory](inventory.json). The published npm archives remain intact. Organization-specific signing stays with the deployment team.
+
+To rebuild the x86 binaries on Apple Silicon, run the setup command above, extract `helpers/source/node-v22.23.5-headers.tar.gz` into a temporary directory, and use the LLVM-MinGW compiler recorded in the inventory. Substitute the paths to the extracted headers, compiler and desired output directory.
+
+```sh
+python3 helpers/node-pty/build-x86.py .kit/helpers/node-pty-1.1.0/node_modules \
+  "/path/to/node-v22.23.5/include/node" helpers/source/node-x86.lib \
+  "/path/to/llvm-mingw/bin" "/path/to/output"
+```

@@ -68,6 +68,60 @@
       "file": "registry/locks/intake-versions.tar.gz",
       "bytes": 106676,
       "sha256": "9d884e202ad7d3ded2123f196d63119ecf21d845bf0ef95e454facb19d57b75e"
+    },
+    {
+      "file": "helpers/node-pty/node-pty-1.1.0-win32-ia32.tar.gz",
+      "bytes": 1236496,
+      "sha256": "7e39c3691dcabc56f08f4dbf472ed2f4068d44c11cef7bb2ab0dab0b596ce0ca"
+    },
+    {
+      "file": "helpers/source/node-v22.23.5-headers.tar.gz",
+      "bytes": 9954256,
+      "sha256": "be890e343a72acd49e3b0491aefdc55400ed8a8fa29272d2d1ad19823e80035f",
+      "url": "https://nodejs.org/dist/v22.23.5/node-v22.23.5-headers.tar.gz"
+    },
+    {
+      "file": "helpers/source/node-x86.lib",
+      "bytes": 2795812,
+      "sha256": "eff47cc18fe2d3e40886cd49f04a85134681657d8b0f2afc55f363743cf6ddd7",
+      "url": "https://nodejs.org/dist/v22.23.5/win-x86/node.lib"
     }
-  ]
+  ],
+  "windowsX86Terminal": {
+    "runtime": "Node.js 22.23.5 win32-ia32",
+    "sources": [
+      "helpers/node-pty/node-pty-1.1.0.tgz",
+      "helpers/node-pty/node-addon-api-7.1.1.tgz"
+    ],
+    "nodeChecksums": "https://nodejs.org/dist/v22.23.5/SHASUMS256.txt",
+    "recipe": "helpers/node-pty/build-x86.py",
+    "archive": "helpers/node-pty/node-pty-1.1.0-win32-ia32.tar.gz",
+    "members": [
+      {
+        "file": "conpty.node",
+        "bytes": 904192,
+        "sha256": "99a93364fed13804c93c701792265eb48f018f7afba00155b050bfbb1eef6cd8"
+      },
+      {
+        "file": "conpty_console_list.node",
+        "bytes": 368640,
+        "sha256": "a2a26092166e1ba72a62efcace26129c320c1ec657834f214d232309ae692102"
+      },
+      {
+        "file": "pty.node",
+        "bytes": 882688,
+        "sha256": "1e39f898f487a5349ddb8719d8211ae4dca8581a1d44db734208ef0a6c245695"
+      },
+      {
+        "file": "winpty-agent.exe",
+        "bytes": 520192,
+        "sha256": "9f8708441f9b99ceecec7116db092732c53c16cfed031d01ee1c9bc4ab836427"
+      },
+      {
+        "file": "winpty.dll",
+        "bytes": 444928,
+        "sha256": "36cabb6d23ce16b9442eeb40ab457f94bdd1889021e9963104bd2d081b78df5a"
+      }
+    ]
+  }
 }

@@ -40,6 +40,17 @@
       "dataScanned": "89.54 MiB",
       "startedDubai": "2026:12:03 21:06:24",
       "completedDubai": "  2026:12:03 21:06:38"
+    },
+    {
+      "targets": [
+        "Windows x86 node-pty archive and its five unpacked native files",
+        "Node 22.23.5 header archive and Windows x86 import library"
+      ],
+      "filesCounted": 8,
+      "detections": 0,
+      "dataScanned": "94.83 MiB",
+      "startedDubai": "2026:12:03 21:34:17",
+      "completedDubai": "2026:12:03 21:34:28"
     }
   ],
   "secretScan": {
