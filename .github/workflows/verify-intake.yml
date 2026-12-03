@@ -39,6 +39,7 @@ jobs:
             helpers
             security
             registry
+            review/crates
             speech/sample
       - name: Test all profiles and native helpers without networking on Apple Silicon
         if: runner.os == 'macOS'

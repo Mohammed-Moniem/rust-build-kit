@@ -17,6 +17,11 @@ function run(program, args, output = 'inherit') {
   return res.stdout;
 }
 
+if (!windows) {
+  const sysroot = run('rustc',['--print','sysroot'],'pipe').toString().trim();
+  const objcopy = path.join(sysroot,'lib/rustlib/aarch64-apple-darwin/bin/rust-objcopy');
+  run(objcopy,['--version'],'pipe');
+}
 const fixture = mkdtempSync(path.join(tmpdir(), 'rust-intake-hold-'));
 try {
   const crates = JSON.parse(readFileSync(path.join(root, 'registry/inventory.json'), 'utf8'));

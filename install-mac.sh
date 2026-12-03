@@ -10,9 +10,21 @@ plan="$pack/scripts/plans/mac-arm64.txt"
 [ -s "$plan" ] || { echo "Missing install plan for Rust $version." >&2; exit 1; }
 base="$ROOT/.kit/$version"
 dest="$base/mac-arm64"
+# The nested rust-objcopy uses its sibling lib directory as its Mach-O run path.
+link_host_llvm() {
+  local lib="$1/rust/lib"
+  local host="$lib/rustlib/aarch64-apple-darwin"
+  if [ -f "$lib/libLLVM.dylib" ] && [ -x "$host/bin/rust-objcopy" ] && [ ! -e "$host/lib/libLLVM.dylib" ]; then
+    ln -s ../../../libLLVM.dylib "$host/lib/libLLVM.dylib" || [ -f "$host/lib/libLLVM.dylib" ]
+  fi
+}
 mkdir -p "$base"
 if [ -d "$dest" ]; then
-  if cmp -s "$plan" "$dest/install-plan.txt"; then echo "Already installed at $dest"; exit 0; fi
+  if cmp -s "$plan" "$dest/install-plan.txt"; then
+    link_host_llvm "$dest"
+    echo "Already installed at $dest"
+    exit 0
+  fi
   echo "Install plan changed. Move $dest to a backup folder and rerun the installer." >&2
   exit 1
 fi
@@ -36,6 +48,7 @@ while IFS='|' read -r parts expected folder strip member; do
   /usr/bin/tar "${args[@]}"
 done < "$plan"
 rm -f "$stage/archive.tmp"
+link_host_llvm "$stage"
 cp "$plan" "$stage/install-plan.txt"
 actual="$("$stage/rust/bin/rustc" --version)"
 case "$actual" in "rustc $version "*) ;; *) echo "Unexpected installed compiler: $actual" >&2; exit 1;; esac
