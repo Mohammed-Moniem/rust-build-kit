@@ -6,10 +6,11 @@
       "registry/git/egui.bundle.part001",
       "registry/git/egui.bundle.part002"
     ],
-    "sha256": "ade79c65174cd27e963c628774b4f9c0d40abf761dca549bcdaec258b20f538b",
-    "bytes": 81040713,
+    "sha256": "d788b00d6285ae0b24d082a50e75f152c8fdd33b00528c6078a20b8ccaa3f13e",
+    "bytes": 81007199,
     "commits": [
-      "6d518fc799681571963842f95b55a6b68431b15a"
+      "6d518fc799681571963842f95b55a6b68431b15a",
+      "725a39fca940f77149ffbb9c58eef405a16997bc"
     ]
   },
   {
@@ -30,12 +31,26 @@
     "files": [
       "registry/git/craft-libs.bundle"
     ],
-    "sha256": "2aa2b3b1280bed4e5dfad1cff49d0ebb19d3130efa77a159193cefb6e73261d7",
-    "bytes": 13204365,
+    "sha256": "7cb2a135f9348621c30dbc0f774b94dd561841729903cdd949f94d20df18da71",
+    "bytes": 37331146,
     "commits": [
       "e11f9d9aebea5f6b8e74643c1ea1ed172ba5f545",
       "c5a1cbfb5f9049f9270955caffb5bee5997aebf7",
-      "2e2312ddaf21bc3d85cd3395d0955c7d239306f6"
+      "2e2312ddaf21bc3d85cd3395d0955c7d239306f6",
+      "93dac78c93a7f1fd66e2022edeb089233b1dc45a",
+      "010702ee9b030844c852939095b1da0d0656a890",
+      "1546550b0d4b79b8156a1fefaac8b3b317a4aee0",
+      "23acc704933a9a5619a5cd1cddc9bb1fb5a9b2d3",
+      "8503f24cb845268f47f97e829491114fe9ad1bfa",
+      "9eb02be84f21898e247daeb2af5827c9fe85a3a0",
+      "a7c6c9d61c6b36f4aec55b044f257340083fd571",
+      "b8eaa8e2f3561f9fa27fcf3b7f67ce915e93caa3",
+      "bc4aae37bb219049596327fca971046dab0b78be",
+      "e2dc681a3ad8a47038da2f11ddd2c5e1c0454991",
+      "e7873217287876f76a045550369c90a541693c33",
+      "fbb2d4b299d87191a79444c6e4e02d69d9325059",
+      "fbb3f47f7ae712192586984af11ca8f6c0f64d33",
+      "fd5e2feff6ea25bed371a99cc732b3968d621505"
     ]
   },
   {
@@ -44,11 +59,12 @@
     "files": [
       "registry/git/winprint.rs.bundle"
     ],
-    "sha256": "3f12775cc609f3d198a33bbee515f511ceebd8174af6aedd9518e838faa29802",
-    "bytes": 1031642,
+    "sha256": "51e70237f3053027bcbcaf41f02b3d82215c4a33ffd5092d79306da1f02f4c2f",
+    "bytes": 1034658,
     "commits": [
       "417ac3c4d14d3da5485a99c7d5ce8f05664ec312",
-      "5f80b9baf6b58937c401656634e42d33f00ddf49"
+      "5f80b9baf6b58937c401656634e42d33f00ddf49",
+      "64e7afd4d1483512385012c340ecaaaf0f3beb7f"
     ]
   }
 ]

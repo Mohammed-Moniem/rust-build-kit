@@ -10,22 +10,26 @@ A match covers the external package records in that lockfile. Local SDKs, extern
 
 ## Git source snapshots
 
-| Public dependency | Revisions from the report |
+| Public dependency | Revisions in the kit |
 | --- | --- |
-| storytold/egui | 6d518fc7 |
-| storytold/winit | a517b384 |
-| storytold/craft-libs | e11f9d9a, c5a1cbf, 2e2312dd |
-| storytold/winprint.rs | 417ac3c4, 5f80b9ba, discovered in the public locks |
+| storytold/craft-libs | 17, including the Word revision `93dac78c` and all 13 additional PDF revisions |
+| storytold/egui | `6d518fc7` and PDF revision `725a39fc` |
+| storytold/winprint.rs | `417ac3c4`, `5f80b9ba` and PDF revision `64e7afd4` |
+| storytold/winit | `a517b384` |
 
-The winit repository at this revision has no upstream root Cargo.lock. The kit includes a separately labeled prepared lockfile with 236 package records, including crossfont 0.8.1. The four other public locks are preserved byte-for-byte.
+The [Word and PDF revision list](../checks/editor-pins.txt) gives the repository, full commit ID, editor and number of crate records reported for each of the 16 additions. The [Git bundle inventory](../registry/git.json) lists all 23 supported revisions and their archive checksums. Every listed revision can be restored from the main branch on a disconnected machine.
 
-The [snapshot directory](../payload/source) contains separate archives for the first five revisions. The [Git bundle inventory](../registry/git.json) records complete commit IDs. For a complete source checkout with its binary assets, run the command below. The restore helper verifies the snapshot and materializes all 260 upstream Git LFS paths for the pinned egui revision from files in this repository. Point project-specific path overrides at the restored source.
+The winit repository at this revision has no upstream root Cargo.lock. The kit includes a separately labeled prepared lockfile with 236 package records, including crossfont 0.8.1. The four other original public locks are preserved byte-for-byte.
+
+For a plain source tree, choose a new destination and run the restore helper. It uses a [source archive](../payload/source) when available and otherwise checks out the exact commit from the local bundle. Both egui revisions include the same 260 Git LFS files. Their contents are restored from the kit and checked against upstream SHA-256 values.
 
 ```sh
-node scripts/restore-source.mjs egui 6d518fc7 "/path/to/new/egui"
+node scripts/restore-source.mjs egui 725a39fc "/path/to/new/egui"
 ```
 
- Different craft-libs revisions can implement different APIs. Preserve the revision named by each dependency. Where a project uses ordinary pinned Git dependencies, the workspace helper can use the bundles directly.
+For a project with a Cargo.lock, keep each dependency's original revision and use the workspace helper. Upgrading the kit creates a new local mirror automatically when a bundle changes.
+
+To test the 16 additions after activating the kit, run `node scripts/check-editor-pins.mjs`. The test builds one library from each revision, including `craft-winprint-gdi` at the PDF printing revision. The separate upstream `winprint` crate's default PDFium feature downloads a native library during a Windows build.
 
 ## Add dependencies found only in your private app
 

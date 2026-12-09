@@ -1823,5 +1823,8 @@
       "sha256": "9c56a5b4124ab991baeb4de2cea24f3be97c848a34aef089cc8be29fcaee0db5",
       "bytes": 10540
     }
-  ]
+  ],
+  "equivalentRevisions": {
+    "725a39fca940f77149ffbb9c58eef405a16997bc": "6d518fc799681571963842f95b55a6b68431b15a"
+  }
 }

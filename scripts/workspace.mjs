@@ -1,10 +1,9 @@
-import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
-import { createReadStream, createWriteStream } from 'node:fs';
-import { mkdtemp, mkdir, readFile, readdir, rename, rm, stat, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
-import { materializeAssets } from './git-assets.mjs';
+import { ensureGitMirror } from './git-mirror.mjs';
+import { digest, materializeAssets } from './git-assets.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const [mode, arg, ...flags] = process.argv.slice(2);
@@ -67,11 +66,6 @@ function run(command, args, cwd, env = process.env) {
   if (result.error) throw result.error;
   if (result.status !== 0) throw new Error(command + ' failed with status ' + result.status);
 }
-async function digest(file) {
-  const h = createHash('sha256');
-  for await (const bytes of createReadStream(file)) h.update(bytes);
-  return h.digest('hex');
-}
 async function hashTree(dir, prefix = '', table = {}) {
   for (const entry of await readdir(path.join(dir, prefix), {withFileTypes:true})) {
     const rel = prefix + entry.name;
@@ -104,31 +98,7 @@ const env = {...process.env, GIT_ALLOW_PROTOCOL:'file', GIT_TERMINAL_PROMPT:'0',
   CARGO_HOME:path.join(data,'cargo-home'), CARGO_NET_GIT_FETCH_WITH_CLI:'true'};
 let i = Number(env.GIT_CONFIG_COUNT || 0);
 for (const [original, m] of git) {
-  const bare = path.join(data, 'git', m.name + '.git');
-  await mkdir(path.dirname(bare), {recursive:true});
-  try { await stat(path.join(bare, 'HEAD')); }
-  catch (e) {
-    if (e.code !== 'ENOENT') throw e;
-    const tmp = await mkdtemp(path.join(data, 'mirror-'));
-    try {
-      const bundle = path.join(tmp, 'intake.bundle');
-      const out = createWriteStream(bundle);
-      const done = new Promise((resolve,reject) => { out.on('finish',resolve); out.on('error',reject); });
-      const hash = createHash('sha256');
-      for (const f of m.files) {
-        for await (const chunk of createReadStream(path.join(root, f))) {
-          hash.update(chunk);
-          if (!out.write(chunk)) await new Promise(resolve => out.once('drain',resolve));
-        }
-      }
-      out.end(); await done;
-      if (hash.digest('hex') !== m.sha256) throw new Error('Damaged Git bundle: ' + m.name);
-      const repo = path.join(tmp, 'repo.git');
-      run('git', ['clone', '--mirror', bundle, repo], root, env);
-      for (const commit of m.commits) run('git', ['--git-dir',repo,'cat-file','-e',commit+'^{commit}'], root, env);
-      await rename(repo, bare);
-    } finally { await rm(tmp, {recursive:true, force:true}); }
-  }
+  const bare = await ensureGitMirror(root, m);
   env['GIT_CONFIG_KEY_' + i] = 'url.' + pathToFileURL(bare).href + '.insteadOf';
   env['GIT_CONFIG_VALUE_' + i++] = original;
 }
@@ -148,6 +118,9 @@ run('cargo', [...config,'--config','net.offline='+String(git.size===0),'fetch','
 if (git.size) {
   const lfs = JSON.parse(await readFile(path.join(root,'registry/lfs.json'),'utf8'));
   const commits = new Map(lfs.files.map(a => [a.commit,a.repository]));
+  for (const [revision, original] of Object.entries(lfs.equivalentRevisions || {})) {
+    commits.set(revision, commits.get(original));
+  }
   const checkouts = path.join(env.CARGO_HOME,'git','checkouts');
   for (const folder of await readdir(checkouts)) {
     const base = path.join(checkouts,folder);

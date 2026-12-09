@@ -63,7 +63,7 @@ node scripts/workspace.mjs build "/path/to/your/workspace" --release
 node scripts/workspace.mjs test "/path/to/your/workspace"
 ```
 
-The helper extracts the matching crates, restores pinned Git revisions locally and runs Cargo with a frozen lockfile. Git is provided by the included MinGit on Windows and Apple’s developer tools on macOS. The helper restores the binary assets used by the pinned egui checkout. Package build scripts can have their own system or network requirements. The complete set for a private app depends on its lockfile, platform, native libraries, feature selection, and build scripts. [Project integration and missing dependencies](docs/projects.md)
+The helper extracts the matching crates, restores pinned Git revisions locally and runs Cargo with a frozen lockfile. Git is provided by the included MinGit on Windows and Apple’s developer tools on macOS. The helper restores the binary assets used by both pinned egui checkouts. Package build scripts can have their own system or network requirements. The complete set for a private app depends on its lockfile, platform, native libraries, feature selection, and build scripts. [Project integration and missing dependencies](docs/projects.md)
 
 ## What's in main
 
@@ -79,7 +79,7 @@ The helper extracts the matching crates, restores pinned Git revisions locally a
 | Offline Git dependencies | MinGit 2.56.1.2 for Windows x86, x64 and ARM64 with matching upstream hashes. Apple developer tools provide Git on macOS |
 | Tests | cargo-nextest 0.9.150 on all four platforms, vendored offline C/Rust/WebAssembly sample, and CMake and MSI checks |
 | Installer building | WiX 5.0.2 and portable .NET Runtime 10.0.15 for Windows x64, ARM64 and x86. The kit's wix.cmd starts the included CLI |
-| Public projects | Exact egui, winit, craft-libs snapshots and offline Git bundles. The public dependency inventory also includes winprint.rs |
+| Public projects | Offline Git bundles cover 23 exact revisions of craft-libs, egui, winit and winprint.rs, including all 16 [Word and PDF editor pins](checks/editor-pins.txt). |
 | Intake archives | Registry packages collected from four upstream lockfiles, a prepared winit lockfile, the bundled-SQLite sample, a pinned wgpu/Vello graph and the additional dependency profiles, with SHA-256 digests |
 
 [Platform and project requirement coverage](docs/coverage.md) · [Versions and offline manuals](docs/versions.md) · [Upstream licenses](docs/licenses.md) · [Native verification runs](https://github.com/Mohammed-Moniem/rust-build-kit/actions/workflows/verify.yml)

@@ -31,7 +31,7 @@ For workspaces containing gemm-f16 0.19.0, the kit builds that crate at optimiza
 
 | Requirement | Where to find it |
 | --- | --- |
-| Three craft-libs Git revisions | The source archives and Git bundle cover `e11f9d9a`, `c5a1cbfb` and `2e2312dd`. [Git inventory](../registry/git.json) · [Restore instructions](projects.md) |
+| Pinned editor Git dependencies | The kit covers 17 craft-libs revisions, two egui revisions, three winprint.rs revisions and one winit revision. [Git inventory](../registry/git.json) · [Restore instructions](projects.md) |
 | Rust 1.99.1 sources and Intel Mac standard library | The standard kit includes rust-src, x86_64-apple-darwin and wasm32 for the Apple Silicon host. [Compiler profiles](versions.md) |
 | Formatter, Clippy, rust-analyzer, CMake, wasm-opt, wasm-bindgen, nextest, Node | Platform archives, install scripts and hashes are included. CMake is 3.31.10, wasm-bindgen is 0.2.129, Binaryen is 133 and 64-bit Node is 24.21.0. [Tool inventory](../inventory.json) |
 | Windows video and terminal helpers | The optional FFmpeg file-conversion CLI comes with signed source and a build recipe. node-pty 1.1.0 includes Microsoft's published native modules for Windows x64/ARM64 and the kit's x86 build from those sources. WinPTY and ConPTY are bundled for each Windows architecture. [Helper instructions](../helpers/README.md) |

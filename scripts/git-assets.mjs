@@ -12,7 +12,8 @@ export async function digest(file) {
 
 export async function materializeAssets(root, directory, repository, revision) {
   const lfs = JSON.parse(await readFile(path.join(root,'registry/lfs.json'),'utf8'));
-  const assets = lfs.files.filter(a => a.repository === repository && a.commit === revision);
+  const assetRevision = lfs.equivalentRevisions?.[revision] ?? revision;
+  const assets = lfs.files.filter(a => a.repository === repository && a.commit === assetRevision);
   if (!assets.length) return 0;
   const archive = path.join(root,lfs.archive);
   if (await digest(archive) !== lfs.sha256) throw new Error('Damaged Git asset archive: '+lfs.archive);

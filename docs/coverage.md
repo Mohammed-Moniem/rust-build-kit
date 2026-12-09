@@ -17,7 +17,7 @@
 | W11 — standalone Windows installer | Portable .NET and WiX 5.0.2 plus a buildable MSI sample. |
 | W13 — private registry and CA | User-specific registry credentials and trust configuration come from IT. The expiration shown in the report should be confirmed against the live certificate with its owner. |
 | F1, F3 — GPU dependency graph | Intake includes wgpu 30, core, HAL, types, naga and bit-vec 0.9.1. A 165-package Vello/wgpu intake graph includes both Vello 0.11.0 and 0.12.0. If approval is declined, maintainers can select an approved glow/OpenGL backend and implement the application's CPU drawing path. |
-| F2 — Git-only dependencies | Exact public egui, winit and three craft-libs revisions with Git commit IDs. Separate upstream locks also pin two winprint.rs revisions. |
+| F2 — Git-only dependencies | 23 exact revisions across four public Git repositories, including the 16 [Word and PDF pins](../checks/editor-pins.txt). |
 | F4 — Unix archive dependency | tar 0.4.46 available for scanning. If declined, use the organization's reviewed tar shim and test updater behavior in the private app. |
 | Native helpers and SQLite | The Windows-only pin helper requires Windows. Test capture, PTY and telemetry on their intended systems. The kit's C/Rust fixture exercises cc 1.11.2. Bundled SQLite requires the platform C compiler. |
 | Standalone engines and UI forks | Build through the application's approved workspace root when it supplies the intended lockfile and patches. Standalone locks can select different graphics dependencies or Linux-only crossfont. The project lockfile coverage check reports exact gaps. |
