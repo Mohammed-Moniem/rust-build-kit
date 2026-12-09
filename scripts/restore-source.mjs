@@ -33,7 +33,8 @@ try {
     await unpack(snapshot.files[0],snapshot.sha256,1);
   } else {
     const bare = await ensureGitMirror(root, mirror);
-    localGit(['clone','--local','--no-checkout',bare,tmp]);
+    // The destination can be on a different volume from the kit.
+    localGit(['clone','--local','--no-hardlinks','--no-checkout',bare,tmp]);
     localGit(['-C',tmp,'-c','core.autocrlf=false','checkout','--quiet','--detach',revision]);
     await rm(path.join(tmp,'.git'), {recursive:true, force:true});
   }
